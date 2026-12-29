@@ -3,15 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Game Arcade</title>
+  <title>The Game Arcade — Instant Browser Indie Games</title>
   <meta
     name="description"
-    content="Play The Fated V, Cryptfall, Warehouse Logistics, Market Volatility!, and Plushie Pals right in your browser."
+    content="Play The Fated V, Cryptfall, Warehouse Logistics, Market Volatility!, and Plushie Pals right in your browser on desktop or mobile."
   />
+  <meta name="theme-color" content="#070b15" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Bangers&family=Chakra+Petch:wght@700&family=Cinzel:wght@800;900&family=Fredoka:wght@700&family=Russo+One&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@700;800&display=swap"
     rel="stylesheet"
   />
   <link
@@ -19,502 +20,337 @@
     type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FACC15' stroke='%23090E1C' stroke-width='2'/%3E%3Crect x='7' y='11' width='18' height='11' rx='4' fill='%231E293B'/%3E%3Ccircle cx='12' cy='16.5' r='2' fill='%2338BDF8'/%3E%3Ccircle cx='20' cy='15' r='1.5' fill='%2322C55E'/%3E%3Ccircle cx='20' cy='18.5' r='1.5' fill='%23EF4444'/%3E%3C/svg%3E"
   />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; }
-    html, body {
-      margin: 0;
-      padding: 0;
-      min-height: 100%;
-      background-color: #090d1b;
-      background-image:
-        radial-gradient(circle at 18% 10%, rgba(99, 102, 241, 0.18), transparent 42%),
-        radial-gradient(circle at 82% 16%, rgba(244, 63, 94, 0.14), transparent 42%),
-        radial-gradient(rgba(148, 163, 184, 0.1) 1.25px, transparent 1.25px);
-      background-size: 100% 100%, 100% 100%, 24px 24px;
-      color: #f8fafc;
-      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: inherit; text-decoration: none; }
-
-    .page-wrap {
-      max-width: 1300px;
-      margin: 0 auto;
-      padding: 24px 18px 48px;
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
-    }
-
-    /* Compact Arcade Header */
-    .hero {
-      background: linear-gradient(135deg, #131c36 0%, #0f162a 65%, #1c1438 100%);
-      border: 2px solid rgba(148, 163, 184, 0.24);
-      border-radius: 20px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
-      padding: 18px 24px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-    }
-    .hero-brand {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-    .hero-logo {
-      width: 50px;
-      height: 50px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, #fde047, #f59e0b);
-      border: 3px solid #090e1c;
-      box-shadow: 0 4px 0 #090e1c;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .hero h1 {
-      margin: 0;
-      font-family: 'Russo One', system-ui, sans-serif;
-      font-size: clamp(1.45rem, 2.8vw, 2.1rem);
-      letter-spacing: 0.04em;
-      color: #fde047;
-      text-shadow: 0 3px 0 #090e1c;
-      line-height: 1;
-    }
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 7px 14px;
-      border-radius: 999px;
-      background: rgba(15, 23, 42, 0.92);
-      border: 1.5px solid rgba(74, 222, 128, 0.45);
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: #86efac;
-      letter-spacing: 0.03em;
-    }
-    .dot-live {
-      width: 8px;
-      height: 8px;
-      border-radius: 999px;
-      background: #4ade80;
-      box-shadow: 0 0 8px #4ade80;
-    }
-
-    /* 2-over-3 Poster Showcase Grid:
-       Row 1: The Fated V (span 3) + Cryptfall (span 3)
-       Row 2: Warehouse Logistics (span 2) + Market Volatility! (span 2) + Plushie Pals (span 2) */
-    .games-grid {
-      display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
-      gap: 24px;
-      align-items: stretch;
-    }
-    .games-grid > .game-card:nth-child(1),
-    .games-grid > .game-card:nth-child(2) {
-      grid-column: span 3;
-    }
-    .games-grid > .game-card:nth-child(3),
-    .games-grid > .game-card:nth-child(4),
-    .games-grid > .game-card:nth-child(5) {
-      grid-column: span 2;
-    }
-    @media (max-width: 1060px) {
-      .games-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .games-grid > .game-card:nth-child(n) { grid-column: span 1; }
-    }
-    @media (max-width: 720px) {
-      .games-grid { grid-template-columns: 1fr; }
-    }
-
-    /* Full-Clickable Poster Card Shell */
-    .game-card {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      cursor: pointer;
-      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease;
-    }
-    .game-card:hover {
-      transform: translateY(-7px) scale(1.01);
-    }
-    .game-card:active {
-      transform: translateY(-2px) scale(0.995);
-    }
-    .game-card:focus-visible {
-      outline: 3px solid #fde047;
-      outline-offset: 4px;
-    }
-
-    .art-banner {
-      position: relative;
-      overflow: hidden;
-      background: #090e1c;
-      flex: 1;
-    }
-    .games-grid > .game-card:nth-child(1) .art-banner,
-    .games-grid > .game-card:nth-child(2) .art-banner {
-      aspect-ratio: 16 / 9;
-    }
-    .games-grid > .game-card:nth-child(3) .art-banner,
-    .games-grid > .game-card:nth-child(4) .art-banner,
-    .games-grid > .game-card:nth-child(5) .art-banner {
-      aspect-ratio: 16 / 10;
-    }
-    .art-banner img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .game-card:hover .art-banner img {
-      transform: scale(1.045);
-    }
-
-    .title-plate {
-      padding: 18px 22px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-    }
-    .title-plate h2 {
-      margin: 0;
-      line-height: 1.05;
-    }
-    .play-chip {
-      width: 42px;
-      height: 42px;
-      flex-shrink: 0;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1rem;
-      font-weight: 900;
-      transition: transform 180ms ease, filter 180ms ease;
-    }
-    .game-card:hover .play-chip {
-      transform: scale(1.1);
-      filter: brightness(1.1);
-    }
-
-    /* =====================================================================
-       CARD 1: THE FATED V — 90s Gold-Trimmed Arcade Beat-'Em-Up Cabinet
-       ===================================================================== */
-    .game-card.fated {
-      border-radius: 14px;
-      background: linear-gradient(170deg, #1b1140 0%, #0d1229 100%);
-      border: 2.5px solid #f6c656;
-      box-shadow:
-        0 0 0 2px #090d20,
-        0 16px 38px rgba(139, 92, 246, 0.3),
-        inset 0 1px 0 rgba(254, 240, 138, 0.35);
-    }
-    .game-card.fated:hover {
-      box-shadow:
-        0 0 0 2px #090d20,
-        0 22px 48px rgba(246, 198, 86, 0.34),
-        0 0 28px rgba(168, 85, 247, 0.48);
-    }
-    .game-card.fated .art-banner {
-      border-bottom: 3px solid #f6c656;
-    }
-    .game-card.fated .art-banner::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: repeating-linear-gradient(
-        0deg,
-        rgba(9, 13, 32, 0.14) 0px,
-        rgba(9, 13, 32, 0.14) 1px,
-        transparent 1px,
-        transparent 4px
-      );
-      pointer-events: none;
-    }
-    .game-card.fated .title-plate {
-      background: linear-gradient(90deg, #150e33 0%, #1e1348 55%, #111630 100%);
-    }
-    .game-card.fated .title-plate h2 {
-      font-family: 'Russo One', Impact, sans-serif;
-      font-size: clamp(1.7rem, 2.5vw, 2.25rem);
-      font-style: italic;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      background: linear-gradient(180deg, #fffbeb 0%, #fde047 52%, #f59e0b 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 3px 0 #1e1042);
-    }
-    .game-card.fated .play-chip {
-      background: linear-gradient(180deg, #fde047 0%, #f59e0b 100%);
-      color: #090d20;
-      border-radius: 9px;
-      border: 2px solid #fef9c3;
-      box-shadow: 0 3px 0 #78350f;
-    }
-
-    /* =====================================================================
-       CARD 2: CRYPTFALL — Dark-Fantasy 16-Bit Gothic Dungeon Cartridge
-       ===================================================================== */
-    .game-card.cryptfall {
-      border-radius: 4px;
-      background: linear-gradient(180deg, #16101f 0%, #0b0810 100%);
-      border: 2.5px solid #9f1239;
-      box-shadow:
-        inset 0 0 0 2px rgba(244, 63, 94, 0.22),
-        0 16px 38px rgba(159, 18, 57, 0.36);
-    }
-    .game-card.cryptfall:hover {
-      box-shadow:
-        inset 0 0 0 2px rgba(244, 63, 94, 0.48),
-        0 22px 48px rgba(225, 29, 72, 0.46);
-    }
-    .game-card.cryptfall .art-banner {
-      border-bottom: 3px solid #881337;
-    }
-    .game-card.cryptfall .art-banner::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      box-shadow: inset 0 -26px 34px rgba(11, 8, 16, 0.85);
-      pointer-events: none;
-    }
-    .game-card.cryptfall .title-plate {
-      background: linear-gradient(180deg, #180d18 0%, #0c070f 100%);
-    }
-    .game-card.cryptfall .title-plate h2 {
-      font-family: 'Cinzel', Georgia, serif;
-      font-size: clamp(1.7rem, 2.5vw, 2.25rem);
-      font-weight: 900;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: #f8fafc;
-      text-shadow: 0 2px 14px rgba(244, 63, 94, 0.85), 0 3px 0 #4c0519;
-    }
-    .game-card.cryptfall .play-chip {
-      background: linear-gradient(180deg, #e11d48 0%, #881337 100%);
-      color: #fff1f2;
-      border-radius: 3px;
-      border: 1.5px solid #fda4af;
-      box-shadow: 0 3px 0 #4c0519;
-    }
-
-    /* =====================================================================
-       CARD 3: WAREHOUSE LOGISTICS — Industrial Safety-Hazard Steel Terminal
-       ===================================================================== */
-    .game-card.warehouse {
-      border-radius: 8px;
-      background: linear-gradient(180deg, #16202e 0%, #0f1722 100%);
-      border: 2.5px solid #475569;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.48);
-    }
-    .game-card.warehouse::before {
-      content: "";
-      display: block;
-      height: 10px;
-      width: 100%;
-      background: repeating-linear-gradient(
-        -45deg,
-        #facc15 0px,
-        #facc15 10px,
-        #0f172a 10px,
-        #0f172a 20px
-      );
-      border-bottom: 2px solid #090e1c;
-    }
-    .game-card.warehouse:hover {
-      border-color: #facc15;
-      box-shadow: 0 20px 38px rgba(250, 204, 21, 0.22);
-    }
-    .game-card.warehouse .art-banner {
-      border-bottom: 2.5px solid #334155;
-    }
-    .game-card.warehouse .title-plate {
-      background:
-        linear-gradient(rgba(51, 65, 85, 0.16) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(51, 65, 85, 0.16) 1px, transparent 1px),
-        #111a27;
-      background-size: 16px 16px;
-    }
-    .game-card.warehouse .title-plate h2 {
-      font-family: 'Chakra Petch', ui-monospace, sans-serif;
-      font-size: clamp(1.28rem, 1.8vw, 1.62rem);
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: #fde047;
-      text-shadow: 0 2px 0 #090e1c;
-    }
-    .game-card.warehouse .play-chip {
-      background: linear-gradient(180deg, #4ade80 0%, #16a34a 100%);
-      color: #052e16;
-      border-radius: 6px;
-      border: 2px solid #090e1c;
-      box-shadow: 0 3px 0 #090e1c;
-    }
-
-    /* =====================================================================
-       CARD 4: MARKET VOLATILITY! — Thick-Inked Comic-Book Wall Street Edition
-       ===================================================================== */
-    .game-card.market {
-      border-radius: 22px;
-      background: linear-gradient(180deg, #1d4ed8 0%, #172554 100%);
-      border: 3.5px solid #090e1c;
-      box-shadow: 6px 6px 0 #090e1c;
-    }
-    .game-card.market:hover {
-      box-shadow: 9px 11px 0 #090e1c, 0 18px 34px rgba(37, 99, 235, 0.36);
-    }
-    .game-card.market .art-banner {
-      border-bottom: 3.5px solid #090e1c;
-    }
-    .game-card.market .title-plate {
-      background:
-        radial-gradient(rgba(147, 197, 253, 0.16) 1.5px, transparent 1.5px),
-        linear-gradient(180deg, #1e40af 0%, #172554 100%);
-      background-size: 12px 12px, 100% 100%;
-    }
-    .game-card.market .title-plate h2 {
-      font-family: 'Bangers', 'Trebuchet MS', cursive;
-      font-size: clamp(1.75rem, 2.2vw, 2.15rem);
-      letter-spacing: 0.07em;
-      color: #fde047;
-      text-shadow:
-        -2px -2px 0 #090e1c,
-         2px -2px 0 #090e1c,
-        -2px  2px 0 #090e1c,
-         2px  2px 0 #090e1c,
-         0px  4px 0 #090e1c;
-    }
-    .game-card.market .play-chip {
-      background: #fde047;
-      color: #090e1c;
-      border-radius: 14px;
-      border: 3px solid #090e1c;
-      box-shadow: 0 3px 0 #090e1c;
-    }
-
-    /* =====================================================================
-       CARD 5: PLUSHIE PALS — Cozy Light-Cream Stitched Felt Storybook
-       ===================================================================== */
-    .game-card.plushie {
-      border-radius: 28px;
-      background: linear-gradient(180deg, #fff8ec 0%, #ffe6ee 100%);
-      border: 3.5px solid #4a3531;
-      box-shadow: 0 8px 0 #4a3531, 0 18px 34px rgba(251, 146, 60, 0.24);
-      color: #4a3531;
-    }
-    .game-card.plushie:hover {
-      box-shadow: 0 12px 0 #4a3531, 0 24px 40px rgba(244, 114, 182, 0.32);
-    }
-    .game-card.plushie .art-banner {
-      border-bottom: 3.5px dashed #d97706;
-      background: #fff1d6;
-    }
-    .game-card.plushie .title-plate {
-      background: linear-gradient(180deg, #fff7ea 0%, #ffe4ec 100%);
-    }
-    .game-card.plushie .title-plate h2 {
-      font-family: 'Fredoka', ui-rounded, sans-serif;
-      font-size: clamp(1.55rem, 2vw, 1.9rem);
-      font-weight: 700;
-      color: #7c2d12;
-      letter-spacing: 0.01em;
-    }
-    .game-card.plushie .play-chip {
-      background: linear-gradient(180deg, #ff9ebb 0%, #fb7185 100%);
-      color: #ffffff;
-      border-radius: 999px;
-      border: 3px solid #4a3531;
-      box-shadow: 0 3px 0 #4a3531;
-    }
-  </style>
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <div class="page-wrap">
-    <header class="hero">
-      <div class="hero-brand">
-        <div class="hero-logo" aria-hidden="true">
-          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#090E1C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="6" width="20" height="12" rx="4" fill="#1E293B" stroke="#090E1C"/>
-            <line x1="6" y1="12" x2="10" y2="12" stroke="#38BDF8" stroke-width="2.4"/>
-            <line x1="8" y1="10" x2="8" y2="14" stroke="#38BDF8" stroke-width="2.4"/>
-            <circle cx="15.5" cy="11" r="1.1" fill="#4ADE80" stroke="none"/>
-            <circle cx="18" cy="13" r="1.1" fill="#EF4444" stroke="none"/>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="The Game Arcade home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#090E1C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="6" width="20" height="12" rx="4" fill="#1E293B" stroke="#090E1C" />
+            <line x1="6" y1="12" x2="10" y2="12" stroke="#38BDF8" stroke-width="2.2" />
+            <line x1="8" y1="10" x2="8" y2="14" stroke="#38BDF8" stroke-width="2.2" />
+            <circle cx="15.5" cy="11" r="1.1" fill="#4ADE80" stroke="none" />
+            <circle cx="18" cy="13" r="1.1" fill="#EF4444" stroke="none" />
           </svg>
-        </div>
-        <h1>THE GAME ARCADE</h1>
-      </div>
-      <div class="hero-badge">
-        <span class="dot-live"></span>
-        <span>5 Playable Games</span>
-      </div>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">The Game Arcade</span>
+          <span class="brand-sub">Instant browser play · No installs</span>
+        </span>
+      </a>
+
+      <nav class="topbar-nav" aria-label="Arcade navigation">
+        <a class="topbar-link" href="#game-library">Library</a>
+        <span class="topbar-meta">5 Games</span>
+      </nav>
     </header>
 
-    <main class="games-grid">
-      <!-- GAME 1: THE FATED V -->
-      <a id="play-the-fated-five" class="game-card fated" href="/the-fated-five" aria-label="Play The Fated V">
-        <div class="art-banner">
-          <img src="/art/fated-five.svg?v=3" alt="THE FATED V logo" />
-        </div>
-        <div class="title-plate">
-          <h2>THE FATED V</h2>
-          <span class="play-chip" aria-hidden="true">▶</span>
-        </div>
-      </a>
+    <main>
+      <!-- FEATURED HERO: NEWEST GAME SPOTLIGHT -->
+      <section class="featured-section" aria-labelledby="featured-game-title">
+        <article class="hero-card">
+          <a
+            class="hero-media-link"
+            href="/the-fated-five"
+            aria-label="Play The Fated V"
+          >
+            <div class="hero-media-frame">
+              <img
+                src="/art/fated-five.svg?v=3"
+                alt="THE FATED V cover art"
+                width="640"
+                height="320"
+              />
+              <div class="hero-media-scrim" aria-hidden="true"></div>
+              <span class="hero-stamp">New Release</span>
+              <div class="hero-media-play-overlay" aria-hidden="true">
+                <span class="hero-media-play-pill">
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor">
+                    <path d="M4 2.5v11l9.5-5.5L4 2.5z" />
+                  </svg>
+                  Launch Game
+                </span>
+              </div>
+            </div>
+          </a>
 
-      <!-- GAME 2: CRYPTFALL -->
-      <a id="play-cryptfall" class="game-card cryptfall" href="/cryptfall" aria-label="Play Cryptfall">
-        <div class="art-banner">
-          <img src="/art/cryptfall.svg?v=2" alt="Cryptfall pixel-art dungeoneers Rowan, Aldric, and Lyra" />
-        </div>
-        <div class="title-plate">
-          <h2>CRYPTFALL</h2>
-          <span class="play-chip" aria-hidden="true">▶</span>
-        </div>
-      </a>
+          <div class="hero-content">
+            <p class="hero-kicker">Featured Spotlight</p>
+            <h1 id="featured-game-title" class="hero-title">THE FATED V</h1>
+            <p class="hero-summary">
+              Side-scrolling arcade beat 'em up featuring five playable heroes, rapid attack combos, aerial leaps, special moves, and a boss battle across the Starport Promenade.
+            </p>
 
-      <!-- GAME 3: WAREHOUSE LOGISTICS -->
-      <a id="play-warehouse-logistics" class="game-card warehouse" href="/warehouse-logistics" aria-label="Play Warehouse Logistics">
-        <div class="art-banner">
-          <img src="/art/warehouse.svg?v=2" alt="Warehouse Logistics pallet jack operator and racks" />
-        </div>
-        <div class="title-plate">
-          <h2>WAREHOUSE LOGISTICS</h2>
-          <span class="play-chip" aria-hidden="true">▶</span>
-        </div>
-      </a>
+            <div class="tag-row" aria-label="Genre and controls">
+              <span class="tag">
+                <span class="tag-dot dot-gold" aria-hidden="true"></span>
+                Beat 'Em Up
+              </span>
+              <span class="tag">5 Playable Heroes</span>
+              <span class="tag tag-controls">WASD · J/K/L · Touch</span>
+            </div>
 
-      <!-- GAME 4: MARKET VOLATILITY! -->
-      <a id="play-market-volatility" class="game-card market" href="/market-volatility" aria-label="Play Market Volatility!">
-        <div class="art-banner">
-          <img src="/art/market-volatility.svg?v=2" alt="Market Volatility Golden Bull Tycoon vs Robo-Broker AI" />
-        </div>
-        <div class="title-plate">
-          <h2>MARKET VOLATILITY!</h2>
-          <span class="play-chip" aria-hidden="true">▶</span>
-        </div>
-      </a>
+            <div class="hero-actions">
+              <a
+                id="play-the-fated-five"
+                class="btn-hero-play"
+                href="/the-fated-five"
+                aria-label="Play The Fated V"
+              >
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path d="M4 2.5v11l9.5-5.5L4 2.5z" />
+                </svg>
+                <span>Play The Fated V</span>
+              </a>
+              <span class="hero-hint">Desktop &amp; mobile ready</span>
+            </div>
+          </div>
+        </article>
+      </section>
 
-      <!-- GAME 5: PLUSHIE PALS -->
-      <a id="play-plushie-pals" class="game-card plushie" href="/plushie-pals" aria-label="Play Plushie Pals">
-        <div class="art-banner">
-          <img src="/art/plushie-pals.svg?v=2" alt="Plushie Pals stitched teddy bear and lavender bunny" />
+      <!-- BROWSE LIBRARY GRID -->
+      <section id="game-library" class="library-section" aria-labelledby="library-heading">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <h2 id="library-heading" class="section-title">Arcade Library</h2>
+            <span id="library-count" class="section-count">4 games</span>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter games by genre">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="action" aria-pressed="false">Action</button>
+            <button type="button" class="filter-btn" data-filter="strategy" aria-pressed="false">Strategy</button>
+            <button type="button" class="filter-btn" data-filter="cozy" aria-pressed="false">Cozy</button>
+          </div>
         </div>
-        <div class="title-plate">
-          <h2>Plushie Pals</h2>
-          <span class="play-chip" aria-hidden="true">▶</span>
+
+        <div class="games-grid" id="games-grid">
+          <!-- GAME 2: CRYPTFALL -->
+          <a
+            id="play-cryptfall"
+            class="game-card"
+            data-category="action"
+            href="/cryptfall"
+            aria-label="Play Cryptfall"
+          >
+            <div class="card-media">
+              <img
+                src="/art/cryptfall.svg?v=2"
+                alt="Cryptfall pixel-art dungeoneers Rowan, Aldric, and Lyra"
+                width="640"
+                height="320"
+                loading="lazy"
+              />
+              <span class="card-hover-cta" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 16 16" fill="currentColor">
+                  <path d="M4 2.5v11l9.5-5.5L4 2.5z" />
+                </svg>
+                Play Now
+              </span>
+            </div>
+            <div class="card-body">
+              <div class="tag-row">
+                <span class="tag">
+                  <span class="tag-dot dot-crimson" aria-hidden="true"></span>
+                  Roguelite Action
+                </span>
+                <span class="tag tag-controls">WASD / Touch</span>
+              </div>
+              <h3 class="card-title">CRYPTFALL</h3>
+              <p class="card-desc">
+                Survivors-style dungeon crawler with procedural floors, stacking auto-fire weapons, hidden vaults, and multi-phase bosses.
+              </p>
+              <div class="card-footer">
+                <span class="card-meta-note">Procedural floors · 4 bosses</span>
+                <span class="card-play-trigger" aria-hidden="true">
+                  Play
+                  <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor">
+                    <path d="M5 3l6 5-6 5V3z" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </a>
+
+          <!-- GAME 3: WAREHOUSE LOGISTICS -->
+          <a
+            id="play-warehouse-logistics"
+            class="game-card"
+            data-category="strategy"
+            href="/warehouse-logistics"
+            aria-label="Play Warehouse Logistics"
+          >
+            <div class="card-media">
+              <img
+                src="/art/warehouse.svg?v=2"
+                alt="Warehouse Logistics pallet jack operator and racks"
+                width="640"
+                height="320"
+                loading="lazy"
+              />
+              <span class="card-hover-cta" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 16 16" fill="currentColor">
+                  <path d="M4 2.5v11l9.5-5.5L4 2.5z" />
+                </svg>
+                Play Now
+              </span>
+            </div>
+            <div class="card-body">
+              <div class="tag-row">
+                <span class="tag">
+                  <span class="tag-dot dot-emerald" aria-hidden="true"></span>
+                  Logistics Sim
+                </span>
+                <span class="tag tag-controls">Click / Tap</span>
+              </div>
+              <h3 class="card-title">WAREHOUSE LOGISTICS</h3>
+              <p class="card-desc">
+                Haul incoming pallets, sort color-coded SKUs onto racks, ship timed dock orders, and upgrade your gear between shifts.
+              </p>
+              <div class="card-footer">
+                <span class="card-meta-note">Timed shifts · Gear upgrades</span>
+                <span class="card-play-trigger" aria-hidden="true">
+                  Play
+                  <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor">
+                    <path d="M5 3l6 5-6 5V3z" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </a>
+
+          <!-- GAME 4: MARKET VOLATILITY! -->
+          <a
+            id="play-market-volatility"
+            class="game-card"
+            data-category="strategy"
+            href="/market-volatility"
+            aria-label="Play Market Volatility!"
+          >
+            <div class="card-media">
+              <img
+                src="/art/market-volatility.svg?v=2"
+                alt="Market Volatility Golden Bull Tycoon vs Robo-Broker AI"
+                width="640"
+                height="320"
+                loading="lazy"
+              />
+              <span class="card-hover-cta" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 16 16" fill="currentColor">
+                  <path d="M4 2.5v11l9.5-5.5L4 2.5z" />
+                </svg>
+                Play Now
+              </span>
+            </div>
+            <div class="card-body">
+              <div class="tag-row">
+                <span class="tag">
+                  <span class="tag-dot dot-sky" aria-hidden="true"></span>
+                  Card Strategy
+                </span>
+                <span class="tag tag-controls">Mouse / Touch</span>
+              </div>
+              <h3 class="card-title">MARKET VOLATILITY!</h3>
+              <p class="card-desc">
+                Outsmart the Robo-Broker AI in a multi-market strategy card game driven by shifting macro events and portfolio plays.
+              </p>
+              <div class="card-footer">
+                <span class="card-meta-note">Player vs. AI · Tutorial</span>
+                <span class="card-play-trigger" aria-hidden="true">
+                  Play
+                  <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor">
+                    <path d="M5 3l6 5-6 5V3z" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </a>
+
+          <!-- GAME 5: PLUSHIE PALS -->
+          <a
+            id="play-plushie-pals"
+            class="game-card"
+            data-category="cozy"
+            href="/plushie-pals"
+            aria-label="Play Plushie Pals"
+          >
+            <div class="card-media">
+              <img
+                src="/art/plushie-pals.svg?v=2"
+                alt="Plushie Pals stitched teddy bear and lavender bunny"
+                width="640"
+                height="320"
+                loading="lazy"
+              />
+              <span class="card-hover-cta" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 16 16" fill="currentColor">
+                  <path d="M4 2.5v11l9.5-5.5L4 2.5z" />
+                </svg>
+                Play Now
+              </span>
+            </div>
+            <div class="card-body">
+              <div class="tag-row">
+                <span class="tag">
+                  <span class="tag-dot dot-rose" aria-hidden="true"></span>
+                  Cozy Companion
+                </span>
+                <span class="tag tag-controls">Tap / Camera</span>
+              </div>
+              <h3 class="card-title">Plushie Pals</h3>
+              <p class="card-desc">
+                Relaxed storybook playroom featuring stitched plushie friends designed for casual tapping and interactive play.
+              </p>
+              <div class="card-footer">
+                <span class="card-meta-note">Interactive playroom · All ages</span>
+                <span class="card-play-trigger" aria-hidden="true">
+                  Play
+                  <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor">
+                    <path d="M5 3l6 5-6 5V3z" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </a>
         </div>
-      </a>
+      </section>
     </main>
+
+    <footer class="arcade-footer">
+      <p>The Game Arcade · 5 playable indie web games</p>
+      <p>All games launch full-screen directly in your browser</p>
+    </footer>
   </div>
+
+  <script>
+    (() => {
+      const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
+      const cards = Array.from(document.querySelectorAll('#games-grid .game-card'));
+      const countEl = document.getElementById('library-count');
+
+      function applyFilter(category) {
+        let visibleCount = 0;
+        cards.forEach((card) => {
+          const matches = category === 'all' || card.dataset.category === category;
+          card.hidden = !matches;
+          if (matches) visibleCount += 1;
+        });
+
+        filterButtons.forEach((btn) => {
+          btn.setAttribute('aria-pressed', String(btn.dataset.filter === category));
+        });
+
+        if (countEl) {
+          countEl.textContent = visibleCount === 1 ? '1 game' : `${visibleCount} games`;
+        }
+      }
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => applyFilter(btn.dataset.filter || 'all'));
+      });
+    })();
+  </script>
 </body>
 </html>
