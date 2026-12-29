@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <defs>
+    <linearGradient id="pp-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff1d6"/>
+      <stop offset="55%" stop-color="#ffdce5"/>
+      <stop offset="100%" stop-color="#fbcfe8"/>
+    </linearGradient>
+    <radialGradient id="pp-sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff9c4"/>
+      <stop offset="60%" stop-color="#fde047" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fde047" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Warm Pastel Nursery Sky -->
+  <rect width="640" height="320" fill="url(#pp-sky)"/>
+  <circle cx="520" cy="74" r="96" fill="url(#pp-sun)"/>
+
+  <!-- Cozy Soft Playroom Hills & Rug -->
+  <path d="M0 246 Q320 210 640 246 L640 320 L0 320 Z" fill="#fef08a" stroke="#4a3531" stroke-width="4"/>
+  <ellipse cx="320" cy="288" rx="220" ry="30" fill="#fffbeb" stroke="#f59e0b" stroke-width="3" stroke-dasharray="10 8"/>
+
+  <!-- Smiling Storybook Sun -->
+  <g transform="translate(534, 72)">
+    <g stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round">
+      <line x1="0" y1="-44" x2="0" y2="-34"/><line x1="0" y1="34" x2="0" y2="44"/>
+      <line x1="-44" y1="0" x2="-34" y2="0"/><line x1="34" y1="0" x2="44" y2="0"/>
+      <line x1="-31" y1="-31" x2="-24" y2="-24"/><line x1="24" y1="24" x2="31" y2="31"/>
+      <line x1="31" y1="-31" x2="24" y2="-24"/><line x1="-24" y1="24" x2="-31" y2="31"/>
+    </g>
+    <circle cx="0" cy="0" r="28" fill="#fff099" stroke="#4a3531" stroke-width="3.5"/>
+    <circle cx="-9" cy="-3" r="3" fill="#4a3531"/>
+    <circle cx="9" cy="-3" r="3" fill="#4a3531"/>
+    <path d="M-8 7 Q0 14 8 7" fill="none" stroke="#4a3531" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Fluffy Cream Clouds -->
+  <g fill="#fffdf7" stroke="#4a3531" stroke-width="3">
+    <path d="M44 82 C44 64 68 58 80 68 C88 48 122 50 128 70 C144 70 150 92 132 94 L56 94 C44 94 44 82 44 82 Z"/>
+    <path d="M324 58 C324 44 344 40 354 48 C362 34 388 36 394 50 C406 50 410 68 396 70 L334 70 C324 70 324 58 324 58 Z"/>
+  </g>
+
+  <!-- =========================================================
+       PLUSHIE PAL 1 (LEFT): LAVENDER BUNNY STUFFY
+       ========================================================= -->
+  <g transform="translate(178, 174)">
+    <ellipse cx="0" cy="108" rx="54" ry="12" fill="#4a3531" opacity="0.16"/>
+    <!-- Long Floppy Ears -->
+    <ellipse cx="-22" cy="-64" rx="16" ry="42" transform="rotate(-14 -22 -64)" fill="#ddd6fe" stroke="#4a3531" stroke-width="4"/>
+    <ellipse cx="-22" cy="-64" rx="8" ry="26" transform="rotate(-14 -22 -64)" fill="#f9a8d4"/>
+    <ellipse cx="24" cy="-62" rx="16" ry="42" transform="rotate(14 24 -62)" fill="#ddd6fe" stroke="#4a3531" stroke-width="4"/>
+    <ellipse cx="24" cy="-62" rx="8" ry="26" transform="rotate(14 24 -62)" fill="#f9a8d4"/>
+    <!-- Cozy Plush Body & Stitched Belly -->
+    <ellipse cx="0" cy="60" rx="46" ry="48" fill="#ddd6fe" stroke="#4a3531" stroke-width="4"/>
+    <ellipse cx="0" cy="64" rx="28" ry="30" fill="#fffdf7" stroke="#c4b5fd" stroke-width="2.5" stroke-dasharray="6 5"/>
+    <!-- Little Paws -->
+    <ellipse cx="-44" cy="48" rx="16" ry="13" transform="rotate(-24 -44 48)" fill="#ddd6fe" stroke="#4a3531" stroke-width="3.6"/>
+    <ellipse cx="44" cy="48" rx="16" ry="13" transform="rotate(24 44 48)" fill="#ddd6fe" stroke="#4a3531" stroke-width="3.6"/>
+    <!-- Cute Round Bunny Head -->
+    <circle cx="0" cy="-2" r="44" fill="#ddd6fe" stroke="#4a3531" stroke-width="4"/>
+    <circle cx="-16" cy="-6" r="5" fill="#4a3531"/>
+    <circle cx="-17.5" cy="-8" r="1.8" fill="#ffffff"/>
+    <circle cx="16" cy="-6" r="5" fill="#4a3531"/>
+    <circle cx="14.5" cy="-8" r="1.8" fill="#ffffff"/>
+    <circle cx="-26" cy="8" r="8" fill="#f9a8d4" opacity="0.75"/>
+    <circle cx="26" cy="8" r="8" fill="#f9a8d4" opacity="0.75"/>
+    <ellipse cx="0" cy="6" rx="6.5" ry="4.5" fill="#fb7185"/>
+    <path d="M-9 15 Q0 23 9 15" fill="none" stroke="#4a3531" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- =========================================================
+       PLUSHIE PAL 2 (CENTER): STITCHED GOLDEN TEDDY BEAR MASCOT
+       ========================================================= -->
+  <g transform="translate(342, 168)">
+    <ellipse cx="0" cy="116" rx="68" ry="15" fill="#4a3531" opacity="0.18"/>
+    <!-- Bear Ears -->
+    <circle cx="-42" cy="-50" r="22" fill="#f5b982" stroke="#4a3531" stroke-width="4.2"/>
+    <circle cx="-42" cy="-50" r="12" fill="#fde68a"/>
+    <circle cx="42" cy="-50" r="22" fill="#f5b982" stroke="#4a3531" stroke-width="4.2"/>
+    <circle cx="42" cy="-50" r="12" fill="#fde68a"/>
+    <!-- Bear Plush Body -->
+    <ellipse cx="0" cy="68" rx="56" ry="54" fill="#f5b982" stroke="#4a3531" stroke-width="4.2"/>
+    <ellipse cx="0" cy="70" rx="34" ry="34" fill="#fff3d6" stroke="#d97706" stroke-width="2.5" stroke-dasharray="7 5"/>
+    <!-- Little Stitched Heart Patch -->
+    <path d="M18 52 C18 46 26 46 26 52 C26 46 34 46 34 52 C34 58 26 64 26 64 C26 64 18 58 18 52 Z" fill="#ff7a90" stroke="#4a3531" stroke-width="2"/>
+    <!-- Waving Paws -->
+    <ellipse cx="-56" cy="46" rx="20" ry="15" transform="rotate(-28 -56 46)" fill="#f5b982" stroke="#4a3531" stroke-width="4"/>
+    <ellipse cx="56" cy="46" rx="20" ry="15" transform="rotate(28 56 46)" fill="#f5b982" stroke="#4a3531" stroke-width="4"/>
+    <!-- Bear Head -->
+    <circle cx="0" cy="-4" r="56" fill="#f5b982" stroke="#4a3531" stroke-width="4.2"/>
+    <!-- Snout -->
+    <ellipse cx="0" cy="14" rx="24" ry="18" fill="#fff3d6"/>
+    <ellipse cx="0" cy="8" rx="9" ry="6.2" fill="#4a3531"/>
+    <path d="M-11 20 Q0 30 11 20" fill="none" stroke="#4a3531" stroke-width="3.6" stroke-linecap="round"/>
+    <!-- Twinkling Button Eyes & Rosy Cheeks -->
+    <circle cx="-21" cy="-10" r="6.5" fill="#4a3531"/>
+    <circle cx="-23" cy="-12.5" r="2.2" fill="#ffffff"/>
+    <circle cx="21" cy="-10" r="6.5" fill="#4a3531"/>
+    <circle cx="19" cy="-12.5" r="2.2" fill="#ffffff"/>
+    <circle cx="-33" cy="8" r="10" fill="#ff7a90" opacity="0.65"/>
+    <circle cx="33" cy="8" r="10" fill="#ff7a90" opacity="0.65"/>
+    <!-- Mint Bowtie -->
+    <polygon points="-22,44 0,53 -22,62" fill="#5ce1b8" stroke="#4a3531" stroke-width="3.2" stroke-linejoin="round"/>
+    <polygon points="22,44 0,53 22,62" fill="#5ce1b8" stroke="#4a3531" stroke-width="3.2" stroke-linejoin="round"/>
+    <circle cx="0" cy="53" r="7" fill="#ffd84d" stroke="#4a3531" stroke-width="3"/>
+  </g>
+
+  <!-- Magic Sparkle Wand & Floating Stars (Right) -->
+  <g transform="translate(498, 206)">
+    <line x1="-26" y1="42" x2="18" y2="-8" stroke="#b892ff" stroke-width="13" stroke-linecap="round"/>
+    <line x1="-26" y1="42" x2="18" y2="-8" stroke="#4a3531" stroke-width="4" stroke-linecap="round"/>
+    <path d="M24 -40 L32 -18 L54 -10 L32 -2 L24 20 L16 -2 L-6 -10 L16 -18 Z" fill="#ffd84d" stroke="#4a3531" stroke-width="3.8" stroke-linejoin="round"/>
+  </g>
+  <path d="M254 58 L260 72 L274 78 L260 84 L254 98 L248 84 L234 78 L248 72 Z" fill="#ffd84d" stroke="#4a3531" stroke-width="2.8" stroke-linejoin="round"/>
+  <circle cx="438" cy="96" r="7" fill="#ff7a90" stroke="#4a3531" stroke-width="2.4"/>
+  <circle cx="576" cy="176" r="7" fill="#5ce1b8" stroke="#4a3531" stroke-width="2.4"/>
+</svg>

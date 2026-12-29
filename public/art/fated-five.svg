@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <defs>
+    <!-- Deep Cosmic Arcade Backdrop -->
+    <linearGradient id="bg-sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060916"/>
+      <stop offset="48%" stop-color="#19103d"/>
+      <stop offset="100%" stop-color="#090e24"/>
+    </linearGradient>
+    <radialGradient id="bg-aura" cx="50%" cy="56%" r="52%">
+      <stop offset="0%" stop-color="#f6c656" stop-opacity="0.42"/>
+      <stop offset="38%" stop-color="#a855f7" stop-opacity="0.26"/>
+      <stop offset="75%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#060916" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Chiseled Molten Gold Gradients for the Roman V -->
+    <linearGradient id="gold-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="32%" stop-color="#fde047"/>
+      <stop offset="72%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="gold-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="55%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <linearGradient id="gold-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#fde047"/>
+      <stop offset="70%" stop-color="#fff7cc"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Chrome / Starlight Metallic Gradient for FATED -->
+    <linearGradient id="chrome-text" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="44%" stop-color="#e0f2fe"/>
+      <stop offset="50%" stop-color="#93c5fd"/>
+      <stop offset="72%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+
+    <!-- Energy Glow Filter -->
+    <filter id="glow-gold" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glow-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Cosmic Background -->
+  <rect width="640" height="320" fill="url(#bg-sky)"/>
+  <rect width="640" height="320" fill="url(#bg-aura)"/>
+
+  <!-- Subtle Geometric Starburst Rays -->
+  <g opacity="0.14">
+    <polygon points="320,175 18,0 132,0" fill="#fde047"/>
+    <polygon points="320,175 508,0 622,0" fill="#fde047"/>
+    <polygon points="320,175 0,115 0,205" fill="#a855f7"/>
+    <polygon points="320,175 640,115 640,205" fill="#38bdf8"/>
+    <polygon points="320,175 100,320 210,320" fill="#a855f7"/>
+    <polygon points="320,175 430,320 540,320" fill="#f97316"/>
+  </g>
+
+  <!-- Sweeping Cosmic Orbital Ring Behind Crest -->
+  <ellipse cx="320" cy="184" rx="236" ry="56" transform="rotate(-8 320 184)" fill="none" stroke="#c084fc" stroke-width="2" stroke-opacity="0.38"/>
+  <ellipse cx="320" cy="184" rx="212" ry="44" transform="rotate(7 320 184)" fill="none" stroke="#f6c656" stroke-width="1.8" stroke-opacity="0.42"/>
+
+  <!-- Subtle Starfield + 5 Hero-Color Sparkle Gems -->
+  <g opacity="0.55" fill="#e2e8f0">
+    <circle cx="52" cy="48" r="1.8"/><circle cx="118" cy="34" r="1.4"/><circle cx="540" cy="40" r="1.8"/>
+    <circle cx="592" cy="76" r="1.5"/><circle cx="72" cy="256" r="1.6"/><circle cx="568" cy="264" r="1.8"/>
+    <circle cx="144" cy="284" r="1.3"/><circle cx="498" cy="288" r="1.4"/>
+  </g>
+  <!-- 5 Hero-Color Diamond Sparks (Cyan, Violet, Gold, Emerald, Crimson) -->
+  <g filter="url(#glow-soft)">
+    <polygon points="94,162 100,152 106,162 100,172" fill="#38bdf8"/>
+    <polygon points="154,234 160,224 166,234 160,244" fill="#c084fc"/>
+    <polygon points="320,14 326,24 320,34 314,24" fill="#fde047"/>
+    <polygon points="480,234 486,224 492,234 486,244" fill="#4ade80"/>
+    <polygon points="540,162 546,152 552,162 546,172" fill="#fb7185"/>
+  </g>
+
+  <!-- ===================================================================
+       COLOSSAL CHISELED ROMAN "V" CREST (Centerpiece)
+       =================================================================== -->
+  <g filter="url(#glow-gold)" opacity="0.5">
+    <polygon points="212,138 278,138 320,232 362,138 428,138 320,296" fill="#f59e0b"/>
+  </g>
+
+  <!-- Winged Accent Blades Behind the V -->
+  <g stroke="#070a18" stroke-width="3.5" stroke-linejoin="round">
+    <polygon points="152,188 242,180 264,212 184,214" fill="#3b0764"/>
+    <polygon points="488,188 398,180 376,212 456,214" fill="#3b0764"/>
+    <polygon points="168,195 238,189 248,203 190,204" fill="#a855f7" stroke="none" opacity="0.75"/>
+    <polygon points="472,195 402,189 392,203 450,204" fill="#38bdf8" stroke="none" opacity="0.75"/>
+  </g>
+
+  <!-- 3D Extruded Dark-Bronze Shadow Base of Roman V -->
+  <polygon
+    points="200,136 282,136 320,222 358,136 440,136 426,154 326,304 314,304 214,154"
+    fill="#070a18"
+    transform="translate(0, 6)"
+  />
+
+  <!-- Main Chiseled Gold Roman V with Serif Wings & Beveled Facets -->
+  <g stroke="#070a18" stroke-width="4.5" stroke-linejoin="round">
+    <!-- Left Arm: Outer Bright Facet & Inner Burnished Facet -->
+    <polygon points="196,136 244,136 320,296 290,248 214,152" fill="url(#gold-light)"/>
+    <polygon points="244,136 278,136 320,226 320,296" fill="url(#gold-dark)"/>
+    <!-- Right Arm: Outer Burnished Facet & Inner Bright Facet -->
+    <polygon points="362,136 396,136 320,296 320,226" fill="url(#gold-light)"/>
+    <polygon points="396,136 444,136 426,152 350,248 320,296" fill="url(#gold-dark)"/>
+  </g>
+  <!-- Crisp Specular Rim Highlights on the V -->
+  <polyline points="205,141 243,141 317,288" fill="none" stroke="#fffbeb" stroke-width="2.2" opacity="0.85"/>
+  <polyline points="365,141 394,141 323,288" fill="none" stroke="#fef08a" stroke-width="2" opacity="0.75"/>
+
+  <!-- ===================================================================
+       HEADER: ━━━ THE ━━━
+       =================================================================== -->
+  <rect x="136" y="54" width="122" height="3.5" rx="1.75" fill="url(#gold-bar)"/>
+  <rect x="382" y="54" width="122" height="3.5" rx="1.75" fill="url(#gold-bar)"/>
+  <!-- Flanking Gold Diamonds -->
+  <polygon points="262,56 267,51 272,56 267,61" fill="#fde047"/>
+  <polygon points="368,56 373,51 378,56 373,61" fill="#fde047"/>
+
+  <!-- Sculpted Vector Letters: T H E (centered x=280..360, y=43..67) -->
+  <g fill="#fef9c3" stroke="#070a18" stroke-width="5" paint-order="stroke" stroke-linejoin="round">
+    <!-- T -->
+    <path d="M279,44 H303 V50 H295 V67 H287 V50 H279 Z"/>
+    <!-- H -->
+    <path d="M309,44 H317 V53 H325 V44 H333 V67 H325 V59 H317 V67 H309 Z"/>
+    <!-- E -->
+    <path d="M339,44 H361 V50 H347 V53 H358 V58 H347 V61 H361 V67 H339 Z"/>
+  </g>
+
+  <!-- ===================================================================
+       HEROIC ARCADE WORDMARK: F A T E D (Slanted, Extruded, Chrome-Beveled)
+       =================================================================== -->
+  <g transform="translate(320, 114) skewX(-10) translate(-320, -114)">
+    <!-- 3D Extruded Deep Shadow -->
+    <g transform="translate(6, 8)" fill="#070a18" stroke="#070a18" stroke-width="10" stroke-linejoin="round">
+      <path d="M138,76 H198 V93 H157 V106 H190 V122 H157 V150 H138 Z"/>
+      <path fill-rule="evenodd" d="M227,76 H251 L274,150 H253 L247,132 H231 L225,150 H204 Z M239,94 L245,117 H233 Z"/>
+      <path d="M280,76 H342 V93 H321 V150 H301 V93 H280 Z"/>
+      <path d="M352,76 H412 V93 H371 V105 H405 V121 H371 V133 H412 V150 H352 Z"/>
+      <path fill-rule="evenodd" d="M426,76 H472 L490,94 V132 L472,150 H426 Z M445,93 H465 L472,100 V126 L465,133 H445 Z"/>
+    </g>
+
+    <!-- Violet-Gold Mid Rim Shadow -->
+    <g transform="translate(3, 4)" fill="#5b21b6" stroke="#f59e0b" stroke-width="5" stroke-linejoin="round">
+      <path d="M138,76 H198 V93 H157 V106 H190 V122 H157 V150 H138 Z"/>
+      <path fill-rule="evenodd" d="M227,76 H251 L274,150 H253 L247,132 H231 L225,150 H204 Z M239,94 L245,117 H233 Z"/>
+      <path d="M280,76 H342 V93 H321 V150 H301 V93 H280 Z"/>
+      <path d="M352,76 H412 V93 H371 V105 H405 V121 H371 V133 H412 V150 H352 Z"/>
+      <path fill-rule="evenodd" d="M426,76 H472 L490,94 V132 L472,150 H426 Z M445,93 H465 L472,100 V126 L465,133 H445 Z"/>
+    </g>
+
+    <!-- Primary Metallic Chrome Letterforms -->
+    <g fill="url(#chrome-text)" stroke="#070a18" stroke-width="7.5" paint-order="stroke" stroke-linejoin="round">
+      <!-- F -->
+      <path d="M138,76 H198 V93 H157 V106 H190 V122 H157 V150 H138 Z"/>
+      <!-- A -->
+      <path fill-rule="evenodd" d="M227,76 H251 L274,150 H253 L247,132 H231 L225,150 H204 Z M239,94 L245,117 H233 Z"/>
+      <!-- T -->
+      <path d="M280,76 H342 V93 H321 V150 H301 V93 H280 Z"/>
+      <!-- E -->
+      <path d="M352,76 H412 V93 H371 V105 H405 V121 H371 V133 H412 V150 H352 Z"/>
+      <!-- D -->
+      <path fill-rule="evenodd" d="M426,76 H472 L490,94 V132 L472,150 H426 Z M445,93 H465 L472,100 V126 L465,133 H445 Z"/>
+    </g>
+  </g>
+
+  <!-- Razor-Sharp Lens Star Flares on the Crest -->
+  <g filter="url(#glow-soft)">
+    <!-- Upper-Left Gold Flare -->
+    <path d="M202,136 L205,122 L208,136 L222,139 L208,142 L205,156 L202,142 L188,139 Z" fill="#ffffff"/>
+    <!-- Bottom Tip Flare on the V -->
+    <path d="M320,280 L323,292 L336,295 L323,298 L320,310 L317,298 L304,295 L317,292 Z" fill="#fef08a"/>
+    <!-- Upper-Right Chrome Gleam on D -->
+    <path d="M482,78 L484,68 L486,78 L496,80 L486,82 L484,92 L482,82 L472,80 Z" fill="#ffffff" opacity="0.9"/>
+  </g>
+</svg>

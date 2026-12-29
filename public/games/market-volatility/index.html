@@ -1,0 +1,1185 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F1624'/%3E%3Cpolyline points='26 10 17 19 12 14 6 20' fill='none' stroke='%233B82F6' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='20 10 26 10 26 16' fill='none' stroke='%233B82F6' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <title>Market Volatility — Strategic Portfolio Card Game</title>
+    <meta
+      name="description"
+      content="Play Market Volatility, a dark-mode fintech strategy card game pitting your multi-market portfolio against an AI opponent through shifting macro events."
+    />
+    
+    <style>
+*,:before,:after{--tw-border-spacing-x: 0;--tw-border-spacing-y: 0;--tw-translate-x: 0;--tw-translate-y: 0;--tw-rotate: 0;--tw-skew-x: 0;--tw-skew-y: 0;--tw-scale-x: 1;--tw-scale-y: 1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness: proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width: 0px;--tw-ring-offset-color: #fff;--tw-ring-color: rgb(59 130 246 / .5);--tw-ring-offset-shadow: 0 0 #0000;--tw-ring-shadow: 0 0 #0000;--tw-shadow: 0 0 #0000;--tw-shadow-colored: 0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x: 0;--tw-border-spacing-y: 0;--tw-translate-x: 0;--tw-translate-y: 0;--tw-rotate: 0;--tw-skew-x: 0;--tw-skew-y: 0;--tw-scale-x: 1;--tw-scale-y: 1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness: proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width: 0px;--tw-ring-offset-color: #fff;--tw-ring-color: rgb(59 130 246 / .5);--tw-ring-offset-shadow: 0 0 #0000;--tw-ring-shadow: 0 0 #0000;--tw-shadow: 0 0 #0000;--tw-shadow-colored: 0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }*,:before,:after{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}:before,:after{--tw-content: ""}html,:host{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:JetBrains Mono,ui-monospace,SFMono-Regular,Menlo,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dl,dd,h1,h2,h3,h4,h5,h6,hr,figure,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}ol,ul,menu{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}button,[role=button]{cursor:pointer}:disabled{cursor:default}img,svg,video,canvas,audio,iframe,embed,object{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}html,body{background-color:#101935;background-image:radial-gradient(rgba(148,163,184,.1) 1.5px,transparent 1.5px);background-size:22px 22px;color:#f8fafc;font-family:ui-rounded,Hiragino Maru Gothic ProN,Quicksand,Trebuchet MS,system-ui,sans-serif}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{top:0;right:0;bottom:0;left:0}.left-1{left:.25rem}.left-1\.5{left:.375rem}.right-1{right:.25rem}.top-0{top:0}.top-1{top:.25rem}.top-1\.5{top:.375rem}.z-30{z-index:30}.z-50{z-index:50}.z-\[70\]{z-index:70}.col-span-full{grid-column:1 / -1}.mx-auto{margin-left:auto;margin-right:auto}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.ml-0\.5{margin-left:.125rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-2\.5{margin-top:.625rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-\[64px\]{height:64px}.h-\[72px\]{height:72px}.h-\[88px\]{height:88px}.h-full{height:100%}.max-h-64{max-height:16rem}.max-h-72{max-height:18rem}.max-h-\[85vh\]{max-height:85vh}.min-h-0{min-height:0px}.min-h-\[20px\]{min-height:20px}.min-h-\[234px\]{min-height:234px}.min-h-\[300px\]{min-height:300px}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-14{width:3.5rem}.w-16{width:4rem}.w-2\.5{width:.625rem}.w-3{width:.75rem}.w-4{width:1rem}.w-6{width:1.5rem}.w-72{width:18rem}.w-\[192px\]{width:192px}.w-full{width:100%}.min-w-0{min-width:0px}.min-w-\[30px\]{min-width:30px}.min-w-\[34px\]{min-width:34px}.max-w-2xl{max-width:42rem}.max-w-\[1440px\]{max-width:1440px}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.-translate-y-1\.5{--tw-translate-y: -.375rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skew(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skew(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}.cursor-default{cursor:default}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.resize{resize:both}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:.125rem}.gap-1{gap:.25rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-3\.5{gap:.875rem}.gap-4{gap:1rem}.gap-8{gap:2rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse: 0;margin-top:calc(.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem * var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse: 0;margin-top:calc(.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem * var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse: 0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-words{overflow-wrap:break-word}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-b-\[3px\]{border-bottom-width:3px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-dashed{border-style:dashed}.border-\[\#090E1C\]{--tw-border-opacity: 1;border-color:rgb(9 14 28 / var(--tw-border-opacity, 1))}.border-\[\#22C55E\]{--tw-border-opacity: 1;border-color:rgb(34 197 94 / var(--tw-border-opacity, 1))}.border-\[\#3B82F6\]{--tw-border-opacity: 1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-\[\#94A3B8\]{--tw-border-opacity: 1;border-color:rgb(148 163 184 / var(--tw-border-opacity, 1))}.border-\[\#EF4444\]{--tw-border-opacity: 1;border-color:rgb(239 68 68 / var(--tw-border-opacity, 1))}.border-\[\#FACC15\]{--tw-border-opacity: 1;border-color:rgb(250 204 21 / var(--tw-border-opacity, 1))}.border-blue-400{--tw-border-opacity: 1;border-color:rgb(96 165 250 / var(--tw-border-opacity, 1))}.border-blue-950\/80{border-color:#172554cc}.border-cyan-300{--tw-border-opacity: 1;border-color:rgb(103 232 249 / var(--tw-border-opacity, 1))}.border-emerald-300\/60{border-color:#6ee7b799}.border-sky-300\/60{border-color:#7dd3fc99}.border-slate-600{--tw-border-opacity: 1;border-color:rgb(71 85 105 / var(--tw-border-opacity, 1))}.border-slate-700{--tw-border-opacity: 1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-700\/80{border-color:#334155cc}.border-slate-800{--tw-border-opacity: 1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-slate-800\/70{border-color:#1e293bb3}.border-slate-800\/80{border-color:#1e293bcc}.border-white\/15{border-color:#ffffff26}.border-yellow-400{--tw-border-opacity: 1;border-color:rgb(250 204 21 / var(--tw-border-opacity, 1))}.bg-\[\#090D16\]{--tw-bg-opacity: 1;background-color:rgb(9 13 22 / var(--tw-bg-opacity, 1))}.bg-\[\#0B1226\]\/70{background-color:#0b1226b3}.bg-\[\#0E1730\]{--tw-bg-opacity: 1;background-color:rgb(14 23 48 / var(--tw-bg-opacity, 1))}.bg-\[\#10182E\]{--tw-bg-opacity: 1;background-color:rgb(16 24 46 / var(--tw-bg-opacity, 1))}.bg-\[\#121A33\]{--tw-bg-opacity: 1;background-color:rgb(18 26 51 / var(--tw-bg-opacity, 1))}.bg-\[\#131C35\]{--tw-bg-opacity: 1;background-color:rgb(19 28 53 / var(--tw-bg-opacity, 1))}.bg-\[\#141E38\]{--tw-bg-opacity: 1;background-color:rgb(20 30 56 / var(--tw-bg-opacity, 1))}.bg-\[\#141E3A\]\/95{background-color:#141e3af2}.bg-\[\#16254A\]{--tw-bg-opacity: 1;background-color:rgb(22 37 74 / var(--tw-bg-opacity, 1))}.bg-\[\#16A34A\]{--tw-bg-opacity: 1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.bg-\[\#182342\]{--tw-bg-opacity: 1;background-color:rgb(24 35 66 / var(--tw-bg-opacity, 1))}.bg-\[\#192341\]{--tw-bg-opacity: 1;background-color:rgb(25 35 65 / var(--tw-bg-opacity, 1))}.bg-\[\#1B3375\]{--tw-bg-opacity: 1;background-color:rgb(27 51 117 / var(--tw-bg-opacity, 1))}.bg-\[\#213058\]{--tw-bg-opacity: 1;background-color:rgb(33 48 88 / var(--tw-bg-opacity, 1))}.bg-\[\#2563EB\]{--tw-bg-opacity: 1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-\[\#5E380F\]{--tw-bg-opacity: 1;background-color:rgb(94 56 15 / var(--tw-bg-opacity, 1))}.bg-\[\#64748B\]{--tw-bg-opacity: 1;background-color:rgb(100 116 139 / var(--tw-bg-opacity, 1))}.bg-\[\#DC2626\]{--tw-bg-opacity: 1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-\[\#EAB308\]{--tw-bg-opacity: 1;background-color:rgb(234 179 8 / var(--tw-bg-opacity, 1))}.bg-amber-400{--tw-bg-opacity: 1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-black\/75{background-color:#000000bf}.bg-black\/80{background-color:#000c}.bg-blue-400{--tw-bg-opacity: 1;background-color:rgb(96 165 250 / var(--tw-bg-opacity, 1))}.bg-cyan-300{--tw-bg-opacity: 1;background-color:rgb(103 232 249 / var(--tw-bg-opacity, 1))}.bg-emerald-400{--tw-bg-opacity: 1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-emerald-400\/25{background-color:#34d39940}.bg-emerald-500\/30{background-color:#10b9814d}.bg-indigo-400{--tw-bg-opacity: 1;background-color:rgb(129 140 248 / var(--tw-bg-opacity, 1))}.bg-orange-400{--tw-bg-opacity: 1;background-color:rgb(251 146 60 / var(--tw-bg-opacity, 1))}.bg-orange-500{--tw-bg-opacity: 1;background-color:rgb(249 115 22 / var(--tw-bg-opacity, 1))}.bg-pink-400{--tw-bg-opacity: 1;background-color:rgb(244 114 182 / var(--tw-bg-opacity, 1))}.bg-red-500{--tw-bg-opacity: 1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.bg-rose-400{--tw-bg-opacity: 1;background-color:rgb(251 113 133 / var(--tw-bg-opacity, 1))}.bg-rose-500{--tw-bg-opacity: 1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-sky-300{--tw-bg-opacity: 1;background-color:rgb(125 211 252 / var(--tw-bg-opacity, 1))}.bg-sky-400{--tw-bg-opacity: 1;background-color:rgb(56 189 248 / var(--tw-bg-opacity, 1))}.bg-sky-400\/25{background-color:#38bdf840}.bg-slate-200{--tw-bg-opacity: 1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-700{--tw-bg-opacity: 1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity: 1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity: 1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-teal-300{--tw-bg-opacity: 1;background-color:rgb(94 234 212 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity: 1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-yellow-300{--tw-bg-opacity: 1;background-color:rgb(253 224 71 / var(--tw-bg-opacity, 1))}.bg-yellow-400{--tw-bg-opacity: 1;background-color:rgb(250 204 21 / var(--tw-bg-opacity, 1))}.bg-gradient-to-b{background-image:linear-gradient(to bottom,var(--tw-gradient-stops))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-\[\#0E3A5E\]{--tw-gradient-from: #0E3A5E var(--tw-gradient-from-position);--tw-gradient-to: rgb(14 58 94 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#134E4A\]{--tw-gradient-from: #134E4A var(--tw-gradient-from-position);--tw-gradient-to: rgb(19 78 74 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#144D2B\]{--tw-gradient-from: #144D2B var(--tw-gradient-from-position);--tw-gradient-to: rgb(20 77 43 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#14532D\]{--tw-gradient-from: #14532D var(--tw-gradient-from-position);--tw-gradient-to: rgb(20 83 45 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#15803D\]{--tw-gradient-from: #15803D var(--tw-gradient-from-position);--tw-gradient-to: rgb(21 128 61 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#1B3375\]{--tw-gradient-from: #1B3375 var(--tw-gradient-from-position);--tw-gradient-to: rgb(27 51 117 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#1D4ED8\]{--tw-gradient-from: #1D4ED8 var(--tw-gradient-from-position);--tw-gradient-to: rgb(29 78 216 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#1E3A8A\]{--tw-gradient-from: #1E3A8A var(--tw-gradient-from-position);--tw-gradient-to: rgb(30 58 138 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#213058\]{--tw-gradient-from: #213058 var(--tw-gradient-from-position);--tw-gradient-to: rgb(33 48 88 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#26324E\]{--tw-gradient-from: #26324E var(--tw-gradient-from-position);--tw-gradient-to: rgb(38 50 78 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#2D3B54\]{--tw-gradient-from: #2D3B54 var(--tw-gradient-from-position);--tw-gradient-to: rgb(45 59 84 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#312E81\]{--tw-gradient-from: #312E81 var(--tw-gradient-from-position);--tw-gradient-to: rgb(49 46 129 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#334155\]{--tw-gradient-from: #334155 var(--tw-gradient-from-position);--tw-gradient-to: rgb(51 65 85 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#5E380F\]{--tw-gradient-from: #5E380F var(--tw-gradient-from-position);--tw-gradient-to: rgb(94 56 15 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#6B1A1E\]{--tw-gradient-from: #6B1A1E var(--tw-gradient-from-position);--tw-gradient-to: rgb(107 26 30 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#713F12\]{--tw-gradient-from: #713F12 var(--tw-gradient-from-position);--tw-gradient-to: rgb(113 63 18 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#7F1D1D\]{--tw-gradient-from: #7F1D1D var(--tw-gradient-from-position);--tw-gradient-to: rgb(127 29 29 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#991B1B\]{--tw-gradient-from: #991B1B var(--tw-gradient-from-position);--tw-gradient-to: rgb(153 27 27 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-red-500{--tw-gradient-from: #ef4444 var(--tw-gradient-from-position);--tw-gradient-to: rgb(239 68 68 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.from-yellow-300{--tw-gradient-from: #fde047 var(--tw-gradient-from-position);--tw-gradient-to: rgb(253 224 71 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)}.via-\[\#124024\]{--tw-gradient-to: rgb(18 64 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), #124024 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#143E4B\]{--tw-gradient-to: rgb(20 62 75 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), #143E4B var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#152E5B\]{--tw-gradient-to: rgb(21 46 91 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), #152E5B var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#172C68\]{--tw-gradient-to: rgb(23 44 104 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), #172C68 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#253147\]{--tw-gradient-to: rgb(37 49 71 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), #253147 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#2C3A5B\]{--tw-gradient-to: rgb(44 58 91 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), #2C3A5B var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#52300E\]{--tw-gradient-to: rgb(82 48 14 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), #52300E var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#5C151A\]{--tw-gradient-to: rgb(92 21 26 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), #5C151A var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-\[\#0284C7\]{--tw-gradient-to: #0284C7 var(--tw-gradient-to-position)}.to-\[\#0D2B1B\]{--tw-gradient-to: #0D2B1B var(--tw-gradient-to-position)}.to-\[\#0D2B1C\]{--tw-gradient-to: #0D2B1C var(--tw-gradient-to-position)}.to-\[\#111D42\]{--tw-gradient-to: #111D42 var(--tw-gradient-to-position)}.to-\[\#111E47\]{--tw-gradient-to: #111E47 var(--tw-gradient-to-position)}.to-\[\#172554\]{--tw-gradient-to: #172554 var(--tw-gradient-to-position)}.to-\[\#182235\]{--tw-gradient-to: #182235 var(--tw-gradient-to-position)}.to-\[\#182342\]{--tw-gradient-to: #182342 var(--tw-gradient-to-position)}.to-\[\#1A2438\]{--tw-gradient-to: #1A2438 var(--tw-gradient-to-position)}.to-\[\#1E1B4B\]{--tw-gradient-to: #1E1B4B var(--tw-gradient-to-position)}.to-\[\#26324E\]{--tw-gradient-to: #26324E var(--tw-gradient-to-position)}.to-\[\#2B1B0C\]{--tw-gradient-to: #2B1B0C var(--tw-gradient-to-position)}.to-\[\#2E1C0B\]{--tw-gradient-to: #2E1C0B var(--tw-gradient-to-position)}.to-\[\#334155\]{--tw-gradient-to: #334155 var(--tw-gradient-to-position)}.to-\[\#340E16\]{--tw-gradient-to: #340E16 var(--tw-gradient-to-position)}.to-\[\#92400E\]{--tw-gradient-to: #92400E var(--tw-gradient-to-position)}.to-\[\#E11D48\]{--tw-gradient-to: #E11D48 var(--tw-gradient-to-position)}.to-amber-500{--tw-gradient-to: #f59e0b var(--tw-gradient-to-position)}.to-rose-700{--tw-gradient-to: #be123c var(--tw-gradient-to-position)}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-0\.5{padding-left:.125rem;padding-right:.125rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-1\.5{padding-bottom:.375rem}.pb-2{padding-bottom:.5rem}.pb-3{padding-bottom:.75rem}.pr-1{padding-right:.25rem}.pt-0\.5{padding-top:.125rem}.pt-1{padding-top:.25rem}.pt-1\.5{padding-top:.375rem}.pt-2{padding-top:.5rem}.pt-3{padding-top:.75rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.align-middle{vertical-align:middle}.font-mono{font-family:JetBrains Mono,ui-monospace,SFMono-Regular,Menlo,monospace}.font-sans{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing: tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.tracking-widest{letter-spacing:.1em}.text-amber-300{--tw-text-opacity: 1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-cyan-200{--tw-text-opacity: 1;color:rgb(165 243 252 / var(--tw-text-opacity, 1))}.text-cyan-300{--tw-text-opacity: 1;color:rgb(103 232 249 / var(--tw-text-opacity, 1))}.text-emerald-100{--tw-text-opacity: 1;color:rgb(209 250 229 / var(--tw-text-opacity, 1))}.text-emerald-200{--tw-text-opacity: 1;color:rgb(167 243 208 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity: 1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-red-200{--tw-text-opacity: 1;color:rgb(254 202 202 / var(--tw-text-opacity, 1))}.text-red-300{--tw-text-opacity: 1;color:rgb(252 165 165 / var(--tw-text-opacity, 1))}.text-red-400{--tw-text-opacity: 1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.text-rose-200{--tw-text-opacity: 1;color:rgb(254 205 211 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity: 1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-rose-400{--tw-text-opacity: 1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.text-sky-200{--tw-text-opacity: 1;color:rgb(186 230 253 / var(--tw-text-opacity, 1))}.text-sky-300{--tw-text-opacity: 1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity: 1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-100\/90{color:#f1f5f9e6}.text-slate-200{--tw-text-opacity: 1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-200\/80{color:#e2e8f0cc}.text-slate-300{--tw-text-opacity: 1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-300\/80{color:#cbd5e1cc}.text-slate-400{--tw-text-opacity: 1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity: 1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity: 1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-950{--tw-text-opacity: 1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity: 1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-100{--tw-text-opacity: 1;color:rgb(254 249 195 / var(--tw-text-opacity, 1))}.text-yellow-200{--tw-text-opacity: 1;color:rgb(254 240 138 / var(--tw-text-opacity, 1))}.text-yellow-300{--tw-text-opacity: 1;color:rgb(253 224 71 / var(--tw-text-opacity, 1))}.line-through{text-decoration-line:line-through}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-45{opacity:.45}.opacity-65{opacity:.65}.shadow-\[0_3px_0_\#090E1C\]{--tw-shadow: 0 3px 0 #090E1C;--tw-shadow-colored: 0 3px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow)}.shadow-\[0_8px_0_\#090E1C\,0_20px_35px_rgba\(0\,0\,0\,0\.8\)\]{--tw-shadow: 0 8px 0 #090E1C,0 20px 35px rgba(0,0,0,.8);--tw-shadow-colored: 0 8px 0 var(--tw-shadow-color), 0 20px 35px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow)}.shadow-inner{--tw-shadow: inset 0 2px 4px 0 rgb(0 0 0 / .05);--tw-shadow-colored: inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow: 0 10px 15px -3px rgb(0 0 0 / .1), 0 4px 6px -4px rgb(0 0 0 / .1);--tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow: 0 4px 6px -1px rgb(0 0 0 / .1), 0 2px 4px -2px rgb(0 0 0 / .1);--tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow: 0 1px 2px 0 rgb(0 0 0 / .05);--tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow)}.ring-4{--tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow, 0 0 #0000)}.ring-cyan-400\/50{--tw-ring-color: rgb(34 211 238 / .5)}.ring-yellow-300\/50{--tw-ring-color: rgb(253 224 71 / .5)}.drop-shadow-\[0_2px_0_\#090E1C\]{--tw-drop-shadow: drop-shadow(0 2px 0 #090E1C);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.grayscale-\[55\%\]{--tw-grayscale: grayscale(55%);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur: blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur: blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.tabular-nums{font-variant-numeric:tabular-nums}::-webkit-scrollbar{width:7px;height:7px}::-webkit-scrollbar-track{background:#0f172a73;border-radius:9999px}::-webkit-scrollbar-thumb{background:#60a5fa73;border-radius:9999px}::-webkit-scrollbar-thumb:hover{background:#60a5fabf}.comic-panel{border:2.5px solid #090e1c;box-shadow:0 5px #090e1c}.comic-btn{border:2px solid #090e1c;box-shadow:0 3px #090e1c;transition:transform .12s cubic-bezier(.34,1.56,.64,1),box-shadow .12s ease,filter .12s ease}.comic-btn:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 4px #090e1c;filter:brightness(1.06)}.comic-btn:active:not(:disabled){transform:translateY(2px);box-shadow:0 1px #090e1c}.mv-card{border-width:2.5px;box-shadow:0 5px #090e1c;transition:transform .18s cubic-bezier(.34,1.56,.64,1),box-shadow .18s cubic-bezier(.34,1.56,.64,1),filter .14s ease}.mv-card-playable:hover{transform:translateY(-8px) rotate(-1deg) scale(1.02);box-shadow:0 12px #090e1c,0 16px 28px #0000008c}@keyframes mvPopIn{0%{opacity:0;transform:translateY(6px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}.mv-fade-in{animation:mvPopIn .22s cubic-bezier(.34,1.56,.64,1)}.selection\:bg-blue-500\/30 *::-moz-selection{background-color:#3b82f64d}.selection\:bg-blue-500\/30 *::selection{background-color:#3b82f64d}.selection\:text-blue-100 *::-moz-selection{--tw-text-opacity: 1;color:rgb(219 234 254 / var(--tw-text-opacity, 1))}.selection\:text-blue-100 *::selection{--tw-text-opacity: 1;color:rgb(219 234 254 / var(--tw-text-opacity, 1))}.selection\:bg-blue-500\/30::-moz-selection{background-color:#3b82f64d}.selection\:bg-blue-500\/30::selection{background-color:#3b82f64d}.selection\:text-blue-100::-moz-selection{--tw-text-opacity: 1;color:rgb(219 234 254 / var(--tw-text-opacity, 1))}.selection\:text-blue-100::selection{--tw-text-opacity: 1;color:rgb(219 234 254 / var(--tw-text-opacity, 1))}.last\:border-b-0:last-child{border-bottom-width:0px}.hover\:bg-\[\#283966\]:hover{--tw-bg-opacity: 1;background-color:rgb(40 57 102 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-300:hover{--tw-bg-opacity: 1;background-color:rgb(110 231 183 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-400:hover{--tw-bg-opacity: 1;background-color:rgb(251 113 133 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-300:hover{--tw-bg-opacity: 1;background-color:rgb(125 211 252 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-700:hover{--tw-bg-opacity: 1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-yellow-200:hover{--tw-bg-opacity: 1;background-color:rgb(254 240 138 / var(--tw-bg-opacity, 1))}.hover\:ring-4:hover{--tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow, 0 0 #0000)}.hover\:ring-emerald-300\/60:hover{--tw-ring-color: rgb(110 231 183 / .6)}.hover\:ring-sky-300\/60:hover{--tw-ring-color: rgb(125 211 252 / .6)}.hover\:ring-yellow-300\/60:hover{--tw-ring-color: rgb(253 224 71 / .6)}@media(min-width:640px){.sm\:inline{display:inline}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:p-4{padding:1rem}.sm\:px-4{padding-left:1rem;padding-right:1rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media(min-width:768px){.md\:block{display:block}.md\:grid-cols-\[120px_1fr_220px\]{grid-template-columns:120px 1fr 220px}}@media(min-width:1024px){.lg\:max-h-\[calc\(100vh-280px\)\]{max-height:calc(100vh - 280px)}.lg\:grid-cols-\[minmax\(0\,1fr\)_350px\]{grid-template-columns:minmax(0,1fr) 350px}}@media(min-width:1280px){.xl\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+</style>
+  </head>
+  <body class="bg-[#090D16] text-slate-100 antialiased selection:bg-blue-500/30 selection:text-blue-100">
+    <div id="app"></div>
+  <script type="module">
+(function(){const t=document.createElement("link").relList;if(t&&t.supports&&t.supports("modulepreload"))return;for(const s of document.querySelectorAll('link[rel="modulepreload"]'))o(s);new MutationObserver(s=>{for(const a of s)if(a.type==="childList")for(const l of a.addedNodes)l.tagName==="LINK"&&l.rel==="modulepreload"&&o(l)}).observe(document,{childList:!0,subtree:!0});function r(s){const a={};return s.integrity&&(a.integrity=s.integrity),s.referrerPolicy&&(a.referrerPolicy=s.referrerPolicy),s.crossOrigin==="use-credentials"?a.credentials="include":s.crossOrigin==="anonymous"?a.credentials="omit":a.credentials="same-origin",a}function o(s){if(s.ep)return;s.ep=!0;const a=r(s);fetch(s.href,a)}})();const _={BLUE:{label:"Blue Chip & Debt",shortLabel:"Blue Chip",hex:"#2563EB",spinName:"Accrue",spinSummary:"+1 Value at turn start per other Blue card in your Portfolio."},YELLOW:{label:"Venture & Speculation",shortLabel:"Venture",hex:"#EAB308",spinName:"Burn Rate",spinSummary:"High base value, but requires discarding 1 card when countdown hits 0 or busts to 0."},GREEN:{label:"Commodities & Real Assets",shortLabel:"Commodities",hex:"#16A34A",spinName:"Hedge",spinSummary:"Each Green card absorbs up to 5 negative Red penalty (10 during Trade War)."},RED:{label:"Shorts & Derivatives",shortLabel:"Derivatives",hex:"#DC2626",spinName:"Arbitrage",spinSummary:"Disruptive negative-base positions that swap assets, values, or crash leaders."},EVENT:{label:"Macro Event",shortLabel:"Macro",hex:"#64748B",spinName:"Global Rule",spinSummary:"Sits in center of table and modifies global rules until replaced every 4 rounds."}},oe=[{templateId:"index-fund",name:"Index Fund",market:"BLUE",baseValue:2,description:"Accrue: Gains +1 Value for every other Blue card in your Portfolio at turn start.",synergyText:"Compounds with every Blue Chip holding.",specialKey:"INDEX_FUND",copies:4},{templateId:"the-bailout",name:"The Bailout",market:"BLUE",baseValue:3,description:"Protect a Blue card from discard this round, or restore a busted Yellow card.",synergyText:"Subsidized Growth: +5 immediate Value if you have a Yellow card in play.",specialKey:"THE_BAILOUT",copies:3},{templateId:"treasury-bill",name:"Treasury Bill",market:"BLUE",baseValue:4,description:"Steady Accrue (+1 per other Blue card at turn start).",synergyText:"+2 Value while no Red cards are in your Portfolio.",specialKey:"TREASURY_BILL",copies:3},{templateId:"corporate-bond",name:"Corporate Bond",market:"BLUE",baseValue:3,description:"Standard Accrue (+1 per other Blue card at turn start).",synergyText:"Reliable Blue Chip anchor that boosts Index Funds and Land Grabs.",specialKey:"CORPORATE_BOND",copies:2},{templateId:"angel-investment",name:"Angel Investment",market:"YELLOW",baseValue:12,description:"Burn Rate (2 turns): Discard 1 card from hand when countdown hits 0 or bust to 0.",synergyText:"Pairs with The Bailout (+5) or Solar Farm (slows Burn Rate).",specialKey:"ANGEL_INVESTMENT",burnInterval:2,copies:3},{templateId:"series-a-startup",name:"Series A Startup",market:"YELLOW",baseValue:15,description:"Burn Rate (2 turns): High-growth startup needing periodic funding.",synergyText:"If Carbon Credits (or any Green card) is in your Portfolio, ignore Burn Rate.",specialKey:"SERIES_A_STARTUP",burnInterval:2,copies:3},{templateId:"unicorn-exit",name:"Unicorn Exit",market:"YELLOW",baseValue:8,description:"Triple this card’s value (+24), then discard it into permanent Realized Cash.",synergyText:"If you have a Green card in play, keep it on the board at +24 instead of discarding.",specialKey:"UNICORN_EXIT",copies:3},{templateId:"crypto-moonshot",name:"Crypto Moonshot",market:"YELLOW",baseValue:20,description:"Burn Rate (1 turn — extra risky): Must fund every turn or bust to 0.",synergyText:"Solar Farm extends Burn Rate to 2 turns; Cultural Renaissance pauses burn.",specialKey:"CRYPTO_MOONSHOT",burnInterval:1,copies:2},{templateId:"carbon-credits",name:"Carbon Credits",market:"GREEN",baseValue:4,description:"Hedge: Absorbs up to 5 negative value from your Red cards.",synergyText:"Shields Series A Startup from Burn Rate & retains Unicorn Exit on board.",specialKey:"CARBON_CREDITS",copies:3},{templateId:"land-grab",name:"Land Grab",market:"GREEN",baseValue:5,description:"Play 1 additional card this turn. Hedge (5 absorption).",synergyText:"Gains +2 Value for every Blue card in your Portfolio.",specialKey:"LAND_GRAB",copies:3},{templateId:"gold-reserve",name:"Gold Reserve",market:"GREEN",baseValue:6,description:"Hedge (5 absorption). Immune to Hyperinflation.",synergyText:"Hard-asset safe haven; retains full value & Hedge even during Hyperinflation.",specialKey:"GOLD_RESERVE",copies:3},{templateId:"solar-farm",name:"Solar Farm",market:"GREEN",baseValue:5,description:"Hedge (5 absorption).",synergyText:"Reduces Burn Rate frequency of 1 Yellow card by 1 turn.",specialKey:"SOLAR_FARM",copies:2},{templateId:"short-squeeze",name:"Short Squeeze",market:"RED",baseValue:-5,description:"Arbitrage: Force opponent to swap their highest-value card with this card for 1 full round.",synergyText:"Hedge with Green cards if it returns, or steal an opponent’s Venture lead.",specialKey:"SHORT_SQUEEZE",copies:4},{templateId:"market-crash",name:"Market Crash",market:"RED",baseValue:-3,description:"Both players must discard their highest-value unprotected card.",synergyText:"For every Yellow card the opponent loses this way, gain +3 Liquidation Value (Cash).",specialKey:"MARKET_CRASH",copies:3},{templateId:"put-option",name:"Put Option",market:"RED",baseValue:-4,description:"Arbitrage: Swap the values of one of your cards with an opponent’s card for 1 round.",synergyText:"Turn a -4 Red position into an opponent’s top asset for 1 round.",specialKey:"PUT_OPTION",copies:3}],q=[{templateId:"hyperinflation",name:"Hyperinflation",market:"EVENT",baseValue:0,description:"All Blue cards lose their Accrue ability while active.",synergyText:"Gold Reserve is immune; pivot into Commodities or Venture.",specialKey:"HYPERINFLATION",copies:2},{templateId:"cultural-renaissance",name:"Cultural Renaissance",market:"EVENT",baseValue:0,description:"All Yellow cards ignore Burn Rate for 3 turns.",synergyText:"Deploy Angel Investments and Crypto Moonshots burn-free.",specialKey:"CULTURAL_RENAISSANCE",copies:2},{templateId:"trade-war",name:"Trade War",market:"EVENT",baseValue:0,description:"Green cards double their Hedge value (10), and Red cards cannot be played.",synergyText:"Safe harbor for portfolios; Red Shorts are locked out.",specialKey:"TRADE_WAR",copies:2},{templateId:"election-year",name:"Election Year",market:"EVENT",baseValue:0,description:"Both players may swap 1 card in their Portfolio with the top card of the Investment Deck.",synergyText:"Dump a busted Yellow or unhedged Red card for fresh market exposure.",specialKey:"ELECTION_YEAR",copies:2}];function se(e){const t=[];for(const r of e)for(let o=1;o<=r.copies;o+=1)t.push({id:`${r.templateId}-${o}`,templateId:r.templateId,name:r.name,market:r.market,baseValue:r.baseValue,currentModifier:0,accrueBonus:0,synergyModifier:0,description:r.description,synergyText:r.synergyText,specialKey:r.specialKey,burnCounter:r.burnInterval,burnInterval:r.burnInterval,isBusted:!1,protectedFromDiscard:!1});return t}function be(){return se(oe)}function ge(){return se(q)}function ae(e){return e==="PLAYER"?"AI":"PLAYER"}function B(e){return e==="PLAYER"?"You":"AI Opponent"}function P(e){return e==="PLAYER"?"Your":"AI Opponent's"}function ye(e){let t=e>>>0;return()=>{t+=1831565813;let r=Math.imul(t^t>>>15,1|t);return r^=r+Math.imul(r^r>>>7,61|r),((r^r>>>14)>>>0)/4294967296}}function M(e,t){const r=[...e],o=ye(t);for(let s=r.length-1;s>0;s-=1){const a=Math.floor(o()*(s+1));[r[s],r[a]]=[r[a],r[s]]}return r}function O(e){return structuredClone(e)}function x(e,t,r,o){e.actionLog.unshift({id:e.nextLogId++,round:e.round,actor:t,category:r,message:o})}function Y(e,t){return e.players[t].portfolio.some(r=>r.market==="GREEN"&&!r.isBusted)}function X(e,t){return e.players[t].portfolio.some(r=>r.market==="YELLOW")}function U(e,t){return e.players[t].portfolio.some(r=>r.market==="RED")}function H(e,t){return e.players[t].portfolio.filter(r=>r.market==="BLUE"&&!r.isBusted).length}function me(e,t){return e.players[t].portfolio.filter(r=>r.market==="GREEN"&&!r.isBusted).length}function le(e,t,r){return r.market!=="YELLOW"||r.burnCounter===void 0||r.isBusted?{protected:!1,reason:null}:e.culturalRenaissanceTurns>0?{protected:!0,reason:`Cultural Renaissance (${e.culturalRenaissanceTurns}t left)`}:r.specialKey==="SERIES_A_STARTUP"&&Y(e,t)?{protected:!0,reason:"Green Portfolio ESG Shield"}:{protected:!1,reason:null}}function Ee(e,t,r){var l;if(r.isBusted)return{base:0,accrue:0,synergyMod:0,dynamicSynergy:0,rawValue:0,synergyNotes:["Busted asset (0 Value — restorable via The Bailout)"]};let o=0;const s=[];if(r.specialKey==="TREASURY_BILL"&&!U(e,t)&&(o+=2,s.push("No Red cards: +2 Value")),r.specialKey==="LAND_GRAB"){const n=H(e,t);n>0&&(o+=n*2,s.push(`${n} Blue card${n>1?"s":""}: +${n*2} Value`))}r.specialKey==="GOLD_RESERVE"&&((l=e.activeEvent)==null?void 0:l.specialKey)==="HYPERINFLATION"&&s.push("Immune to Hyperinflation"),r.specialKey==="SERIES_A_STARTUP"&&Y(e,t)&&s.push("Green Synergy: Burn Rate ignored"),r.accrueBonus>0&&s.push(`Accrued: +${r.accrueBonus}`),r.synergyModifier>0&&(r.specialKey==="THE_BAILOUT"?s.push(`Subsidized Growth: +${r.synergyModifier}`):r.specialKey==="UNICORN_EXIT"?s.push(`Tripled & Retained: +${r.synergyModifier}`):s.push(`Synergy Bonus: +${r.synergyModifier}`)),r.solarReduced&&s.push("Solar Farm: Burn interval +1t"),r.protectedFromDiscard&&s.push("Bailout Shield: Discard protected");const a=r.baseValue+r.accrueBonus+r.synergyModifier+o;return{base:r.baseValue,accrue:r.accrueBonus,synergyMod:r.synergyModifier,dynamicSynergy:o,rawValue:a,synergyNotes:s}}function F(e,t){var E;const r=e.players[t],o={};let s=0,a=0,l=0,n=0,d=0,f=0;for(const h of r.portfolio){const b=Ee(e,t,h);let C=0;for(const k of e.activeValueSwaps)k.cardAId===h.id?(C+=k.cardBOriginalVal-b.rawValue,b.synergyNotes.push(`Put Option Swap: Value set to ${k.cardBOriginalVal>=0?"+":""}${k.cardBOriginalVal} (${k.turnsRemaining}r)`)):k.cardBId===h.id&&(C+=k.cardAOriginalVal-b.rawValue,b.synergyNotes.push(`Put Option Swap: Value set to ${k.cardAOriginalVal>=0?"+":""}${k.cardAOriginalVal} (${k.turnsRemaining}r)`));h.swappedForTurns&&h.swappedForTurns>0&&b.synergyNotes.push(`Arbitrage Borrowed (${h.swappedForTurns}r left)`);const I=b.rawValue+C,N=le(e,t,h);o[h.id]={cardId:h.id,base:b.base,accrue:b.accrue,synergyMod:b.synergyMod,dynamicSynergy:b.dynamicSynergy,arbitrageDelta:C,effectiveValue:I,isBusted:!!h.isBusted,isProtectedFromBurn:N.protected,burnProtectionReason:N.reason,synergyNotes:b.synergyNotes},h.isBusted||(b.base>0&&(s+=b.base),a+=b.accrue,l+=b.synergyMod+b.dynamicSynergy,n+=C),I>=0?d+=I:f+=Math.abs(I)}const m=((E=e.activeEvent)==null?void 0:E.specialKey)==="TRADE_WAR"?10:5,u=me(e,t)*m,c=Math.min(f,u),p=f-c,A=d-p+r.realizedCash;return{baseTotal:s,accrueTotal:a,synergyTotal:l,arbitrageNet:n,grossPositive:d,rawRedPenalties:f,hedgeCapacity:u,hedgeAbsorbed:c,unhedgedPenalties:p,realizedCash:r.realizedCash,totalValue:A,cardDetails:o}}function ne(e){var o;const t=((o=e.activeEvent)==null?void 0:o.specialKey)??null;if(e.activeEvent&&(e.eventDiscard.push(e.activeEvent),e.activeEvent=null),e.eventDeck.length===0&&e.eventDiscard.length>0&&(e.eventDeck=M(e.eventDiscard,e.seed+e.round*97),e.eventDiscard=[]),e.eventDeck.length===0)return;let r=e.eventDeck.shift();if(t&&r.specialKey===t&&e.eventDeck.some(s=>s.specialKey!==t)){e.eventDeck.push(r);const s=e.eventDeck.findIndex(a=>a.specialKey!==t);r=e.eventDeck.splice(s,1)[0]}e.activeEvent=r,e.players.PLAYER.electionUsedForEventId=null,e.players.AI.electionUsedForEventId=null,r.specialKey==="CULTURAL_RENAISSANCE"?(e.culturalRenaissanceTurns=3,x(e,"SYSTEM","EVENT","Macro Event: Cultural Renaissance — All Yellow cards ignore Burn Rate for 3 turns!")):r.specialKey==="HYPERINFLATION"?(e.culturalRenaissanceTurns=0,x(e,"SYSTEM","EVENT","Macro Event: Hyperinflation — All Blue cards lose Accrue while active (Gold Reserve is immune).")):r.specialKey==="TRADE_WAR"?(e.culturalRenaissanceTurns=0,x(e,"SYSTEM","EVENT","Macro Event: Trade War — Green Hedge doubled to 10! Red cards cannot be played.")):r.specialKey==="ELECTION_YEAR"&&(e.culturalRenaissanceTurns=0,x(e,"SYSTEM","EVENT","Macro Event: Election Year — Both players may swap 1 Portfolio card with the top of the Investment Deck."))}function ie(e=Date.now()){const t=M(be(),e),r=M(ge(),e+1337),o=t.splice(0,4),s=t.splice(0,4),a={seed:e,round:1,activeTurn:"PLAYER",phase:"MAINTENANCE",deck:t,discardPile:[],eventDeck:r,eventDiscard:[],activeEvent:null,culturalRenaissanceTurns:0,playsRemaining:1,finalRoundTriggered:!1,winner:null,players:{PLAYER:{owner:"PLAYER",hand:o,portfolio:[],realizedCash:0,electionUsedForEventId:null},AI:{owner:"AI",hand:s,portfolio:[],realizedCash:0,electionUsedForEventId:null}},activeValueSwaps:[],pendingChoice:null,actionLog:[],nextLogId:1};return x(a,"SYSTEM","SYSTEM",`Fiscal Year started — 4 cards dealt to each desk (${t.length} cards in deck).`),ne(a),W(a)}function we(e,t){const r=[];for(const s of["PLAYER","AI"])for(const a of e.players[s].portfolio)if(a.swapInitiator===t&&a.swappedForTurns&&a.swappedForTurns>0&&(a.swappedForTurns-=1,a.swappedForTurns<=0)){const l=a.originalOwner??s;r.push({card:a,currentHolder:s,targetOwner:l})}for(const s of r){const a=e.players[s.currentHolder].portfolio,l=a.findIndex(n=>n.id===s.card.id);if(l!==-1){const[n]=a.splice(l,1);n.swappedForTurns=void 0,n.originalOwner=void 0,n.swapPartnerId=void 0,n.swapInitiator=void 0,e.players[s.targetOwner].portfolio.push(n)}}if(r.length>0){const s=r.map(a=>`${a.card.name} -> ${B(a.targetOwner)}`).join(", ");x(e,t,"ARBITRAGE",`Arbitrage Swap Expired: Returned ${s}.`)}const o=[];for(const s of e.activeValueSwaps){if(s.initiator===t&&(s.turnsRemaining-=1,s.turnsRemaining<=0)){x(e,t,"ARBITRAGE","Put Option Expired: Swapped card values restored to normal.");continue}o.push(s)}e.activeValueSwaps=o}function ve(e,t){var s;const r=e.players[t],o=r.portfolio.filter(a=>a.market==="BLUE"&&!a.isBusted);if(((s=e.activeEvent)==null?void 0:s.specialKey)==="HYPERINFLATION"){o.length>0&&x(e,t,"EVENT",`Hyperinflation suppressed Accrue for ${P(t)} ${o.length} Blue card${o.length>1?"s":""}.`),r.portfolio.some(a=>a.specialKey==="GOLD_RESERVE")&&x(e,t,"HEDGE","Gold Reserve is immune to Hyperinflation.");return}if(o.length>=2){const a=o.length-1;for(const l of o)l.accrueBonus+=a,l.currentModifier+=a;x(e,t,"ACCRUE",`${B(t)} Blue Accrue: ${o.length} Blue cards each gained +${a} Value (+${a*o.length} total).`)}}function ke(e,t){const o=e.players[t].portfolio.filter(a=>a.market==="YELLOW"&&!a.isBusted&&a.burnCounter!==void 0);if(o.length===0)return[];if(e.culturalRenaissanceTurns>0)return x(e,t,"EVENT",`Cultural Renaissance paused Burn Rate for ${P(t)} Yellow assets (${e.culturalRenaissanceTurns} turn${e.culturalRenaissanceTurns>1?"s":""} left).`),[];const s=[];for(const a of o){const l=le(e,t,a);if(l.protected){x(e,t,"SYNERGY",`${a.name} ignored Burn Rate (${l.reason}).`);continue}a.burnCounter=(a.burnCounter??1)-1,a.burnCounter>0?x(e,t,"BURN",`Burn Rate Tick: ${a.name} countdown is now ${a.burnCounter} turn${a.burnCounter>1?"s":""}.`):s.push(a.id)}return s}function de(e,t){var r;if(e.phase="DRAW",e.deck.length>0){const o=e.deck.shift();e.players[t].hand.push(o),x(e,t,"SYSTEM",`${B(t)} drew ${t==="PLAYER"?o.name:"1 card"} (${e.deck.length} left in Fiscal Year deck).`),e.deck.length===0&&!e.finalRoundTriggered&&(e.finalRoundTriggered=!0,x(e,"SYSTEM","SYSTEM","Fiscal Year deck depleted! Both players finish their final turn before final settlement."))}else e.finalRoundTriggered||(e.finalRoundTriggered=!0),x(e,t,"SYSTEM",`Fiscal Year deck is empty — ${P(t)} final turn!`);return t==="PLAYER"&&((r=e.activeEvent)==null?void 0:r.specialKey)==="ELECTION_YEAR"&&e.players.PLAYER.electionUsedForEventId!==e.activeEvent.id&&e.players.PLAYER.portfolio.length>0&&e.deck.length>0?(e.phase="ELECTION_DECISION",e.pendingChoice={type:"ELECTION_SWAP",owner:"PLAYER"},e.playsRemaining=1,e):(e.playsRemaining=1,e.phase=t==="PLAYER"?"ACTION":"AI_TURN",e)}function W(e){const t=O(e),r=t.activeTurn;t.phase="MAINTENANCE",t.pendingChoice=null;for(const s of t.players[r].portfolio)s.protectedFromDiscard=!1;we(t,r),ve(t,r);const o=ke(t,r);return o.length>0?ce(t,r,o):de(t,r)}function ce(e,t,r){const o=[...r];for(;o.length>0;){const s=o.shift(),a=e.players[t].portfolio.find(n=>n.id===s);if(!a||a.isBusted)continue;if(e.players[t].hand.length===0){a.isBusted=!0,a.burnCounter=0,x(e,t,"BURN",`${B(t)} had no cards to fund ${a.name} — Asset busted to 0 Value!`);continue}if(t==="PLAYER")return e.phase="BURN_DECISION",e.pendingChoice={type:"BURN_FUNDING",owner:"PLAYER",cardId:a.id,remainingBurnQueue:o},e;const l=Ae(e);if(l!==-1){const[n]=e.players.AI.hand.splice(l,1);e.discardPile.push(n),a.burnCounter=a.burnInterval??2,x(e,"AI","BURN",`AI discarded ${n.name} to fund ${a.name} (Burn reset to ${a.burnCounter}t).`)}else a.isBusted=!0,a.burnCounter=0,x(e,"AI","BURN",`AI let ${a.name} bust to 0 Value.`)}return de(e,t)}function Ae(e){var a;const t=e.players.AI.hand;if(t.length===0)return-1;const r=((a=e.activeEvent)==null?void 0:a.specialKey)==="TRADE_WAR";let o=0,s=1/0;return t.forEach((l,n)=>{let d=l.baseValue;l.market==="RED"&&r&&(d-=20),l.specialKey==="UNICORN_EXIT"&&(d+=16),l.specialKey==="LAND_GRAB"&&(d+=6),l.market==="GREEN"&&(d+=4),d<s&&(s=d,o=n)}),o}function ee(e,t){const r=O(e),o=r.pendingChoice;if(!o||o.type!=="BURN_FUNDING")return r;const s=o.owner,a=r.players[s],l=a.portfolio.find(n=>n.id===o.cardId);if(l)if(t){const n=a.hand.findIndex(d=>d.id===t);if(n!==-1){const[d]=a.hand.splice(n,1);r.discardPile.push(d),l.burnCounter=l.burnInterval??2,x(r,s,"BURN",`${B(s)} discarded ${d.name} to fund ${l.name} (Burn reset to ${l.burnCounter}t).`)}}else l.isBusted=!0,l.burnCounter=0,x(r,s,"BURN",`${B(s)} declined to fund ${l.name} — Value dropped to 0 (Busted).`);return r.pendingChoice=null,ce(r,s,o.remainingBurnQueue)}function j(e,t,r){var a;const o=O(e),s=((a=o.activeEvent)==null?void 0:a.id)??null;if(o.players[t].electionUsedForEventId=s,o.pendingChoice=null,r&&o.deck.length>0){const l=o.players[t].portfolio,n=l.findIndex(d=>d.id===r);if(n!==-1){const[d]=l.splice(n,1),f=o.deck.shift();o.activeValueSwaps=o.activeValueSwaps.filter(m=>m.cardAId!==d.id&&m.cardBId!==d.id),d.isBusted=!1,d.accrueBonus=0,d.synergyModifier=0,d.currentModifier=0,d.burnCounter=d.burnInterval,d.protectedFromDiscard=!1,d.swappedForTurns=void 0,d.originalOwner=void 0,d.swapPartnerId=void 0,d.swapInitiator=void 0,d.solarReduced=!1,o.deck.unshift(d),l.push(f),x(o,t,"EVENT",`Election Year Swap: ${B(t)} swapped ${d.name} with top of deck -> received ${f.name} (${f.baseValue>=0?"+":""}${f.baseValue})!`)}}else t==="PLAYER"&&x(o,t,"EVENT","Election Year: You kept your current Portfolio.");return t==="PLAYER"&&(o.phase="ACTION"),o}function K(e,t,r){var o;return e.activeTurn!==t?{allowed:!1,reason:"Not your turn"}:t==="PLAYER"&&e.phase!=="ACTION"?{allowed:!1,reason:"Resolve prompt first"}:e.playsRemaining<=0?{allowed:!1,reason:"No card plays remaining this turn"}:r.market==="RED"&&((o=e.activeEvent)==null?void 0:o.specialKey)==="TRADE_WAR"?{allowed:!1,reason:"Blocked by Trade War"}:{allowed:!0}}function te(e,t,r){const o=F(e,t),s=e.players[t].portfolio,a=[],l=[...s].sort((n,d)=>{var u,c;const f=((u=o.cardDetails[n.id])==null?void 0:u.effectiveValue)??n.baseValue,m=((c=o.cardDetails[d.id])==null?void 0:c.effectiveValue)??d.baseValue;return m!==f?m-f:d.baseValue-n.baseValue});for(const n of l)if(!(n.id===r&&s.length===1)){if(n.protectedFromDiscard){a.push(n);continue}return{target:n,skippedProtected:a}}return{target:null,skippedProtected:a}}function $(e,t,r){const o=F(e,t);o.hedgeAbsorbed>0&&x(e,t,"HEDGE",`Hedge Active (${r}): ${P(t)} Green assets absorb ${o.hedgeAbsorbed}/${o.rawRedPenalties} Red penalty (capacity ${o.hedgeCapacity}).`)}function ue(e,t,r){var f,m;const o=O(e),s=o.players[t],a=o.players[ae(t)],l=s.hand.findIndex(u=>u.id===r);if(l===-1)return o;const n=s.hand[l];if(!K(o,t,n).allowed)return o;if(s.hand.splice(l,1),o.playsRemaining-=1,n.specialKey==="UNICORN_EXIT"){const u=n.baseValue*3;if(Y(o,t)){const c=n.baseValue*2;n.synergyModifier+=c,n.currentModifier+=c,s.portfolio.push(n),x(o,t,"SYNERGY",`${B(t)} played Unicorn Exit! Tripled (+${n.baseValue} -> +${u}) — Green synergy keeps it on the board!`)}else s.realizedCash+=u,o.discardPile.push(n),x(o,t,"PLAY",`${B(t)} played Unicorn Exit! Tripled (+${n.baseValue} -> +${u}) and realized into permanent Cash!`);return o}switch(s.portfolio.push(n),x(o,t,"PLAY",`${B(t)} played ${n.name} (${n.baseValue>=0?"+":""}${n.baseValue}).`),n.specialKey){case"TREASURY_BILL":{U(o,t)||x(o,t,"SYNERGY",`Treasury Bill Synergy: +2 Value while no Red cards are in ${P(t)} Portfolio.`);break}case"THE_BAILOUT":{X(o,t)&&(n.synergyModifier+=5,n.currentModifier+=5,x(o,t,"SYNERGY","The Bailout Synergy (Subsidized Growth): +5 immediate Value for holding a Yellow asset!"));const u=s.portfolio.filter(p=>p.market==="YELLOW"&&p.isBusted),c=s.portfolio.filter(p=>p.market==="BLUE"&&!p.isBusted);if(t==="PLAYER"){if(u.length>0||c.length>1)return o.phase="TARGET_CHOICE",o.pendingChoice={type:"BAILOUT_TARGET",owner:"PLAYER",sourceCardId:n.id},o;n.protectedFromDiscard=!0,x(o,t,"SYNERGY","The Bailout protected itself from discard this round.")}else if(u.length>0){const p=[...u].sort((A,E)=>E.baseValue-A.baseValue)[0];p.isBusted=!1,p.burnCounter=p.burnInterval??2,x(o,"AI","SYNERGY",`AI's The Bailout restored busted ${p.name} (+${p.baseValue})!`)}else if(c.length>0){const p=F(o,"AI"),A=[...c].sort((E,h)=>{var b,C;return(((b=p.cardDetails[h.id])==null?void 0:b.effectiveValue)??0)-(((C=p.cardDetails[E.id])==null?void 0:C.effectiveValue)??0)})[0];A.protectedFromDiscard=!0,x(o,"AI","SYNERGY",`AI's The Bailout protected ${A.name} from discard this round.`)}break}case"SERIES_A_STARTUP":{Y(o,t)&&x(o,t,"SYNERGY","Series A Startup Synergy: Green card in Portfolio disables Burn Rate!");break}case"LAND_GRAB":{o.playsRemaining+=1,x(o,t,"PLAY",`Land Grab Special: ${B(t)} may play 1 additional card this turn!`);const u=H(o,t);u>0&&x(o,t,"SYNERGY",`Land Grab Synergy: +${u*2} Value from ${u} Blue card${u>1?"s":""}!`),$(o,t,"Land Grab");break}case"CARBON_CREDITS":{$(o,t,"Carbon Credits"),s.portfolio.some(u=>u.specialKey==="SERIES_A_STARTUP"&&!u.isBusted)&&x(o,t,"SYNERGY","Carbon Credits Synergy: Series A Startup Burn Rate is now disabled!");break}case"GOLD_RESERVE":{((f=o.activeEvent)==null?void 0:f.specialKey)==="HYPERINFLATION"&&x(o,t,"HEDGE","Gold Reserve deployed — Immune to Hyperinflation!"),$(o,t,"Gold Reserve");break}case"SOLAR_FARM":{$(o,t,"Solar Farm");const u=s.portfolio.filter(c=>c.market==="YELLOW"&&!c.isBusted&&c.burnInterval!==void 0&&!c.solarReduced);if(u.length===1)z(o,t,u[0]);else if(u.length>1){if(t==="PLAYER")return o.phase="TARGET_CHOICE",o.pendingChoice={type:"SOLAR_TARGET",owner:"PLAYER",sourceCardId:n.id},o;{const c=[...u].sort((p,A)=>(p.burnCounter??9)-(A.burnCounter??9)||A.baseValue-p.baseValue)[0];z(o,"AI",c)}}break}case"SHORT_SQUEEZE":{if(a.portfolio.length===0){x(o,t,"ARBITRAGE","Short Squeeze had no opponent assets to swap with."),$(o,t,"Short Squeeze");break}const u=F(o,a.owner),c=[...a.portfolio].sort((E,h)=>{var I,N;const b=((I=u.cardDetails[E.id])==null?void 0:I.effectiveValue)??E.baseValue,C=((N=u.cardDetails[h.id])==null?void 0:N.effectiveValue)??h.baseValue;return C!==b?C-b:h.baseValue-E.baseValue})[0],p=s.portfolio.findIndex(E=>E.id===n.id),A=a.portfolio.findIndex(E=>E.id===c.id);if(p!==-1&&A!==-1){const[E]=s.portfolio.splice(p,1),[h]=a.portfolio.splice(A,1);E.originalOwner=E.originalOwner??t,E.swappedForTurns=1,E.swapPartnerId=h.id,E.swapInitiator=t,h.originalOwner=h.originalOwner??a.owner,h.swappedForTurns=1,h.swapPartnerId=E.id,h.swapInitiator=t,s.portfolio.push(h),a.portfolio.push(E);const b=((m=u.cardDetails[h.id])==null?void 0:m.effectiveValue)??h.baseValue;x(o,t,"ARBITRAGE",`Short Squeeze Arbitrage! ${B(t)} swapped Short Squeeze (-5) for ${P(a.owner)} ${h.name} (${b>=0?"+":""}${b}) for 1 round!`),$(o,a.owner,"Short Squeeze incoming")}break}case"MARKET_CRASH":{const u=[{side:a.owner,res:te(o,a.owner)},{side:t,res:te(o,t,n.id)}];for(const c of u){for(const h of c.res.skippedProtected)x(o,c.side,"SYNERGY",`The Bailout protected ${P(c.side)} ${h.name} from Market Crash!`);const p=c.res.target;if(!p){x(o,c.side,"CRASH",`${B(c.side)} had no eligible asset to discard in Market Crash.`);continue}const A=o.players[c.side].portfolio,E=A.findIndex(h=>h.id===p.id);E!==-1&&(A.splice(E,1),o.discardPile.push(p),o.activeValueSwaps=o.activeValueSwaps.filter(h=>h.cardAId!==p.id&&h.cardBId!==p.id),x(o,c.side,"CRASH",`Market Crash forced ${B(c.side)} to discard ${p.name}!`),c.side===a.owner&&p.market==="YELLOW"&&(s.realizedCash+=3,x(o,t,"SYNERGY",`Market Crash Synergy: Opponent lost Yellow asset (${p.name}) -> ${B(t)} gained +3 Liquidation Value (Realized Cash)!`)))}$(o,t,"Market Crash");break}case"PUT_OPTION":{if(a.portfolio.length===0){x(o,t,"ARBITRAGE","Put Option played, but opponent has no assets to swap values with."),$(o,t,"Put Option");break}if(t==="PLAYER")return o.phase="TARGET_CHOICE",o.pendingChoice={type:"PUT_OPTION_OWN",owner:"PLAYER",sourceCardId:n.id},o;{const u=F(o,"AI"),c=F(o,"PLAYER"),p=[...s.portfolio].sort((E,h)=>{var b,C;return(((b=u.cardDetails[E.id])==null?void 0:b.effectiveValue)??0)-(((C=u.cardDetails[h.id])==null?void 0:C.effectiveValue)??0)})[0],A=[...a.portfolio].sort((E,h)=>{var b,C;return(((b=c.cardDetails[h.id])==null?void 0:b.effectiveValue)??0)-(((C=c.cardDetails[E.id])==null?void 0:C.effectiveValue)??0)})[0];p&&A&&pe(o,"AI",p.id,A.id)}break}}return o}function z(e,t,r){r.burnInterval=(r.burnInterval??2)+1,r.burnCounter=(r.burnCounter??1)+1,r.solarReduced=!0,x(e,t,"SYNERGY",`Solar Farm Synergy: Slowed ${r.name} Burn Rate by +1 turn (now ${r.burnCounter}t remaining / every ${r.burnInterval}t)!`)}function pe(e,t,r,o){var u,c;const s=ae(t),a=e.players[t].portfolio.find(p=>p.id===r),l=e.players[s].portfolio.find(p=>p.id===o);if(!a||!l)return;const n=F(e,t),d=F(e,s),f=((u=n.cardDetails[a.id])==null?void 0:u.effectiveValue)??a.baseValue,m=((c=d.cardDetails[l.id])==null?void 0:c.effectiveValue)??l.baseValue;e.activeValueSwaps=e.activeValueSwaps.filter(p=>p.cardAId!==a.id&&p.cardBId!==a.id&&p.cardAId!==l.id&&p.cardBId!==l.id),e.activeValueSwaps.push({id:`vswap-${e.round}-${e.nextLogId}`,initiator:t,cardAId:a.id,cardAOwner:t,cardBId:l.id,cardBOwner:s,cardAOriginalVal:f,cardBOriginalVal:m,turnsRemaining:1}),x(e,t,"ARBITRAGE",`Put Option Arbitrage! Swapped values for 1 round: ${a.name} (${f>=0?"+":""}${f} -> ${m>=0?"+":""}${m}) ⇄ ${l.name} (${m>=0?"+":""}${m} -> ${f>=0?"+":""}${f}).`),$(e,s,"Put Option value swap")}function Re(e,t){const r=O(e),o=r.pendingChoice;if(!o)return r;if(o.type==="BAILOUT_TARGET"){const a=r.players[o.owner].portfolio.find(l=>l.id===t);return a&&(a.market==="YELLOW"&&a.isBusted?(a.isBusted=!1,a.burnCounter=a.burnInterval??2,x(r,o.owner,"SYNERGY",`The Bailout restored busted ${a.name} back to +${a.baseValue} Value!`)):a.market==="BLUE"&&(a.protectedFromDiscard=!0,x(r,o.owner,"SYNERGY",`The Bailout protected ${a.name} from discard this round.`))),r.pendingChoice=null,r.phase="ACTION",r}if(o.type==="SOLAR_TARGET"){const s=r.players[o.owner].portfolio.find(a=>a.id===t);return s&&z(r,o.owner,s),r.pendingChoice=null,r.phase="ACTION",r}return o.type==="PUT_OPTION_OWN"?(r.pendingChoice={type:"PUT_OPTION_OPP",owner:o.owner,sourceCardId:o.sourceCardId,selectedOwnCardId:t},r):(o.type==="PUT_OPTION_OPP"&&(pe(r,o.owner,o.selectedOwnCardId,t),r.pendingChoice=null,r.phase="ACTION"),r)}function fe(e){const t=O(e);if(t.phase==="GAME_OVER")return t;const r=t.activeTurn,o=F(t,"PLAYER"),s=F(t,"AI");return x(t,r,"SYSTEM",`End of ${P(r)} Turn — Score: You ${o.totalValue} vs AI ${s.totalValue}.`),t.finalRoundTriggered&&r==="AI"?(t.phase="GAME_OVER",o.totalValue>s.totalValue?(t.winner="PLAYER",x(t,"SYSTEM","SYSTEM",`FISCAL YEAR CLOSED — You Win! Final Portfolio: ${o.totalValue} vs AI ${s.totalValue}.`)):s.totalValue>o.totalValue?(t.winner="AI",x(t,"SYSTEM","SYSTEM",`FISCAL YEAR CLOSED — AI Opponent Wins! Final Portfolio: ${s.totalValue} vs You ${o.totalValue}.`)):(t.winner="TIE",x(t,"SYSTEM","SYSTEM",`FISCAL YEAR CLOSED — Draw! Both portfolios settled at ${o.totalValue}.`)),t):r==="PLAYER"?(t.activeTurn="AI",W(t)):(t.round+=1,t.culturalRenaissanceTurns>0&&(t.culturalRenaissanceTurns-=1,t.culturalRenaissanceTurns===0&&x(t,"SYSTEM","EVENT","Cultural Renaissance Burn Rate protection expired.")),(t.round-1)%4===0&&ne(t),t.activeTurn="PLAYER",W(t))}function Ce(e){return 4-(e-1)%4}function Te(e){var o;if(((o=e.activeEvent)==null?void 0:o.specialKey)!=="ELECTION_YEAR"||e.players.AI.electionUsedForEventId===e.activeEvent.id||e.players.AI.portfolio.length===0||e.deck.length===0)return null;const t=F(e,"AI"),r=e.players.AI.portfolio.find(s=>s.isBusted);if(r)return r.id;if(t.unhedgedPenalties>0){const s=e.players.AI.portfolio.filter(a=>{var l;return(((l=t.cardDetails[a.id])==null?void 0:l.effectiveValue)??0)<0}).sort((a,l)=>{var n,d;return(((n=t.cardDetails[a.id])==null?void 0:n.effectiveValue)??0)-(((d=t.cardDetails[l.id])==null?void 0:d.effectiveValue)??0)})[0];if(s)return s.id}return null}function Fe(e){var C,I,N;const t=e.players.AI,r=e.players.PLAYER;if(e.playsRemaining<=0||t.hand.length===0)return null;const o=t.hand.filter(k=>K(e,"AI",k).allowed);if(o.length===0)return null;const s=F(e,"AI"),a=F(e,"PLAYER"),l=Y(e,"AI"),n=X(e,"AI"),d=H(e,"AI"),f=o.some(k=>k.market==="GREEN"),m=((C=e.activeEvent)==null?void 0:C.specialKey)==="HYPERINFLATION",u=e.culturalRenaissanceTurns>0,c=[...r.portfolio].sort((k,w)=>{var T,L;return(((T=a.cardDetails[w.id])==null?void 0:T.effectiveValue)??0)-(((L=a.cardDetails[k.id])==null?void 0:L.effectiveValue)??0)})[0],p=c?((I=a.cardDetails[c.id])==null?void 0:I.effectiveValue)??0:0,A=[...t.portfolio].sort((k,w)=>{var T,L;return(((T=s.cardDetails[w.id])==null?void 0:T.effectiveValue)??0)-(((L=s.cardDetails[k.id])==null?void 0:L.effectiveValue)??0)})[0],E=A?((N=s.cardDetails[A.id])==null?void 0:N.effectiveValue)??0:0;let h=o[0],b=-1/0;for(const k of o){let w=k.baseValue;switch(k.specialKey){case"LAND_GRAB":{w=13+d*2+(o.length>1?6:0);break}case"UNICORN_EXIT":{w=l?26:21;break}case"SERIES_A_STARTUP":{l||u?w=22:f?w=8:w=t.hand.length>=3?13:6;break}case"ANGEL_INVESTMENT":{u||l?w=17:w=t.hand.length>=3?12:5;break}case"CRYPTO_MOONSHOT":{u?w=25:e.finalRoundTriggered||e.deck.length<=2?w=24:w=t.hand.length>=4?14:4;break}case"CARBON_CREDITS":case"GOLD_RESERVE":case"SOLAR_FARM":{w=k.baseValue+4,t.hand.some(T=>T.market==="YELLOW")&&!l&&(w+=12),s.unhedgedPenalties>0&&(w+=Math.min(s.unhedgedPenalties,5)*2),k.specialKey==="SOLAR_FARM"&&t.portfolio.some(T=>T.market==="YELLOW"&&!T.isBusted&&!T.solarReduced&&T.burnInterval!==void 0)&&(w+=7);break}case"THE_BAILOUT":{const T=t.portfolio.some(L=>L.market==="YELLOW"&&L.isBusted);w=6+(n?9:0)+(T?18:0)+(m?0:d*2);break}case"TREASURY_BILL":{w=6+(U(e,"AI")?0:4)+(m?-2:d*3);break}case"INDEX_FUND":case"CORPORATE_BOND":{w=k.baseValue+(m?-3:d*3.5+3);break}case"SHORT_SQUEEZE":{if(c&&p>=8){const T=p+5,L=a.totalValue>=s.totalValue||c.market==="YELLOW"||c.market==="BLUE"?6:0;w=T+L}else w=-10;break}case"MARKET_CRASH":{if(c&&p>=10&&p>E+2){const T=c.market==="YELLOW"?6:0;w=p-E+T+4}else w=-12;break}case"PUT_OPTION":{c&&p>=9?w=p+4:w=-9;break}}w>b&&(b=w,h=k)}return b<=-8&&h.market==="RED"?null:h}const Q={PLAYER:`<svg viewBox="0 0 48 48" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <rect width="48" height="48" rx="14" fill="#2563EB"/>
+    <circle cx="24" cy="26" r="14" fill="#FDE68A" stroke="#0F172A" stroke-width="2.5"/>
+    <path d="M11 20 C9 12, 16 9, 19 15" fill="#F59E0B" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M37 20 C39 12, 32 9, 29 15" fill="#F59E0B" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="13" y="21" width="9" height="6" rx="3" fill="#0F172A"/>
+    <rect x="26" y="21" width="9" height="6" rx="3" fill="#0F172A"/>
+    <line x1="22" y1="24" x2="26" y2="24" stroke="#0F172A" stroke-width="2.5"/>
+    <circle cx="16.5" cy="23.5" r="1.4" fill="#38BDF8"/>
+    <circle cx="29.5" cy="23.5" r="1.4" fill="#38BDF8"/>
+    <path d="M18 32 Q24 37 30 32" fill="none" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M14 13 L24 7 L34 13 Z" fill="#22C55E" stroke="#0F172A" stroke-width="2"/>
+  </svg>`,AI:`<svg viewBox="0 0 48 48" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <rect width="48" height="48" rx="14" fill="#DC2626"/>
+    <line x1="24" y1="6" x2="24" y2="12" stroke="#0F172A" stroke-width="2.5"/>
+    <circle cx="24" cy="6" r="3" fill="#FACC15" stroke="#0F172A" stroke-width="2"/>
+    <rect x="10" y="12" width="28" height="24" rx="8" fill="#CBD5E1" stroke="#0F172A" stroke-width="2.5"/>
+    <circle cx="18" cy="23" r="4" fill="#0F172A"/>
+    <circle cx="18" cy="23" r="1.6" fill="#EF4444"/>
+    <circle cx="30" cy="23" r="5" fill="#FEF08A" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="30" cy="23" r="1.8" fill="#0F172A"/>
+    <line x1="35" y1="25" x2="39" y2="33" stroke="#FACC15" stroke-width="1.8"/>
+    <rect x="16" y="30" width="16" height="3.5" rx="1.5" fill="#0F172A"/>
+    <rect x="18" y="31" width="3" height="1.5" fill="#F8FAFC"/>
+    <rect x="22.5" y="31" width="3" height="1.5" fill="#F8FAFC"/>
+    <rect x="27" y="31" width="3" height="1.5" fill="#F8FAFC"/>
+  </svg>`,COACH:`<svg viewBox="0 0 48 48" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <rect width="48" height="48" rx="14" fill="#06B6D4"/>
+    <circle cx="24" cy="27" r="13" fill="#FEF3C7" stroke="#0F172A" stroke-width="2.5"/>
+    <polygon points="8,16 24,8 40,16 24,22" fill="#1E293B" stroke="#0F172A" stroke-width="2"/>
+    <line x1="38" y1="16" x2="38" y2="25" stroke="#FACC15" stroke-width="2.5"/>
+    <circle cx="38" cy="26" r="2.2" fill="#FACC15" stroke="#0F172A" stroke-width="1.5"/>
+    <circle cx="19" cy="26" r="2.4" fill="#0F172A"/>
+    <circle cx="29" cy="26" r="2.4" fill="#0F172A"/>
+    <path d="M19 33 Q24 37 29 33" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+  </svg>`},Be={INDEX_FUND:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-if" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1D4ED8"/><stop offset="100%" stop-color="#38BDF8"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-if)"/>
+    <circle cx="152" cy="18" r="26" fill="#93C5FD" opacity="0.25"/>
+    <!-- Rising cartoon bars -->
+    <rect x="20" y="62" width="22" height="24" rx="5" fill="#93C5FD" stroke="#0F172A" stroke-width="2.5"/>
+    <rect x="48" y="48" width="22" height="38" rx="5" fill="#60A5FA" stroke="#0F172A" stroke-width="2.5"/>
+    <rect x="76" y="34" width="22" height="52" rx="5" fill="#3B82F6" stroke="#0F172A" stroke-width="2.5"/>
+    <!-- Happy golden coin climbing the stairs -->
+    <circle cx="122" cy="40" r="19" fill="#FACC15" stroke="#0F172A" stroke-width="3"/>
+    <circle cx="122" cy="40" r="14" fill="#FDE047"/>
+    <circle cx="117" cy="37" r="2.3" fill="#0F172A"/>
+    <circle cx="127" cy="37" r="2.3" fill="#0F172A"/>
+    <path d="M116 44 Q122 49 128 44" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Big green growth arrow -->
+    <path d="M18 54 L76 22 L144 16" fill="none" stroke="#4ADE80" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="154,14 137,8 141,25" fill="#4ADE80" stroke="#0F172A" stroke-width="2"/>
+    <text x="15" y="23" font-family="system-ui,sans-serif" font-weight="900" font-size="13" fill="#FEF08A" stroke="#0F172A" stroke-width="0.8">+1 +1!</text>
+  </svg>`,THE_BAILOUT:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-bo" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0284C7"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-bo)"/>
+    <!-- Fluffy clouds -->
+    <ellipse cx="32" cy="24" rx="18" ry="9" fill="#E0F2FE" opacity="0.7"/>
+    <ellipse cx="148" cy="28" rx="20" ry="10" fill="#E0F2FE" opacity="0.7"/>
+    <!-- Cartoon Parachute Canopy -->
+    <path d="M56 34 C56 10, 124 10, 124 34 Z" fill="#EF4444" stroke="#0F172A" stroke-width="2.5"/>
+    <path d="M74 34 C74 12, 106 12, 106 34 Z" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+    <line x1="60" y1="34" x2="82" y2="54" stroke="#F8FAFC" stroke-width="2"/>
+    <line x1="90" y1="34" x2="90" y2="54" stroke="#F8FAFC" stroke-width="2"/>
+    <line x1="120" y1="34" x2="98" y2="54" stroke="#F8FAFC" stroke-width="2"/>
+    <!-- Heroic Money Bag -->
+    <path d="M74 56 C68 62, 68 84, 90 84 C112 84, 112 62, 106 56 L100 50 L80 50 Z" fill="#FACC15" stroke="#0F172A" stroke-width="2.8"/>
+    <rect x="80" y="48" width="20" height="6" rx="3" fill="#22C55E" stroke="#0F172A" stroke-width="2"/>
+    <text x="83" y="74" font-family="system-ui,sans-serif" font-weight="900" font-size="18" fill="#15803D" stroke="#0F172A" stroke-width="0.8">$</text>
+    <!-- Shield sparkles -->
+    <path d="M134 52 L148 56 L146 72 C145 78 134 83 134 83 C134 83 123 78 122 72 L120 56 Z" fill="#38BDF8" stroke="#0F172A" stroke-width="2.4"/>
+    <path d="M128 67 L133 72 L141 62" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>`,TREASURY_BILL:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-tb" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1E40AF"/><stop offset="100%" stop-color="#2563EB"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-tb)"/>
+    <!-- Classical Cartoon Bank with Sunglasses -->
+    <polygon points="36,34 90,12 144,34" fill="#E2E8F0" stroke="#0F172A" stroke-width="2.8" stroke-linejoin="round"/>
+    <rect x="44" y="34" width="92" height="44" fill="#F1F5F9" stroke="#0F172A" stroke-width="2.8"/>
+    <rect x="52" y="38" width="10" height="36" fill="#CBD5E1" stroke="#0F172A" stroke-width="2"/>
+    <rect x="118" y="38" width="10" height="36" fill="#CBD5E1" stroke="#0F172A" stroke-width="2"/>
+    <rect x="36" y="76" width="108" height="10" rx="3" fill="#94A3B8" stroke="#0F172A" stroke-width="2.5"/>
+    <!-- Cool Sunglasses on the Bank -->
+    <rect x="68" y="45" width="18" height="11" rx="3" fill="#0F172A"/>
+    <rect x="94" y="45" width="18" height="11" rx="3" fill="#0F172A"/>
+    <line x1="86" y1="49" x2="94" y2="49" stroke="#0F172A" stroke-width="3"/>
+    <line x1="71" y1="48" x2="77" y2="48" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <line x1="97" y1="48" x2="103" y2="48" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M81 64 Q90 71 99 64" fill="none" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Gold Seal -->
+    <circle cx="148" cy="64" r="14" fill="#FACC15" stroke="#0F172A" stroke-width="2.5"/>
+    <text x="140" y="69" font-family="system-ui,sans-serif" font-weight="900" font-size="13" fill="#0F172A">+2</text>
+  </svg>`,CORPORATE_BOND:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-cb" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1E3A8A"/><stop offset="100%" stop-color="#0EA5E9"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-cb)"/>
+    <!-- Cartoon Briefcase -->
+    <rect x="26" y="34" width="64" height="46" rx="8" fill="#7C2D12" stroke="#0F172A" stroke-width="2.8"/>
+    <path d="M46 34 V26 C46 22 70 22 70 26 V34" fill="none" stroke="#0F172A" stroke-width="3.2"/>
+    <rect x="52" y="50" width="12" height="9" rx="2" fill="#FACC15" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="44" cy="46" r="2.2" fill="#FFFFFF"/>
+    <circle cx="72" cy="46" r="2.2" fill="#FFFFFF"/>
+    <path d="M51 67 Q58 72 65 67" fill="none" stroke="#FDE68A" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Shiny Certificate Scroll -->
+    <rect x="100" y="22" width="58" height="58" rx="6" fill="#FEF9C3" stroke="#0F172A" stroke-width="2.8"/>
+    <line x1="110" y1="36" x2="146" y2="36" stroke="#2563EB" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="110" y1="46" x2="140" y2="46" stroke="#64748B" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="140" cy="64" r="10" fill="#2563EB" stroke="#0F172A" stroke-width="2.2"/>
+    <polygon points="135,73 140,86 144,76" fill="#EF4444" stroke="#0F172A" stroke-width="1.5"/>
+    <polygon points="145,73 148,86 141,76" fill="#EF4444" stroke="#0F172A" stroke-width="1.5"/>
+  </svg>`,ANGEL_INVESTMENT:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-ai" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#CA8A04"/><stop offset="100%" stop-color="#FACC15"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-ai)"/>
+    <!-- Cartoon Wings -->
+    <path d="M72 48 C42 20, 20 34, 34 56 C44 68, 62 64, 72 56 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.6"/>
+    <path d="M108 48 C138 20, 160 34, 146 56 C136 68, 118 64, 108 56 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.6"/>
+    <!-- Glowing Halo -->
+    <ellipse cx="90" cy="16" rx="22" ry="6" fill="none" stroke="#FEF9C3" stroke-width="4"/>
+    <ellipse cx="90" cy="16" rx="22" ry="6" fill="none" stroke="#0F172A" stroke-width="1.2"/>
+    <!-- Smiling Lightbulb -->
+    <circle cx="90" cy="48" r="22" fill="#FEF08A" stroke="#0F172A" stroke-width="2.8"/>
+    <rect x="80" y="68" width="20" height="12" rx="3" fill="#94A3B8" stroke="#0F172A" stroke-width="2.5"/>
+    <circle cx="83" cy="45" r="2.6" fill="#0F172A"/>
+    <circle cx="97" cy="45" r="2.6" fill="#0F172A"/>
+    <path d="M83 54 Q90 60 97 54" fill="none" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Sparkles -->
+    <circle cx="28" cy="22" r="4" fill="#FEF9C3"/>
+    <circle cx="152" cy="74" r="5" fill="#FEF9C3"/>
+  </svg>`,SERIES_A_STARTUP:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-sa" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#D97706"/><stop offset="100%" stop-color="#F59E0B"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-sa)"/>
+    <!-- Cartoon Rocket Flame -->
+    <path d="M68 68 C58 84, 72 90, 90 88 C108 90, 122 84, 112 68 Z" fill="#EF4444" stroke="#0F172A" stroke-width="2.4"/>
+    <path d="M78 68 C74 79, 84 82, 90 82 C96 82, 106 79, 102 68 Z" fill="#FDE047"/>
+    <!-- Rocket Fins -->
+    <polygon points="62,56 46,72 68,68" fill="#EF4444" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="118,56 134,72 112,68" fill="#EF4444" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Rocket Body -->
+    <path d="M90 10 C112 24, 116 48, 112 68 L68 68 C64 48, 68 24, 90 10 Z" fill="#F8FAFC" stroke="#0F172A" stroke-width="2.8"/>
+    <path d="M76 22 Q90 16 104 22 L90 10 Z" fill="#EF4444" stroke="#0F172A" stroke-width="2"/>
+    <!-- Porthole with excited eyes -->
+    <circle cx="90" cy="43" r="13" fill="#38BDF8" stroke="#0F172A" stroke-width="2.6"/>
+    <circle cx="86" cy="42" r="2.2" fill="#0F172A"/>
+    <circle cx="94" cy="42" r="2.2" fill="#0F172A"/>
+    <path d="M86 48 Q90 52 94 48" fill="none" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+    <!-- Speed lines -->
+    <line x1="22" y1="26" x2="42" y2="26" stroke="#FEF3C7" stroke-width="3" stroke-linecap="round"/>
+    <line x1="142" y1="36" x2="164" y2="36" stroke="#FEF3C7" stroke-width="3" stroke-linecap="round"/>
+  </svg>`,UNICORN_EXIT:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-ue" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9333EA"/><stop offset="50%" stop-color="#EC4899"/><stop offset="100%" stop-color="#FACC15"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-ue)"/>
+    <!-- Rainbow Trail -->
+    <path d="M0 68 Q45 50 86 58" fill="none" stroke="#EF4444" stroke-width="7"/>
+    <path d="M0 75 Q45 57 86 65" fill="none" stroke="#FACC15" stroke-width="7"/>
+    <path d="M0 82 Q45 64 86 72" fill="none" stroke="#22C55E" stroke-width="7"/>
+    <path d="M0 89 Q45 71 86 79" fill="none" stroke="#38BDF8" stroke-width="7"/>
+    <!-- Goofy Cartoon Unicorn Head -->
+    <polygon points="108,24 128,6 122,30" fill="#FACC15" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M74 34 C72 22, 92 20, 102 28 C118 28, 134 38, 132 52 C130 62, 118 64, 108 62 L104 82 L76 82 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M74 34 C60 40, 62 56, 76 58" fill="#F472B6" stroke="#0F172A" stroke-width="2.4"/>
+    <circle cx="106" cy="42" r="3" fill="#0F172A"/>
+    <circle cx="122" cy="48" r="2" fill="#0F172A"/>
+    <path d="M108 55 Q118 60 126 53" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- 3X Comic Starburst -->
+    <polygon points="154,12 160,24 173,24 163,33 167,46 154,38 141,46 145,33 135,24 148,24" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+    <text x="145" y="34" font-family="system-ui,sans-serif" font-weight="900" font-size="13" fill="#0F172A">3X</text>
+  </svg>`,CRYPTO_MOONSHOT:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-cm" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1E1B4B"/><stop offset="100%" stop-color="#B45309"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-cm)"/>
+    <!-- Stars -->
+    <circle cx="24" cy="20" r="2.2" fill="#FEF08A"/>
+    <circle cx="52" cy="14" r="1.8" fill="#FFFFFF"/>
+    <circle cx="104" cy="18" r="2.5" fill="#FEF08A"/>
+    <!-- Shocked Cheese Moon -->
+    <circle cx="144" cy="36" r="24" fill="#FDE047" stroke="#0F172A" stroke-width="2.8"/>
+    <circle cx="136" cy="28" r="4" fill="#EAB308"/>
+    <circle cx="154" cy="44" r="5" fill="#EAB308"/>
+    <circle cx="137" cy="35" r="2.6" fill="#0F172A"/>
+    <circle cx="149" cy="35" r="2.6" fill="#0F172A"/>
+    <ellipse cx="143" cy="45" rx="4" ry="5" fill="#0F172A"/>
+    <!-- Coin strapped to a firework zooming at the Moon -->
+    <path d="M18 82 L58 58" stroke="#EF4444" stroke-width="10" stroke-linecap="round"/>
+    <path d="M18 82 L52 62" stroke="#FACC15" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(80,52) rotate(-25)">
+      <rect x="-26" y="-12" width="44" height="24" rx="12" fill="#EF4444" stroke="#0F172A" stroke-width="2.6"/>
+      <polygon points="18,-12 34,0 18,12" fill="#FACC15" stroke="#0F172A" stroke-width="2.4"/>
+      <circle cx="-2" cy="0" r="10" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+      <text x="-7" y="5" font-family="system-ui,sans-serif" font-weight="900" font-size="13" fill="#0F172A">₿</text>
+    </g>
+  </svg>`,CARBON_CREDITS:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-cc" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#15803D"/><stop offset="100%" stop-color="#34D399"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-cc)"/>
+    <!-- Happy Cartoon Tree -->
+    <rect x="44" y="56" width="16" height="30" rx="3" fill="#78350F" stroke="#0F172A" stroke-width="2.6"/>
+    <circle cx="52" cy="40" r="24" fill="#22C55E" stroke="#0F172A" stroke-width="2.8"/>
+    <circle cx="36" cy="48" r="14" fill="#4ADE80" stroke="#0F172A" stroke-width="2.4"/>
+    <circle cx="68" cy="48" r="14" fill="#4ADE80" stroke="#0F172A" stroke-width="2.4"/>
+    <circle cx="46" cy="39" r="2.5" fill="#0F172A"/>
+    <circle cx="58" cy="39" r="2.5" fill="#0F172A"/>
+    <path d="M46 47 Q52 52 58 47" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Hedge Shield blocking Red Lightning -->
+    <path d="M120 22 L148 30 L144 62 C142 74 120 82 120 82 C120 82 98 74 96 62 L92 30 Z" fill="#DCFCE7" stroke="#0F172A" stroke-width="2.8"/>
+    <path d="M120 30 L138 35 L135 58 C134 66 120 72 120 72 C120 72 106 66 105 58 L102 35 Z" fill="#16A34A"/>
+    <text x="108" y="58" font-family="system-ui,sans-serif" font-weight="900" font-size="16" fill="#FFFFFF">-5</text>
+    <!-- Bouncing Red Bolt -->
+    <polygon points="168,14 152,32 162,34 148,50 170,30 160,28" fill="#EF4444" stroke="#0F172A" stroke-width="1.8"/>
+  </svg>`,LAND_GRAB:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#16A34A"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-lg)"/>
+    <!-- Rolling Cartoon Hills -->
+    <ellipse cx="48" cy="86" rx="64" ry="30" fill="#22C55E" stroke="#0F172A" stroke-width="2.6"/>
+    <ellipse cx="138" cy="88" rx="64" ry="32" fill="#16A34A" stroke="#0F172A" stroke-width="2.6"/>
+    <!-- Cute Little Houses -->
+    <rect x="24" y="54" width="24" height="20" fill="#FEF3C7" stroke="#0F172A" stroke-width="2.4"/>
+    <polygon points="20,54 36,40 52,54" fill="#EF4444" stroke="#0F172A" stroke-width="2.4"/>
+    <rect x="33" y="62" width="7" height="12" fill="#92400E"/>
+    <!-- Giant Planted Flag "+1 PLAY!" -->
+    <line x1="94" y1="16" x2="94" y2="76" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>
+    <path d="M94 18 L156 24 L146 37 L156 50 L94 48 Z" fill="#FACC15" stroke="#0F172A" stroke-width="2.6" stroke-linejoin="round"/>
+    <text x="102" y="39" font-family="system-ui,sans-serif" font-weight="900" font-size="13" fill="#0F172A">+1 CARD!</text>
+  </svg>`,GOLD_RESERVE:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#14532D"/><stop offset="100%" stop-color="#16A34A"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-gr)"/>
+    <!-- Superhero Red Cape behind Gold Stack -->
+    <path d="M68 30 L34 78 L146 78 L112 30 Z" fill="#DC2626" stroke="#0F172A" stroke-width="2.5"/>
+    <!-- Bottom Gold Bars -->
+    <polygon points="40,78 50,58 86,58 96,78" fill="#FACC15" stroke="#0F172A" stroke-width="2.6"/>
+    <polygon points="84,78 94,58 130,58 140,78" fill="#EAB308" stroke="#0F172A" stroke-width="2.6"/>
+    <!-- Top Smiling Gold Bar -->
+    <polygon points="62,58 72,34 108,34 118,58" fill="#FDE047" stroke="#0F172A" stroke-width="2.8"/>
+    <circle cx="83" cy="46" r="2.4" fill="#0F172A"/>
+    <circle cx="97" cy="46" r="2.4" fill="#0F172A"/>
+    <path d="M84 52 Q90 56 96 52" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Shine Glints -->
+    <polygon points="44,24 47,31 54,34 47,37 44,44 41,37 34,34 41,31" fill="#FEF9C3"/>
+    <polygon points="138,18 140,24 146,26 140,28 138,34 136,28 130,26 136,24" fill="#FEF9C3"/>
+  </svg>`,SOLAR_FARM:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-sf" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0284C7"/><stop offset="100%" stop-color="#15803D"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-sf)"/>
+    <!-- Cool Cartoon Sun -->
+    <circle cx="42" cy="30" r="18" fill="#FDE047" stroke="#0F172A" stroke-width="2.6"/>
+    <line x1="42" y1="4" x2="42" y2="9" stroke="#FDE047" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="64" y1="14" x2="68" y2="10" stroke="#FDE047" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="65" y1="32" x2="72" y2="33" stroke="#FDE047" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="31" y="25" width="9" height="6" rx="2" fill="#0F172A"/>
+    <rect x="44" y="25" width="9" height="6" rx="2" fill="#0F172A"/>
+    <line x1="40" y1="27" x2="44" y2="27" stroke="#0F172A" stroke-width="2"/>
+    <path d="M36 37 Q42 42 48 37" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Solar Panel Grid -->
+    <polygon points="74,44 156,34 166,76 82,82" fill="#1D4ED8" stroke="#0F172A" stroke-width="2.8" stroke-linejoin="round"/>
+    <line x1="102" y1="40" x2="110" y2="80" stroke="#93C5FD" stroke-width="2"/>
+    <line x1="130" y1="37" x2="138" y2="78" stroke="#93C5FD" stroke-width="2"/>
+    <line x1="78" y1="62" x2="161" y2="55" stroke="#93C5FD" stroke-width="2"/>
+    <!-- Charging Bolt -->
+    <polygon points="62,56 76,52 68,66 80,64 60,84 66,68 56,70" fill="#4ADE80" stroke="#0F172A" stroke-width="2"/>
+  </svg>`,SHORT_SQUEEZE:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-ss" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#991B1B"/><stop offset="100%" stop-color="#EF4444"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-ss)"/>
+    <!-- Mischievous Cartoon Red Bear Squeezing a Lemon/Coin -->
+    <circle cx="48" cy="28" r="9" fill="#DC2626" stroke="#0F172A" stroke-width="2.5"/>
+    <circle cx="80" cy="28" r="9" fill="#DC2626" stroke="#0F172A" stroke-width="2.5"/>
+    <circle cx="64" cy="48" r="22" fill="#EF4444" stroke="#0F172A" stroke-width="2.8"/>
+    <ellipse cx="64" cy="54" rx="10" ry="7" fill="#FCA5A5"/>
+    <line x1="53" y1="39" x2="61" y2="43" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
+    <line x1="75" y1="39" x2="67" y2="43" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="57" cy="45" r="2.4" fill="#0F172A"/>
+    <circle cx="71" cy="45" r="2.4" fill="#0F172A"/>
+    <path d="M56 58 Q64 64 72 58" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Giant Swap Arrows -->
+    <path d="M98 30 Q128 14 152 34" fill="none" stroke="#FDE047" stroke-width="5" stroke-linecap="round"/>
+    <polygon points="160,40 144,37 154,23" fill="#FDE047" stroke="#0F172A" stroke-width="2"/>
+    <path d="M152 66 Q122 82 98 62" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <polygon points="90,56 106,59 96,73" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+    <text x="108" y="54" font-family="system-ui,sans-serif" font-weight="900" font-size="13" fill="#FEF08A" stroke="#0F172A" stroke-width="0.7">SWAP!</text>
+  </svg>`,MARKET_CRASH:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-mc" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#450A0A"/><stop offset="100%" stop-color="#DC2626"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-mc)"/>
+    <!-- Comic Crash Explosion -->
+    <polygon points="90,8 104,28 128,16 120,40 148,46 124,60 138,82 108,74 92,90 78,72 48,80 62,58 36,44 64,38 56,16 80,28" fill="#FACC15" stroke="#0F172A" stroke-width="2.6"/>
+    <!-- Jagged Red Crash Arrow -->
+    <polyline points="20,22 68,46 86,34 146,78" fill="none" stroke="#EF4444" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="20,22 68,46 86,34 146,78" fill="none" stroke="#0F172A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="158,84 134,82 148,64" fill="#EF4444" stroke="#0F172A" stroke-width="2.4"/>
+    <text x="58" y="59" font-family="system-ui,sans-serif" font-weight="900" font-size="16" fill="#0F172A">BOOM!</text>
+  </svg>`,PUT_OPTION:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-po" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7F1D1D"/><stop offset="100%" stop-color="#E11D48"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-po)"/>
+    <!-- Price Tag A (-4) -->
+    <g transform="translate(22,22) rotate(-8)">
+      <rect x="0" y="0" width="52" height="44" rx="8" fill="#FCA5A5" stroke="#0F172A" stroke-width="2.8"/>
+      <circle cx="10" cy="10" r="3" fill="#0F172A"/>
+      <text x="12" y="32" font-family="monospace" font-weight="900" font-size="20" fill="#991B1B">-4</text>
+    </g>
+    <!-- Price Tag B (+20) -->
+    <g transform="translate(108,26) rotate(8)">
+      <rect x="0" y="0" width="54" height="44" rx="8" fill="#86EFAC" stroke="#0F172A" stroke-width="2.8"/>
+      <circle cx="44" cy="10" r="3" fill="#0F172A"/>
+      <text x="7" y="32" font-family="monospace" font-weight="900" font-size="19" fill="#14532D">+20</text>
+    </g>
+    <!-- Magic Swap Loop -->
+    <path d="M68 24 Q90 6 112 24" fill="none" stroke="#FDE047" stroke-width="4.5" stroke-linecap="round"/>
+    <polygon points="116,28 103,26 111,15" fill="#FDE047" stroke="#0F172A" stroke-width="1.8"/>
+    <path d="M112 72 Q90 90 68 72" fill="none" stroke="#FDE047" stroke-width="4.5" stroke-linecap="round"/>
+    <polygon points="64,68 77,70 69,81" fill="#FDE047" stroke="#0F172A" stroke-width="1.8"/>
+  </svg>`,HYPERINFLATION:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-hi" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#334155"/><stop offset="100%" stop-color="#64748B"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-hi)"/>
+    <!-- Cartoon Money Printer going BRRR -->
+    <rect x="20" y="42" width="66" height="38" rx="8" fill="#CBD5E1" stroke="#0F172A" stroke-width="2.8"/>
+    <rect x="30" y="50" width="46" height="12" rx="3" fill="#0F172A"/>
+    <text x="35" y="60" font-family="monospace" font-weight="900" font-size="10" fill="#EF4444">BRRR!!</text>
+    <!-- Flying inflated bills -->
+    <g transform="translate(94,16) rotate(-14)"><rect width="38" height="22" rx="4" fill="#4ADE80" stroke="#0F172A" stroke-width="2.2"/><text x="8" y="16" font-family="monospace" font-weight="900" font-size="12" fill="#0F172A">$$</text></g>
+    <g transform="translate(122,42) rotate(12)"><rect width="42" height="24" rx="4" fill="#86EFAC" stroke="#0F172A" stroke-width="2.2"/><text x="6" y="17" font-family="monospace" font-weight="900" font-size="12" fill="#0F172A">$999</text></g>
+    <g transform="translate(92,64) rotate(-6)"><rect width="36" height="20" rx="4" fill="#4ADE80" stroke="#0F172A" stroke-width="2.2"/><text x="10" y="14" font-family="monospace" font-weight="900" font-size="11" fill="#0F172A">$</text></g>
+  </svg>`,CULTURAL_RENAISSANCE:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-cr" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#475569"/><stop offset="100%" stop-color="#8B5CF6"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-cr)"/>
+    <!-- Artist Palette & Glowing Sparkles -->
+    <ellipse cx="86" cy="54" rx="44" ry="28" fill="#FDE68A" stroke="#0F172A" stroke-width="2.8"/>
+    <circle cx="64" cy="48" r="6" fill="#EF4444" stroke="#0F172A" stroke-width="1.8"/>
+    <circle cx="80" cy="38" r="6" fill="#3B82F6" stroke="#0F172A" stroke-width="1.8"/>
+    <circle cx="100" cy="40" r="6" fill="#22C55E" stroke="#0F172A" stroke-width="1.8"/>
+    <circle cx="112" cy="54" r="6" fill="#FACC15" stroke="#0F172A" stroke-width="1.8"/>
+    <circle cx="66" cy="64" r="7" fill="#475569" stroke="#0F172A" stroke-width="2"/>
+    <!-- Paintbrush -->
+    <line x1="112" y1="74" x2="152" y2="18" stroke="#92400E" stroke-width="6" stroke-linecap="round"/>
+    <path d="M148 22 C154 8, 166 10, 162 22 Z" fill="#EC4899" stroke="#0F172A" stroke-width="2"/>
+    <!-- Golden Stars -->
+    <polygon points="30,14 33,22 41,24 33,27 30,35 27,27 19,24 27,22" fill="#FDE047"/>
+  </svg>`,TRADE_WAR:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-tw" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#334155"/><stop offset="100%" stop-color="#0F766E"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-tw)"/>
+    <!-- Giant Green Hedge Wall in Middle -->
+    <rect x="76" y="16" width="28" height="68" rx="5" fill="#22C55E" stroke="#0F172A" stroke-width="2.8"/>
+    <text x="80" y="55" font-family="system-ui,sans-serif" font-weight="900" font-size="13" fill="#0F172A">2X</text>
+    <!-- Left Cargo Boat -->
+    <polygon points="14,64 66,64 58,82 22,82" fill="#3B82F6" stroke="#0F172A" stroke-width="2.5"/>
+    <rect x="24" y="48" width="18" height="16" fill="#FACC15" stroke="#0F172A" stroke-width="2"/>
+    <rect x="44" y="52" width="14" height="12" fill="#94A3B8" stroke="#0F172A" stroke-width="2"/>
+    <!-- Right Locked Red Badge -->
+    <circle cx="140" cy="48" r="22" fill="#EF4444" stroke="#0F172A" stroke-width="2.8"/>
+    <line x1="126" y1="34" x2="154" y2="62" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <text x="125" y="53" font-family="system-ui,sans-serif" font-weight="900" font-size="11" fill="#FEF08A">RED</text>
+  </svg>`,ELECTION_YEAR:`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg-ey" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#334155"/><stop offset="100%" stop-color="#4F46E5"/></linearGradient>
+    </defs>
+    <rect width="180" height="96" fill="url(#bg-ey)"/>
+    <!-- Confetti -->
+    <circle cx="28" cy="22" r="4" fill="#FACC15"/>
+    <circle cx="152" cy="24" r="4" fill="#4ADE80"/>
+    <rect x="136" y="64" width="8" height="8" rx="2" fill="#F472B6" transform="rotate(20 140 68)"/>
+    <rect x="34" y="62" width="8" height="8" rx="2" fill="#38BDF8" transform="rotate(-15 38 66)"/>
+    <!-- Cartoon Ballot Box -->
+    <rect x="58" y="42" width="64" height="42" rx="7" fill="#F8FAFC" stroke="#0F172A" stroke-width="2.8"/>
+    <rect x="70" y="48" width="40" height="7" rx="3" fill="#0F172A"/>
+    <!-- Mystery Card Dropping In -->
+    <rect x="76" y="14" width="28" height="36" rx="5" fill="#FACC15" stroke="#0F172A" stroke-width="2.6"/>
+    <text x="84" y="38" font-family="system-ui,sans-serif" font-weight="900" font-size="18" fill="#0F172A">?</text>
+    <text x="72" y="74" font-family="system-ui,sans-serif" font-weight="900" font-size="11" fill="#1E293B">VOTE!</text>
+  </svg>`};function S(e){return Be[e]??`<svg viewBox="0 0 180 96" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+      <rect width="180" height="96" fill="#334155"/>
+      <circle cx="90" cy="48" r="22" fill="#FACC15" stroke="#0F172A" stroke-width="3"/>
+    </svg>`}function g(e){return e.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#039;")}function D(e){switch(e){case"BLUE":return{border:"border-[#3B82F6]",frameBg:"bg-gradient-to-b from-[#1E3A8A] via-[#172C68] to-[#111E47]",accentBar:"bg-[#2563EB]",badgeBg:"bg-[#2563EB] border-[#090E1C]",badgeText:"text-sky-200",pillBg:"bg-[#2563EB] text-white",softBg:"bg-gradient-to-b from-[#1B3375] to-[#111D42]"};case"YELLOW":return{border:"border-[#FACC15]",frameBg:"bg-gradient-to-b from-[#713F12] via-[#52300E] to-[#2E1C0B]",accentBar:"bg-[#EAB308]",badgeBg:"bg-[#EAB308] border-[#090E1C]",badgeText:"text-yellow-200",pillBg:"bg-[#EAB308] text-slate-950",softBg:"bg-gradient-to-b from-[#5E380F] to-[#2B1B0C]"};case"GREEN":return{border:"border-[#22C55E]",frameBg:"bg-gradient-to-b from-[#14532D] via-[#124024] to-[#0D2B1B]",accentBar:"bg-[#16A34A]",badgeBg:"bg-[#16A34A] border-[#090E1C]",badgeText:"text-emerald-200",pillBg:"bg-[#16A34A] text-white",softBg:"bg-gradient-to-b from-[#144D2B] to-[#0D2B1C]"};case"RED":return{border:"border-[#EF4444]",frameBg:"bg-gradient-to-b from-[#7F1D1D] via-[#5C151A] to-[#340E16]",accentBar:"bg-[#DC2626]",badgeBg:"bg-[#DC2626] border-[#090E1C]",badgeText:"text-rose-200",pillBg:"bg-[#DC2626] text-white",softBg:"bg-gradient-to-b from-[#6B1A1E] to-[#340E16]"};case"EVENT":return{border:"border-[#94A3B8]",frameBg:"bg-gradient-to-b from-[#334155] via-[#253147] to-[#182235]",accentBar:"bg-[#64748B]",badgeBg:"bg-[#64748B] border-[#090E1C]",badgeText:"text-slate-200",pillBg:"bg-[#64748B] text-white",softBg:"bg-gradient-to-b from-[#2D3B54] to-[#1A2438]"}}}function y(e){return e>0?`+${e}`:`${e}`}function xe(e,t){var s,a,l;const r=[],o=K(e,"PLAYER",t);switch(!o.allowed&&o.reason&&r.push(`Blocked: ${o.reason}`),t.specialKey){case"THE_BAILOUT":X(e,"PLAYER")&&r.push("Active Synergy: +5 Subsidized Growth (Yellow in play)"),e.players.PLAYER.portfolio.some(n=>n.market==="YELLOW"&&n.isBusted)&&r.push("Can restore a busted Yellow asset!");break;case"TREASURY_BILL":U(e,"PLAYER")||r.push("Active Synergy: +2 Value (no Red cards in Portfolio)");break;case"SERIES_A_STARTUP":Y(e,"PLAYER")?r.push("Active Synergy: Burn Rate ignored (Green in Portfolio)"):e.culturalRenaissanceTurns>0&&r.push(`Burn Rate paused (${e.culturalRenaissanceTurns}t Cultural Renaissance)`);break;case"UNICORN_EXIT":Y(e,"PLAYER")?r.push("Active Synergy: Stays on board at +24 (Green in play)"):r.push("Realizes +24 into permanent Cash (then discarded)");break;case"LAND_GRAB":{const n=H(e,"PLAYER");r.push("Grants +1 extra card play this turn"),n>0&&r.push(`Active Synergy: +${n*2} Value (${n} Blue card${n>1?"s":""})`);break}case"GOLD_RESERVE":((s=e.activeEvent)==null?void 0:s.specialKey)==="HYPERINFLATION"&&r.push("Immune to Hyperinflation"),r.push(`Hedge capacity: ${((a=e.activeEvent)==null?void 0:a.specialKey)==="TRADE_WAR"?10:5}`);break;case"CARBON_CREDITS":case"SOLAR_FARM":r.push(`Hedge capacity: ${((l=e.activeEvent)==null?void 0:l.specialKey)==="TRADE_WAR"?10:5}`);break;case"SHORT_SQUEEZE":e.players.AI.portfolio.length>0?r.push("Swaps with AI’s highest-value asset for 1 round"):r.push("No AI assets to swap yet");break;case"MARKET_CRASH":r.push("Both players discard highest unprotected card (+3 Cash if AI loses Yellow)");break;case"PUT_OPTION":e.players.AI.portfolio.length>0?r.push("Choose 1 of yours + 1 AI card to swap values for 1 round"):r.push("No AI assets to swap values with yet");break}return r}function re(e,t,r,o){var m,u;const s=D(r.market),a=_[r.market],l=!!r.isBusted,n=o.effectiveValue,d=l?"bg-slate-800 text-slate-400 line-through":n>0?"bg-emerald-400 text-slate-950":n<0?"bg-red-500 text-white":"bg-slate-700 text-slate-200",f=[];if(l)f.push('<span class="px-1.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-slate-900 text-slate-300 border border-slate-600">💥 Busted · 0</span>');else{if(r.market==="BLUE"&&o.accrue>0&&f.push(`<span class="px-1.5 py-0.5 rounded-full text-[10px] font-mono font-extrabold bg-sky-400/25 text-sky-200 border border-sky-300/60">📈 +${o.accrue}</span>`),o.dynamicSynergy+o.synergyMod>0&&f.push(`<span class="px-1.5 py-0.5 rounded-full text-[10px] font-mono font-extrabold bg-emerald-400/25 text-emerald-200 border border-emerald-300/60">★ +${o.dynamicSynergy+o.synergyMod}</span>`),r.market==="GREEN"){const c=((m=e.activeEvent)==null?void 0:m.specialKey)==="TRADE_WAR"?10:5;f.push(`<span class="px-1.5 py-0.5 rounded-full text-[10px] font-mono font-extrabold bg-emerald-500/30 text-emerald-100 border border-emerald-300/60">🛡 ${c}</span>`),r.specialKey==="GOLD_RESERVE"&&((u=e.activeEvent)==null?void 0:u.specialKey)==="HYPERINFLATION"&&f.push('<span class="px-1.5 py-0.5 rounded-full text-[10px] font-extrabold bg-amber-400 text-slate-950 border border-[#090E1C]">Immune!</span>')}if(r.market==="YELLOW"&&r.burnCounter!==void 0)if(o.isProtectedFromBurn)f.push('<span class="px-1.5 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-400 text-slate-950 border border-[#090E1C]">🛡 Safe</span>');else{const c=r.burnCounter<=1;f.push(`<span class="px-1.5 py-0.5 rounded-full text-[10px] font-mono font-extrabold ${c?"bg-orange-500 text-white border border-[#090E1C] animate-pulse":"bg-yellow-400 text-slate-950 border border-[#090E1C]"}">🔥 ${r.burnCounter}t</span>`)}r.protectedFromDiscard&&f.push('<span class="px-1.5 py-0.5 rounded-full text-[10px] font-extrabold bg-sky-300 text-slate-950 border border-[#090E1C]">🛡 Bailout</span>'),r.swappedForTurns&&r.swappedForTurns>0&&f.push(`<span class="px-1.5 py-0.5 rounded-full text-[10px] font-extrabold bg-rose-400 text-slate-950 border border-[#090E1C]">⇄ ${r.swappedForTurns}r</span>`),o.arbitrageDelta!==0&&f.push(`<span class="px-1.5 py-0.5 rounded-full text-[10px] font-mono font-extrabold bg-pink-400 text-slate-950 border border-[#090E1C]">Put ${y(o.arbitrageDelta)}</span>`)}return`
+    <div
+      class="mv-card relative rounded-2xl ${s.border} ${s.frameBg} ${l?"opacity-65 grayscale-[55%]":""} p-2 flex flex-col justify-between cursor-default select-none overflow-hidden"
+      data-tooltip-kind="portfolio"
+      data-tooltip-owner="${t}"
+      data-tooltip-card-id="${g(r.id)}"
+    >
+      <div class="relative rounded-xl border-2 border-[#090E1C] overflow-hidden h-[64px] bg-slate-900">
+        ${S(r.specialKey)}
+        <span class="absolute top-1 left-1 px-1.5 py-0.5 rounded-md border border-[#090E1C] text-[9px] font-extrabold uppercase tracking-wide ${s.pillBg} shadow-sm">${a.shortLabel}</span>
+        <span class="absolute top-1 right-1 min-w-[30px] text-center px-1.5 py-0.5 rounded-full border-2 border-[#090E1C] font-mono text-xs font-black tabular-nums shadow-sm ${d}">${l?"0":y(n)}</span>
+      </div>
+      <div class="mt-1.5 px-0.5">
+        <div class="text-xs font-extrabold text-white leading-tight truncate" title="${g(r.name)}">${g(r.name)}</div>
+        <div class="flex flex-wrap gap-1 mt-1.5 min-h-[20px]">
+          ${f.join("")||`<span class="text-[10px] font-bold text-slate-300/80">Base ${y(r.baseValue)}</span>`}
+        </div>
+      </div>
+    </div>
+  `}function Ie(e,t,r){var c;const o=D(t.market),s=_[t.market],a=K(e,"PLAYER",t),l=!!(r!=null&&r.active&&r.highlightCardId===t.id),n=!!(r!=null&&r.active&&(r.blockAllPlays||r.highlightCardId&&!l)),d=a.allowed&&!n,m=xe(e,t).some(p=>p.startsWith("Active Synergy")),u=t.baseValue>=0?"bg-yellow-300 text-slate-950":"bg-red-500 text-white";return`
+    <button
+      type="button"
+      id="hand-card-${g(t.id)}"
+      data-action="play-card"
+      data-card-id="${g(t.id)}"
+      data-tooltip-kind="hand"
+      data-tooltip-owner="PLAYER"
+      data-tooltip-card-id="${g(t.id)}"
+      ${d?"":"disabled"}
+      class="mv-card text-left relative rounded-2xl ${l?"border-cyan-300 ring-4 ring-cyan-400/50 -translate-y-1.5":o.border} ${o.frameBg} p-2.5 flex flex-col justify-between min-h-[234px] w-[192px] shrink-0 overflow-hidden ${d?"mv-card-playable cursor-pointer":"opacity-45 cursor-not-allowed"}"
+    >
+      <div>
+        <!-- Action Illustration Frame -->
+        <div class="relative rounded-xl border-2 border-[#090E1C] overflow-hidden h-[88px] bg-slate-900 shadow-inner">
+          ${S(t.specialKey)}
+          <span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded-md border border-[#090E1C] text-[9px] font-extrabold uppercase tracking-wider ${o.pillBg} shadow-sm">${s.spinName}</span>
+          <span class="absolute top-1 right-1 min-w-[34px] text-center px-1.5 py-0.5 rounded-full border-2 border-[#090E1C] font-mono text-sm font-black tabular-nums shadow-md ${u}">${y(t.baseValue)}</span>
+        </div>
+
+        <div class="mt-2 px-0.5">
+          <div class="text-sm font-extrabold text-white leading-tight tracking-tight">${g(t.name)}</div>
+          <p class="text-[11px] text-slate-100/90 leading-snug mt-1">${g(t.description)}</p>
+        </div>
+      </div>
+
+      <div class="mt-2 pt-1.5 border-t border-white/15 flex items-center justify-between gap-1 px-0.5">
+        ${l?'<span class="text-[10px] font-black text-cyan-200 uppercase tracking-wide animate-pulse">★ Play Me!</span>':!a.allowed&&((c=a.reason)!=null&&c.includes("Trade War"))?'<span class="text-[10px] font-extrabold text-red-200 uppercase">🔒 Trade War</span>':m?'<span class="text-[10px] font-extrabold text-emerald-300 truncate">✨ Synergy!</span>':t.burnInterval!==void 0?`<span class="text-[10px] font-mono font-bold text-yellow-200">🔥 Burn ${t.burnInterval}t</span>`:`<span class="text-[10px] font-bold text-slate-200/80 truncate">${s.shortLabel}</span>`}
+        ${d?`<span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full border border-[#090E1C] ${l?"bg-cyan-300 text-slate-950":"bg-white text-slate-950"}">Play!</span>`:""}
+      </div>
+    </button>
+  `}function Le(e,t,r,o,s){const a=D(o.market),l=_[o.market];if(t==="portfolio"&&s){const d=[`<div class="flex justify-between text-xs"><span class="text-slate-300">Base Value</span><span class="font-mono font-bold tabular-nums text-white">${s.isBusted?"0 (Busted)":y(s.base)}</span></div>`];return s.accrue!==0&&d.push(`<div class="flex justify-between text-xs"><span class="text-sky-300">Blue Accrue</span><span class="font-mono font-bold tabular-nums text-sky-200">${y(s.accrue)}</span></div>`),s.synergyMod+s.dynamicSynergy!==0&&d.push(`<div class="flex justify-between text-xs"><span class="text-emerald-300">Synergy Bonus</span><span class="font-mono font-bold tabular-nums text-emerald-200">${y(s.synergyMod+s.dynamicSynergy)}</span></div>`),s.arbitrageDelta!==0&&d.push(`<div class="flex justify-between text-xs"><span class="text-rose-300">Arbitrage Swap</span><span class="font-mono font-bold tabular-nums text-rose-200">${y(s.arbitrageDelta)}</span></div>`),`
+      <div class="w-72 rounded-2xl border-2 ${a.border} bg-[#10182E]/98 backdrop-blur-md p-3.5 shadow-[0_8px_0_#090E1C,0_20px_35px_rgba(0,0,0,0.8)]">
+        <div class="flex items-start justify-between gap-2 pb-2 border-b border-slate-700">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-wider ${a.badgeText}">${l.label} · ${r==="PLAYER"?"Your Desk":"Robo-Broker"}</div>
+            <div class="text-sm font-black text-white mt-0.5">${g(o.name)}</div>
+          </div>
+          <div class="font-mono text-lg font-black tabular-nums ${s.effectiveValue>=0?"text-emerald-300":"text-red-400"}">${y(s.effectiveValue)}</div>
+        </div>
+        <div class="py-2 space-y-1 border-b border-slate-700">
+          ${d.join("")}
+          <div class="flex justify-between text-xs font-extrabold pt-1 border-t border-slate-700/80">
+            <span class="text-white">Effective Value</span>
+            <span class="font-mono tabular-nums ${s.effectiveValue>=0?"text-emerald-300":"text-red-400"}">${y(s.effectiveValue)}</span>
+          </div>
+        </div>
+        <p class="text-xs text-slate-200 mt-2 leading-relaxed">${g(o.description)}</p>
+        <p class="text-[11px] text-slate-300 mt-1.5 leading-relaxed"><span class="text-yellow-300 font-bold">Synergy:</span> ${g(o.synergyText)}</p>
+        ${s.synergyNotes.length>0?`<div class="mt-2 pt-2 border-t border-slate-700 space-y-1">${s.synergyNotes.map(f=>`<div class="text-[11px] font-semibold text-emerald-300">★ ${g(f)}</div>`).join("")}</div>`:""}
+      </div>
+    `}const n=xe(e,o);return`
+    <div class="w-72 rounded-2xl border-2 ${a.border} bg-[#10182E]/98 backdrop-blur-md p-3.5 shadow-[0_8px_0_#090E1C,0_20px_35px_rgba(0,0,0,0.8)]">
+      <div class="flex items-start justify-between gap-2 pb-2 border-b border-slate-700">
+        <div>
+          <div class="text-[10px] font-extrabold uppercase tracking-wider ${a.badgeText}">${l.label} · ${l.spinName}</div>
+          <div class="text-sm font-black text-white mt-0.5">${g(o.name)}</div>
+        </div>
+        <div class="font-mono text-lg font-black tabular-nums ${o.baseValue>=0?"text-yellow-300":"text-red-400"}">${y(o.baseValue)}</div>
+      </div>
+      <p class="text-xs text-slate-100 mt-2 leading-relaxed">${g(o.description)}</p>
+      <p class="text-[11px] text-slate-300 mt-1.5 leading-relaxed"><span class="text-yellow-300 font-bold">Synergy:</span> ${g(o.synergyText)}</p>
+      ${n.length>0?`<div class="mt-2.5 pt-2 border-t border-slate-700 space-y-1">
+              <div class="text-[10px] font-extrabold uppercase tracking-wider text-cyan-300">Live Play Preview</div>
+              ${n.map(d=>`<div class="text-[11px] font-semibold ${d.startsWith("Blocked")?"text-red-300":"text-emerald-300"}">• ${g(d)}</div>`).join("")}
+            </div>`:""}
+    </div>
+  `}function Se(e){return e.phase==="GAME_OVER"?{label:"🏆 Settled",cls:"bg-emerald-400 text-slate-950 border-[#090E1C]"}:e.activeTurn==="AI"||e.phase==="AI_TURN"?{label:"🤖 AI Turn",cls:"bg-amber-400 text-slate-950 border-[#090E1C]"}:e.phase==="BURN_DECISION"?{label:"🔥 Burn Due",cls:"bg-orange-400 text-slate-950 border-[#090E1C]"}:e.phase==="ELECTION_DECISION"?{label:"🗳 Election",cls:"bg-indigo-400 text-slate-950 border-[#090E1C]"}:e.phase==="TARGET_CHOICE"?{label:"🎯 Pick Target",cls:"bg-rose-400 text-slate-950 border-[#090E1C]"}:{label:"⚡ Your Turn",cls:"bg-sky-400 text-slate-950 border-[#090E1C]"}}function $e(e,t){const r=Array.from({length:e.totalLessons}).map((o,s)=>{const a=s+1<e.lessonNumber||e.isFinal;return`<span class="h-2 rounded-full border border-[#090E1C] transition-all ${s+1===e.lessonNumber&&!e.isFinal?"w-6 bg-yellow-300":a?"w-3 bg-emerald-400":"w-3 bg-slate-700"}"></span>`}).join("");return`
+    <section
+      id="tutorial-coach-banner"
+      class="comic-panel mv-fade-in relative rounded-3xl ${e.isFinal?"bg-gradient-to-r from-[#134E4A] via-[#143E4B] to-[#172554]":"bg-gradient-to-r from-[#0E3A5E] via-[#152E5B] to-[#1E1B4B]"} p-4 overflow-hidden"
+    >
+      <div class="flex items-start gap-3.5">
+        <div class="w-12 h-12 rounded-2xl border-2 border-[#090E1C] shadow-[0_3px_0_#090E1C] overflow-hidden shrink-0">
+          ${Q.COACH}
+        </div>
+        <div class="flex-1 min-w-0 flex flex-col gap-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 flex-wrap">
+              <span class="px-2.5 py-0.5 rounded-full border-2 border-[#090E1C] text-[10px] font-black uppercase tracking-wider ${e.isFinal?"bg-emerald-400 text-slate-950":"bg-yellow-300 text-slate-950"}">${g(e.badge)}</span>
+              <div class="flex items-center gap-1">${r}</div>
+            </div>
+            ${e.isFinal?"":`<button
+                    type="button"
+                    id="btn-exit-tutorial"
+                    data-action="exit-tutorial"
+                    class="comic-btn px-3 py-1 rounded-xl bg-slate-800 hover:bg-slate-700 text-[11px] font-extrabold text-slate-200"
+                  >
+                    Exit Tutorial
+                  </button>`}
+          </div>
+
+          <div>
+            <h2 id="tutorial-step-title" class="text-base font-black text-white tracking-tight">${g(e.title)}</h2>
+            <p class="text-xs text-slate-100 leading-relaxed mt-1">${g(e.body)}</p>
+            ${e.tip?`<p class="text-[11px] text-yellow-100 mt-1.5 bg-[#0B1226]/70 border-2 border-[#090E1C] rounded-xl px-3 py-1.5 leading-relaxed"><strong class="text-yellow-300">💡 Coach Tip:</strong> ${g(e.tip)}</p>`:""}
+          </div>
+
+          ${e.allowPrimaryContinue?`<div class="flex items-center gap-2 pt-0.5">
+                  <button
+                    type="button"
+                    id="btn-tutorial-continue"
+                    data-action="tutorial-continue"
+                    class="comic-btn px-4 py-2 rounded-2xl bg-yellow-300 hover:bg-yellow-200 text-xs font-black text-slate-950"
+                  >
+                    ${g(e.primaryButtonLabel??"Continue →")}
+                  </button>
+                </div>`:e.isFinal?`<div class="flex flex-wrap items-center gap-2 pt-1">
+                    <button
+                      type="button"
+                      id="btn-tutorial-keep-playing"
+                      data-action="exit-tutorial"
+                      class="comic-btn px-4 py-2 rounded-2xl bg-emerald-400 hover:bg-emerald-300 text-xs font-black text-slate-950"
+                    >
+                      Keep Playing This Match!
+                    </button>
+                    <button
+                      type="button"
+                      id="btn-tutorial-fresh-game"
+                      data-action="new-game"
+                      class="comic-btn px-4 py-2 rounded-2xl bg-sky-400 hover:bg-sky-300 text-xs font-black text-slate-950"
+                    >
+                      Start Fresh Match vs. AI
+                    </button>
+                  </div>`:`<div class="flex items-center gap-2 text-[11px] font-extrabold ${t?"text-amber-300":"text-cyan-200"}">
+                    <span class="w-2.5 h-2.5 rounded-full border border-[#090E1C] ${t?"bg-amber-400":"bg-cyan-300"} animate-pulse"></span>
+                    <span>${t?"Watch Robo-Broker respond — next step coming up…":e.highlightAction==="end-turn"?"👉 Click the glowing End Turn → button below!":"👉 Click the glowing highlighted card in Your Hand below!"}</span>
+                  </div>`}
+        </div>
+      </div>
+    </section>
+  `}function Ne(e,t,r,o,s){const a=Se(e),l=t.totalValue-r.totalValue,n=e.activeEvent,d=Ce(e.round),f=!!(s&&!s.isFinal),m=!!(f&&(s==null?void 0:s.highlightAction)==="end-turn"&&e.activeTurn==="PLAYER"),u=e.activeTurn==="PLAYER"&&e.phase==="ACTION"&&(!f||(s==null?void 0:s.highlightAction)==="end-turn"),c=e.players.AI.portfolio.length>0?e.players.AI.portfolio.map(b=>re(e,"AI",b,r.cardDetails[b.id])).join(""):`<div class="col-span-full py-6 text-center text-xs font-bold text-slate-400 border-2 border-dashed border-slate-700/80 rounded-2xl">🤖 Robo-Broker hasn't played any cards yet!</div>`,p=e.players.PLAYER.portfolio.length>0?e.players.PLAYER.portfolio.map(b=>re(e,"PLAYER",b,t.cardDetails[b.id])).join(""):'<div class="col-span-full py-6 text-center text-xs font-bold text-slate-400 border-2 border-dashed border-slate-700/80 rounded-2xl">✨ Click a card in Your Hand below to start building your fortune!</div>',A=e.players.PLAYER.hand.length>0?e.players.PLAYER.hand.map(b=>Ie(e,b,{active:f,highlightCardId:s==null?void 0:s.highlightCardId,blockAllPlays:!!(f&&(s!=null&&s.allowPrimaryContinue||(s==null?void 0:s.highlightAction)==="end-turn"))})).join(""):'<div class="py-8 w-full text-center text-xs font-bold text-slate-400">Your hand is empty — hit End Turn to draw!</div>',E=Array.from({length:Math.min(e.players.AI.hand.length,7)}).map(()=>'<span class="inline-block w-4 h-5 rounded-md bg-gradient-to-b from-red-500 to-rose-700 border-2 border-[#090E1C] shadow-sm"></span>').join(""),h=Math.round(e.deck.length/44*100);return`
+    <div class="flex flex-col gap-3.5 min-w-0">
+      ${s?$e(s,e.activeTurn==="AI"):""}
+
+      <!-- TOP: AI OPPONENT DESK -->
+      <section class="comic-panel rounded-3xl bg-[#192341] p-3.5 sm:p-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b-2 border-slate-800/80">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-11 h-11 rounded-2xl border-2 border-[#090E1C] shadow-[0_3px_0_#090E1C] overflow-hidden shrink-0">
+              ${Q.AI}
+            </div>
+            <div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <h2 class="text-sm sm:text-base font-black text-white">Robo-Broker (AI)</h2>
+                ${o?`<span class="px-2.5 py-0.5 rounded-full bg-amber-400 border-2 border-[#090E1C] text-[11px] font-black text-slate-950">${g(o)}</span>`:""}
+              </div>
+              <div class="flex flex-wrap items-center gap-2 mt-1 text-[11px] font-bold text-slate-300">
+                <span class="inline-flex items-center gap-1">
+                  Hand: <span class="inline-flex gap-0.5 align-middle ml-0.5">${E}</span>
+                  <span class="font-mono text-white ml-0.5">(${e.players.AI.hand.length})</span>
+                </span>
+                <span class="text-slate-600">•</span>
+                <span>💰 Cash: <strong class="font-mono text-yellow-300">${y(r.realizedCash)}</strong></span>
+                <span class="text-slate-600">•</span>
+                <span>🛡 Hedge: <strong class="font-mono text-emerald-300">${r.hedgeAbsorbed}/${r.hedgeCapacity}</strong></span>
+              </div>
+            </div>
+          </div>
+          <div class="px-3.5 py-1.5 rounded-2xl bg-[#10182E] border-2 border-[#090E1C] text-right">
+            <div class="text-[9px] font-extrabold uppercase tracking-wider text-slate-400">AI Value</div>
+            <div id="ai-total-score" class="font-mono text-2xl font-black tabular-nums text-white leading-tight">${y(r.totalValue)}</div>
+          </div>
+        </div>
+        <div class="mt-3 grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-4 gap-2.5">
+          ${c}
+        </div>
+      </section>
+
+      <!-- CENTER: MACRO EVENT BANNER WITH CARTOON ART + FISCAL YEAR DECK -->
+      <section class="comic-panel rounded-3xl bg-gradient-to-r from-[#26324E] via-[#2C3A5B] to-[#26324E] p-3.5 sm:p-4">
+        <div class="grid md:grid-cols-[120px_1fr_220px] gap-3 items-center">
+          <div class="hidden md:block rounded-2xl border-2 border-[#090E1C] shadow-[0_3px_0_#090E1C] overflow-hidden h-[72px] bg-slate-900">
+            ${n?S(n.specialKey):""}
+          </div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full border-2 border-[#090E1C] bg-slate-200 text-[10px] font-black uppercase tracking-wider text-slate-950">📰 Macro News</span>
+              <span class="text-[11px] font-mono font-bold text-slate-200">Next event in ${d}r</span>
+              ${e.culturalRenaissanceTurns>0?`<span class="px-2 py-0.5 rounded-full bg-yellow-300 border-2 border-[#090E1C] text-[10px] font-black text-slate-950">✨ Burn Paused ${e.culturalRenaissanceTurns}t</span>`:""}
+              ${e.finalRoundTriggered?'<span class="px-2 py-0.5 rounded-full bg-orange-400 border-2 border-[#090E1C] text-[10px] font-black uppercase text-slate-950 animate-pulse">🔔 Final Round!</span>':""}
+            </div>
+            <div class="mt-1.5 flex items-baseline gap-2 flex-wrap">
+              <h3 id="active-event-name" class="text-base sm:text-lg font-black text-yellow-200">${n?g(n.name):"Calm Markets"}</h3>
+              <p class="text-xs font-semibold text-slate-100">${n?g(n.description):"Standard market rules apply."}</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border-2 border-[#090E1C] bg-[#131C35] px-3.5 py-2.5 shadow-inner">
+            <div class="flex items-center justify-between text-[11px]">
+              <span class="font-extrabold text-slate-200">📦 Fiscal Year</span>
+              <span id="deck-remaining-count" class="font-mono font-black tabular-nums ${e.deck.length<=4?"text-amber-300":"text-sky-300"}">${e.deck.length} left</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-slate-900 border border-[#090E1C] mt-1.5 overflow-hidden">
+              <div class="h-full rounded-full ${e.deck.length<=4?"bg-amber-400":"bg-sky-400"} transition-all duration-300" style="width: ${h}%"></div>
+            </div>
+            <div class="flex items-center justify-between mt-1.5 text-[10px] text-slate-300 font-mono font-bold">
+              <span>Round ${e.round}</span>
+              <span class="px-2 py-0.5 rounded-full border ${a.cls} font-sans font-black">${a.label}</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PLAYER PORTFOLIO -->
+      <section class="comic-panel rounded-3xl bg-[#16254A] p-3.5 sm:p-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b-2 border-blue-950/80">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-2xl border-2 border-[#090E1C] shadow-[0_3px_0_#090E1C] overflow-hidden shrink-0">
+              ${Q.PLAYER}
+            </div>
+            <div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <h2 class="text-sm sm:text-base font-black text-white">Your Portfolio</h2>
+                <span class="px-2.5 py-0.5 rounded-full border-2 border-[#090E1C] text-[11px] font-mono font-black ${l>0?"bg-emerald-400 text-slate-950":l<0?"bg-rose-500 text-white":"bg-slate-700 text-slate-200"}">${l>0?`▲ +${l} Lead!`:l<0?`▼ ${l} Behind`:"Tied!"}</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 mt-1 text-[11px] font-bold text-slate-300">
+                <span>💰 Cash: <strong class="font-mono text-yellow-300">${y(t.realizedCash)}</strong></span>
+                <span class="text-slate-600">•</span>
+                <span>🛡 Hedge: <strong class="font-mono text-emerald-300">${t.hedgeAbsorbed}/${t.hedgeCapacity}</strong></span>
+                ${t.unhedgedPenalties>0?`<span class="text-slate-600">•</span><span class="text-red-300 font-mono font-extrabold">⚠ Unhedged -${t.unhedgedPenalties}</span>`:""}
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <div class="px-3.5 py-1.5 rounded-2xl bg-[#0E1730] border-2 border-[#090E1C] text-right">
+              <div class="text-[9px] font-extrabold uppercase tracking-wider text-sky-300">Your Value</div>
+              <div id="player-total-score" class="font-mono text-2xl font-black tabular-nums text-emerald-300 leading-tight">${y(t.totalValue)}</div>
+            </div>
+            <button
+              type="button"
+              id="btn-end-turn"
+              data-action="end-turn"
+              ${u?"":"disabled"}
+              class="comic-btn px-4 py-3 rounded-2xl text-xs font-black uppercase tracking-wide ${m?"bg-yellow-300 hover:bg-yellow-200 text-slate-950 ring-4 ring-yellow-300/50 cursor-pointer animate-pulse":u?"bg-emerald-400 hover:bg-emerald-300 text-slate-950 cursor-pointer":"bg-slate-800 text-slate-500 cursor-not-allowed"}"
+            >
+              End Turn →
+            </button>
+          </div>
+        </div>
+        <div class="mt-3 grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-4 gap-2.5">
+          ${p}
+        </div>
+      </section>
+
+      <!-- PLAYER INTERACTIVE HAND -->
+      <section class="comic-panel rounded-3xl bg-[#141E38] p-3.5 sm:p-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div class="flex items-center gap-2">
+            <h2 class="text-xs sm:text-sm font-black uppercase tracking-wider text-yellow-300">🃏 Your Hand</h2>
+            <span class="text-[11px] font-mono font-bold text-slate-300">(${e.players.PLAYER.hand.length} cards)</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full border-2 border-[#090E1C] text-[11px] font-mono font-black ${e.activeTurn==="PLAYER"&&e.playsRemaining>0?"bg-emerald-400 text-slate-950":"bg-slate-800 text-slate-400"}">
+              ${e.activeTurn==="PLAYER"?`${e.playsRemaining} play${e.playsRemaining===1?"":"s"} left`:"AI Thinking…"}
+            </span>
+            <span class="hidden sm:inline text-[11px] font-semibold text-slate-400">Hover any card for exact math & synergies!</span>
+          </div>
+        </div>
+        <div class="flex gap-3 overflow-x-auto pb-3 pt-2 px-1">
+          ${A}
+        </div>
+      </section>
+    </div>
+  `}function Pe(e){switch(e){case"ACCRUE":return{label:"ACCRUE",cls:"bg-sky-400 text-slate-950 border-[#090E1C]"};case"BURN":return{label:"BURN",cls:"bg-yellow-300 text-slate-950 border-[#090E1C]"};case"HEDGE":return{label:"HEDGE",cls:"bg-emerald-400 text-slate-950 border-[#090E1C]"};case"ARBITRAGE":return{label:"SWAP!",cls:"bg-rose-400 text-slate-950 border-[#090E1C]"};case"CRASH":return{label:"BOOM!",cls:"bg-red-500 text-white border-[#090E1C]"};case"SYNERGY":return{label:"COMBO",cls:"bg-teal-300 text-slate-950 border-[#090E1C]"};case"EVENT":return{label:"NEWS",cls:"bg-slate-200 text-slate-950 border-[#090E1C]"};case"PLAY":return{label:"PLAY",cls:"bg-blue-400 text-slate-950 border-[#090E1C]"};case"SYSTEM":default:return{label:"DESK",cls:"bg-slate-700 text-slate-200 border-[#090E1C]"}}}function J(e,t){return[{label:"Base Assets",p:y(e.baseTotal),a:y(t.baseTotal)},{label:"📈 Blue Accrue",p:y(e.accrueTotal),a:y(t.accrueTotal),pCls:e.accrueTotal>0?"text-sky-300 font-extrabold":"text-slate-500",aCls:t.accrueTotal>0?"text-sky-300 font-extrabold":"text-slate-500"},{label:"✨ Synergy Combos",p:y(e.synergyTotal),a:y(t.synergyTotal),pCls:e.synergyTotal>0?"text-emerald-300 font-extrabold":"text-slate-500",aCls:t.synergyTotal>0?"text-emerald-300 font-extrabold":"text-slate-500"},{label:"⇄ Arbitrage Delta",p:y(e.arbitrageNet),a:y(t.arbitrageNet),pCls:e.arbitrageNet>0?"text-emerald-300 font-extrabold":e.arbitrageNet<0?"text-rose-300 font-extrabold":"text-slate-500",aCls:t.arbitrageNet>0?"text-emerald-300 font-extrabold":t.arbitrageNet<0?"text-rose-300 font-extrabold":"text-slate-500"},{label:"🛡 Hedge Absorbed",p:`${e.hedgeAbsorbed} / ${e.hedgeCapacity}`,a:`${t.hedgeAbsorbed} / ${t.hedgeCapacity}`,pCls:e.hedgeAbsorbed>0?"text-emerald-300 font-black":"text-slate-400",aCls:t.hedgeAbsorbed>0?"text-emerald-300 font-black":"text-slate-400"},{label:"⚠ Unhedged Red",p:e.unhedgedPenalties>0?`-${e.unhedgedPenalties}`:"0",a:t.unhedgedPenalties>0?`-${t.unhedgedPenalties}`:"0",pCls:e.unhedgedPenalties>0?"text-rose-400 font-extrabold":"text-slate-500",aCls:t.unhedgedPenalties>0?"text-rose-400 font-extrabold":"text-slate-500"},{label:"💰 Realized Cash",p:y(e.realizedCash),a:y(t.realizedCash),pCls:e.realizedCash>0?"text-yellow-300 font-extrabold":"text-slate-500",aCls:t.realizedCash>0?"text-yellow-300 font-extrabold":"text-slate-500"}].map(o=>`
+      <tr class="border-b border-slate-800/70 last:border-b-0">
+        <td class="py-1.5 text-xs font-semibold text-slate-300">${o.label}</td>
+        <td class="py-1.5 text-xs font-mono tabular-nums text-right ${o.pCls??"text-white font-bold"}">${o.p}</td>
+        <td class="py-1.5 text-xs font-mono tabular-nums text-right ${o.aCls??"text-slate-200 font-bold"}">${o.a}</td>
+      </tr>
+    `).join("")}function _e(e,t,r,o){const s=e.actionLog.slice(0,80).map(a=>{const l=Pe(a.category);return`
+        <div class="mv-fade-in flex items-start gap-2 py-2 border-b border-slate-800/70 last:border-b-0">
+          <div class="shrink-0 flex flex-col items-end gap-1 pt-0.5 w-14">
+            <span class="px-1.5 py-0.5 rounded-md border text-[9px] font-black tracking-wider ${l.cls}">${l.label}</span>
+            <span class="text-[10px] font-mono font-bold text-slate-400">R${a.round}</span>
+          </div>
+          <p class="text-xs font-medium text-slate-200 leading-snug min-w-0 break-words">${g(a.message)}</p>
+        </div>
+      `}).join("");return`
+    <aside class="flex flex-col gap-3.5 min-h-0">
+      <!-- Live Score Breakdown Panel -->
+      <section class="comic-panel rounded-3xl bg-[#182342] overflow-hidden">
+        <button
+          type="button"
+          id="toggle-score-breakdown"
+          data-action="toggle-breakdown"
+          class="w-full px-4 py-3 flex items-center justify-between bg-[#213058] hover:bg-[#283966] transition-colors text-left border-b-2 border-[#090E1C]"
+        >
+          <span class="text-xs font-black uppercase tracking-wider text-yellow-300">📊 Live Scoreboard</span>
+          <span class="text-xs text-slate-200 font-mono font-bold">${o?"Hide −":"Show +"}</span>
+        </button>
+        ${o?`
+          <div class="px-4 py-2.5">
+            <table class="w-full border-collapse">
+              <thead>
+                <tr class="border-b-2 border-slate-800">
+                  <th class="pb-1.5 text-left text-[10px] font-black uppercase tracking-wider text-slate-400">Component</th>
+                  <th class="pb-1.5 text-right text-[10px] font-black uppercase tracking-wider text-sky-300">You</th>
+                  <th class="pb-1.5 text-right text-[10px] font-black uppercase tracking-wider text-rose-300">AI</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${J(t,r)}
+                <tr class="border-t-2 border-slate-700">
+                  <td class="pt-2 text-xs font-black text-white">🏆 Total</td>
+                  <td class="pt-2 text-base font-mono font-black tabular-nums text-right text-emerald-300">${y(t.totalValue)}</td>
+                  <td class="pt-2 text-base font-mono font-black tabular-nums text-right text-white">${y(r.totalValue)}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `:""}
+      </section>
+
+      <!-- Live Action Log -->
+      <section class="comic-panel rounded-3xl bg-[#182342] flex flex-col flex-1 min-h-[300px] lg:max-h-[calc(100vh-280px)] overflow-hidden">
+        <div class="px-4 py-3 bg-[#213058] border-b-2 border-[#090E1C] flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 border border-[#090E1C]"></span>
+            <h2 class="text-xs font-black uppercase tracking-wider text-white">📜 Action Feed</h2>
+          </div>
+          <span class="text-[11px] font-mono font-bold text-slate-300">${e.actionLog.length} events</span>
+        </div>
+        <div id="action-log-scroll" class="px-3.5 py-1.5 overflow-y-auto flex-1">
+          ${s||'<p class="text-xs text-slate-400 py-4 text-center">No market drama yet!</p>'}
+        </div>
+      </section>
+    </aside>
+  `}function De(e){const t=e.pendingChoice;if(!t)return"";if(t.type==="BURN_FUNDING"){const r=e.players.PLAYER.portfolio.find(s=>s.id===t.cardId);if(!r)return"";const o=e.players.PLAYER.hand;return`
+      <div class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="comic-panel w-full max-w-2xl rounded-3xl bg-[#182342] overflow-hidden mv-fade-in">
+          <div class="px-5 py-4 bg-gradient-to-r from-[#713F12] to-[#92400E] border-b-2 border-[#090E1C] flex items-center justify-between">
+            <div>
+              <div class="text-[11px] font-black uppercase tracking-wider text-yellow-200">🔥 Maintenance · Burn Rate Due!</div>
+              <h3 class="text-base font-black text-white mt-0.5">Fund ${g(r.name)} (${y(r.baseValue)})?</h3>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-yellow-300 border-2 border-[#090E1C] font-mono text-xs font-black text-slate-950">Burn 0t</span>
+          </div>
+          <div class="p-5 space-y-4">
+            <p class="text-xs font-medium text-slate-200 leading-relaxed">
+              Pick <strong>1 card from your hand to discard</strong> to keep <span class="text-yellow-300 font-extrabold">${g(r.name)}</span> funded (resets countdown to ${r.burnInterval??2} turns), or let it bust to <strong>0 Value</strong>!
+            </p>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 max-h-64 overflow-y-auto pr-1">
+              ${o.map(s=>{const a=D(s.market);return`
+                    <button
+                      type="button"
+                      data-action="resolve-burn-fund"
+                      data-card-id="${g(s.id)}"
+                      class="mv-card text-left rounded-2xl ${a.border} ${a.frameBg} p-2 hover:ring-4 hover:ring-yellow-300/60"
+                    >
+                      <div class="rounded-xl border-2 border-[#090E1C] overflow-hidden h-12 bg-slate-900 mb-1.5">${S(s.specialKey)}</div>
+                      <div class="flex items-center justify-between gap-1">
+                        <span class="text-[10px] font-extrabold uppercase ${a.badgeText}">${_[s.market].shortLabel}</span>
+                        <span class="font-mono text-xs font-black text-yellow-300">${y(s.baseValue)}</span>
+                      </div>
+                      <div class="text-xs font-extrabold text-white mt-0.5 truncate">${g(s.name)}</div>
+                    </button>
+                  `}).join("")}
+            </div>
+            <div class="pt-3 border-t-2 border-slate-800 flex flex-wrap items-center justify-between gap-3">
+              <span class="text-[11px] text-slate-300">Busted assets stay on board at 0 Value (restorable via The Bailout!).</span>
+              <button
+                type="button"
+                id="btn-let-bust"
+                data-action="resolve-burn-bust"
+                class="comic-btn shrink-0 px-4 py-2 rounded-xl bg-rose-500 hover:bg-rose-400 text-xs font-black text-white"
+              >
+                💥 Let ${g(r.name)} Bust to 0
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    `}if(t.type==="ELECTION_SWAP"){const r=F(e,"PLAYER"),o=e.players.PLAYER.portfolio;return`
+      <div class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="comic-panel w-full max-w-2xl rounded-3xl bg-[#182342] overflow-hidden mv-fade-in">
+          <div class="px-5 py-4 bg-gradient-to-r from-[#312E81] to-[#334155] border-b-2 border-[#090E1C] flex items-center justify-between">
+            <div>
+              <div class="text-[11px] font-black uppercase tracking-wider text-yellow-300">🗳 Macro Event · Election Year!</div>
+              <h3 class="text-base font-black text-white mt-0.5">Swap 1 Portfolio Card with Top of Deck?</h3>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-slate-200 border-2 border-[#090E1C] text-xs font-mono font-black text-slate-950">Deck: ${e.deck.length}</span>
+          </div>
+          <div class="p-5 space-y-4">
+            <p class="text-xs font-medium text-slate-200 leading-relaxed">
+              Optionally pick one of your Portfolio cards to trade blindly for the top card of the Investment Deck!
+            </p>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 max-h-64 overflow-y-auto pr-1">
+              ${o.map(s=>{var n;const a=D(s.market),l=((n=r.cardDetails[s.id])==null?void 0:n.effectiveValue)??s.baseValue;return`
+                    <button
+                      type="button"
+                      data-action="resolve-election-swap"
+                      data-card-id="${g(s.id)}"
+                      class="mv-card text-left rounded-2xl ${a.border} ${a.frameBg} p-2 hover:ring-4 hover:ring-yellow-300/60"
+                    >
+                      <div class="rounded-xl border-2 border-[#090E1C] overflow-hidden h-12 bg-slate-900 mb-1.5">${S(s.specialKey)}</div>
+                      <div class="flex items-center justify-between gap-1">
+                        <span class="text-[10px] font-extrabold uppercase ${a.badgeText}">${s.isBusted?"BUSTED":_[s.market].shortLabel}</span>
+                        <span class="font-mono text-xs font-black ${l>=0?"text-emerald-300":"text-red-300"}">${s.isBusted?"0":y(l)}</span>
+                      </div>
+                      <div class="text-xs font-extrabold text-white mt-0.5 truncate">${g(s.name)}</div>
+                    </button>
+                  `}).join("")}
+            </div>
+            <div class="pt-3 border-t-2 border-slate-800 flex justify-end">
+              <button
+                type="button"
+                id="btn-skip-election"
+                data-action="resolve-election-skip"
+                class="comic-btn px-4 py-2 rounded-xl bg-slate-200 text-xs font-black text-slate-950"
+              >
+                Skip — Keep Portfolio
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    `}if(t.type==="BAILOUT_TARGET"){const r=e.players.PLAYER.portfolio,o=r.filter(a=>a.market==="YELLOW"&&a.isBusted),s=r.filter(a=>a.market==="BLUE"&&!a.isBusted);return`
+      <div class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="comic-panel w-full max-w-xl rounded-3xl bg-[#182342] overflow-hidden mv-fade-in">
+          <div class="px-5 py-4 bg-gradient-to-r from-[#1D4ED8] to-[#0284C7] border-b-2 border-[#090E1C]">
+            <div class="text-[11px] font-black uppercase tracking-wider text-yellow-200">🪂 Blue Special · The Bailout!</div>
+            <h3 class="text-base font-black text-white mt-0.5">Choose Who Gets Rescued</h3>
+          </div>
+          <div class="p-5 space-y-4">
+            ${o.length>0?`
+              <div>
+                <div class="text-xs font-black text-yellow-300 mb-2">✨ Restore a Busted Yellow Asset:</div>
+                <div class="grid grid-cols-2 gap-2.5">
+                  ${o.map(a=>`
+                    <button
+                      type="button"
+                      data-action="resolve-target"
+                      data-card-id="${g(a.id)}"
+                      class="mv-card text-left rounded-2xl border-yellow-400 bg-[#5E380F] p-2.5 hover:ring-4 hover:ring-yellow-300/60"
+                    >
+                      <div class="rounded-xl border-2 border-[#090E1C] overflow-hidden h-12 bg-slate-900 mb-1.5">${S(a.specialKey)}</div>
+                      <div class="flex justify-between items-center">
+                        <span class="text-xs font-black text-white">${g(a.name)}</span>
+                        <span class="font-mono text-xs font-black text-yellow-300">+${a.baseValue}</span>
+                      </div>
+                    </button>
+                  `).join("")}
+                </div>
+              </div>
+            `:""}
+            <div>
+              <div class="text-xs font-black text-sky-300 mb-2">🛡 Or Shield a Blue Card from Discard this Round:</div>
+              <div class="grid grid-cols-2 gap-2.5">
+                ${s.map(a=>`
+                  <button
+                    type="button"
+                    data-action="resolve-target"
+                    data-card-id="${g(a.id)}"
+                    class="mv-card text-left rounded-2xl border-blue-400 bg-[#1B3375] p-2.5 hover:ring-4 hover:ring-sky-300/60"
+                  >
+                    <div class="rounded-xl border-2 border-[#090E1C] overflow-hidden h-12 bg-slate-900 mb-1.5">${S(a.specialKey)}</div>
+                    <div class="flex justify-between items-center">
+                      <span class="text-xs font-black text-white">${g(a.name)}</span>
+                      <span class="font-mono text-xs font-black text-sky-300">🛡 Shield</span>
+                    </div>
+                  </button>
+                `).join("")}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    `}if(t.type==="SOLAR_TARGET")return`
+      <div class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="comic-panel w-full max-w-lg rounded-3xl bg-[#182342] overflow-hidden mv-fade-in">
+          <div class="px-5 py-4 bg-gradient-to-r from-[#15803D] to-[#0284C7] border-b-2 border-[#090E1C]">
+            <div class="text-[11px] font-black uppercase tracking-wider text-yellow-200">☀️ Green Synergy · Solar Farm</div>
+            <h3 class="text-base font-black text-white mt-0.5">Pick a Yellow Card to Slow Burn Rate (+1t)</h3>
+          </div>
+          <div class="p-5 grid grid-cols-2 gap-2.5">
+            ${e.players.PLAYER.portfolio.filter(o=>o.market==="YELLOW"&&!o.isBusted&&o.burnInterval!==void 0&&!o.solarReduced).map(o=>`
+              <button
+                type="button"
+                data-action="resolve-target"
+                data-card-id="${g(o.id)}"
+                class="mv-card text-left rounded-2xl border-yellow-400 bg-[#5E380F] p-2.5 hover:ring-4 hover:ring-emerald-300/60"
+              >
+                <div class="rounded-xl border-2 border-[#090E1C] overflow-hidden h-12 bg-slate-900 mb-1.5">${S(o.specialKey)}</div>
+                <div class="flex justify-between">
+                  <span class="text-xs font-black text-white">${g(o.name)}</span>
+                  <span class="font-mono text-xs font-black text-yellow-300">+${o.baseValue}</span>
+                </div>
+                <div class="text-[10px] font-bold text-emerald-200 mt-0.5">🔥 ${o.burnCounter}t → ${(o.burnCounter??1)+1}t</div>
+              </button>
+            `).join("")}
+          </div>
+        </div>
+      </div>
+    `;if(t.type==="PUT_OPTION_OWN"||t.type==="PUT_OPTION_OPP"){const r=t.type==="PUT_OPTION_OWN",o=r?"PLAYER":"AI",s=F(e,o),a=e.players[o].portfolio;return`
+      <div class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="comic-panel w-full max-w-2xl rounded-3xl bg-[#182342] overflow-hidden mv-fade-in">
+          <div class="px-5 py-4 bg-gradient-to-r from-[#991B1B] to-[#E11D48] border-b-2 border-[#090E1C] flex items-center justify-between">
+            <div>
+              <div class="text-[11px] font-black uppercase tracking-wider text-yellow-200">🎩 Red Arbitrage · Put Option (${r?"Step 1 of 2":"Step 2 of 2"})</div>
+              <h3 class="text-base font-black text-white mt-0.5">
+                ${r?"Pick 1 of YOUR Cards to Swap Value":"Pick 1 ROBO-BROKER Card to Swap Value With"}
+              </h3>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-yellow-300 border-2 border-[#090E1C] text-[11px] font-black text-slate-950">1 Round Swap</span>
+          </div>
+          <div class="p-5 grid grid-cols-2 sm:grid-cols-3 gap-2.5 max-h-72 overflow-y-auto">
+            ${a.map(l=>{var f;const n=D(l.market),d=((f=s.cardDetails[l.id])==null?void 0:f.effectiveValue)??l.baseValue;return`
+                  <button
+                    type="button"
+                    data-action="resolve-target"
+                    data-card-id="${g(l.id)}"
+                    class="mv-card text-left rounded-2xl ${n.border} ${n.frameBg} p-2 hover:ring-4 hover:ring-yellow-300/60"
+                  >
+                    <div class="rounded-xl border-2 border-[#090E1C] overflow-hidden h-12 bg-slate-900 mb-1.5">${S(l.specialKey)}</div>
+                    <div class="flex items-center justify-between gap-1">
+                      <span class="text-[10px] font-extrabold uppercase ${n.badgeText}">${_[l.market].shortLabel}</span>
+                      <span class="font-mono text-xs font-black ${d>=0?"text-emerald-300":"text-red-300"}">${y(d)}</span>
+                    </div>
+                    <div class="text-xs font-extrabold text-white mt-0.5 truncate">${g(l.name)}</div>
+                  </button>
+                `}).join("")}
+          </div>
+        </div>
+      </div>
+    `}return""}function Ye(e,t,r){return e?`
+    <div class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4" data-action="close-modal-backdrop">
+      <div class="comic-panel w-full max-w-2xl max-h-[85vh] flex flex-col rounded-3xl bg-[#182342] overflow-hidden mv-fade-in">
+        <div class="px-5 py-3.5 bg-[#213058] border-b-2 border-[#090E1C] flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <button
+              type="button"
+              data-action="open-modal"
+              data-modal="breakdown"
+              class="comic-btn px-3 py-1.5 rounded-xl text-xs font-black ${e==="breakdown"?"bg-sky-400 text-slate-950":"bg-slate-800 text-slate-200"}"
+            >
+              📊 Score Breakdown
+            </button>
+            <button
+              type="button"
+              data-action="open-modal"
+              data-modal="rules"
+              class="comic-btn px-3 py-1.5 rounded-xl text-xs font-black ${e==="rules"?"bg-yellow-300 text-slate-950":"bg-slate-800 text-slate-200"}"
+            >
+              📖 Quick Rules & Markets
+            </button>
+          </div>
+          <button
+            type="button"
+            data-action="close-modal"
+            class="comic-btn px-3 py-1 rounded-xl bg-rose-500 text-xs font-black text-white"
+          >
+            Close ✕
+          </button>
+        </div>
+
+        <div class="p-5 overflow-y-auto space-y-4">
+          ${e==="breakdown"?`
+            <p class="text-xs font-medium text-slate-300">
+              Formula: <span class="font-mono font-bold text-yellow-200">Total = Gross Positive + Realized Cash − Unhedged Red Penalties</span>. Each Green card absorbs up to 5 negative Red penalty (10 during Trade War!).
+            </p>
+            <div class="rounded-2xl border-2 border-[#090E1C] bg-[#121A33] p-4">
+              <table class="w-full border-collapse">
+                <thead>
+                  <tr class="border-b-2 border-slate-800">
+                    <th class="pb-2 text-left text-xs font-black uppercase tracking-wider text-slate-400">Metric</th>
+                    <th class="pb-2 text-right text-xs font-black uppercase tracking-wider text-sky-300">You</th>
+                    <th class="pb-2 text-right text-xs font-black uppercase tracking-wider text-rose-300">Robo-Broker</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${J(t,r)}
+                  <tr class="border-t-2 border-slate-700">
+                    <td class="pt-3 text-sm font-black text-white">🏆 Total Portfolio Value</td>
+                    <td class="pt-3 text-lg font-mono font-black tabular-nums text-right text-emerald-300">${y(t.totalValue)}</td>
+                    <td class="pt-3 text-lg font-mono font-black tabular-nums text-right text-white">${y(r.totalValue)}</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          `:`
+            <div class="space-y-3">
+              <div class="rounded-2xl border-2 border-[#090E1C] bg-gradient-to-r from-[#0E3A5E] to-[#1E1B4B] p-3.5 flex flex-wrap items-center justify-between gap-3">
+                <div class="text-xs font-medium text-slate-100 leading-relaxed max-w-md">
+                  <strong class="text-yellow-300 font-black">🎓 Learn by playing in 60 seconds!</strong> Try our guided 6-lesson match covering Blue Accrue, Yellow Burn Shield, Green Hedge, Red Arbitrage, and Macro Events.
+                </div>
+                <button
+                  type="button"
+                  data-action="start-tutorial"
+                  class="comic-btn shrink-0 px-4 py-2 rounded-xl bg-yellow-300 text-xs font-black text-slate-950"
+                >
+                  Launch Tutorial →
+                </button>
+              </div>
+              <div class="rounded-2xl border-2 border-[#090E1C] bg-[#121A33] p-3.5 text-xs font-medium text-slate-200 leading-relaxed">
+                <strong class="text-yellow-300 font-black">Objective:</strong> Build the highest-value Portfolio before the <strong>Fiscal Year Deck</strong> runs out and both players finish their final turn. A new <strong>Macro Event</strong> rotates every 4 rounds!
+              </div>
+              <div class="grid sm:grid-cols-2 gap-2.5">
+                ${["BLUE","YELLOW","GREEN","RED","EVENT"].map(o=>{const s=_[o],a=D(o);return`
+                      <div class="rounded-2xl border-2 ${a.border} ${a.frameBg} p-3">
+                        <div class="flex items-center justify-between gap-1">
+                          <span class="text-xs font-black text-white">${s.label}</span>
+                          <span class="px-2 py-0.5 rounded-full border border-[#090E1C] text-[10px] font-black ${a.pillBg}">${s.spinName}</span>
+                        </div>
+                        <p class="text-[11px] font-medium text-slate-100/90 mt-1.5 leading-relaxed">${s.spinSummary}</p>
+                      </div>
+                    `}).join("")}
+              </div>
+              <div>
+                <h4 class="text-xs font-black uppercase tracking-wider text-yellow-300 mb-2">📰 Colorless Macro Events</h4>
+                <div class="grid sm:grid-cols-2 gap-2.5">
+                  ${q.map(o=>`
+                    <div class="rounded-2xl border-2 border-[#090E1C] bg-[#121A33] p-2.5 flex items-center gap-2.5">
+                      <div class="w-16 h-11 rounded-xl border-2 border-[#090E1C] overflow-hidden shrink-0 bg-slate-900">${S(o.specialKey)}</div>
+                      <div class="min-w-0">
+                        <div class="text-xs font-black text-white">${g(o.name)}</div>
+                        <p class="text-[11px] text-slate-300 mt-0.5 leading-snug">${g(o.description)}</p>
+                      </div>
+                    </div>
+                  `).join("")}
+                </div>
+              </div>
+            </div>
+          `}
+        </div>
+      </div>
+    </div>
+  `:""}function Oe(e,t,r){if(e.phase!=="GAME_OVER")return"";const o=e.winner==="PLAYER"?"🏆 Fiscal Year Closed — You Win!":e.winner==="AI"?"🤖 Robo-Broker Takes the Year!":"🤝 Fiscal Year Closed — Dead Tie!",s=e.winner==="PLAYER"?"text-emerald-300":e.winner==="AI"?"text-rose-300":"text-yellow-300";return`
+    <div class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+      <div class="comic-panel w-full max-w-xl rounded-3xl bg-[#182342] overflow-hidden mv-fade-in">
+        <div class="px-6 py-5 bg-gradient-to-b from-[#213058] to-[#182342] border-b-2 border-[#090E1C] text-center">
+          <div class="text-xs font-black uppercase tracking-widest text-yellow-300">Round ${e.round} · Final Bell!</div>
+          <h2 class="text-2xl font-black mt-1 ${s}">${o}</h2>
+          <div class="mt-4 flex items-center justify-center gap-8">
+            <div class="px-4 py-2 rounded-2xl bg-[#10182E] border-2 border-[#090E1C]">
+              <div class="text-[10px] uppercase tracking-wider text-sky-300 font-black">Your Portfolio</div>
+              <div class="font-mono text-3xl font-black tabular-nums text-emerald-300 mt-0.5">${y(t.totalValue)}</div>
+            </div>
+            <div class="text-yellow-300 font-black text-lg">VS</div>
+            <div class="px-4 py-2 rounded-2xl bg-[#10182E] border-2 border-[#090E1C]">
+              <div class="text-[10px] uppercase tracking-wider text-rose-300 font-black">Robo-Broker</div>
+              <div class="font-mono text-3xl font-black tabular-nums text-white mt-0.5">${y(r.totalValue)}</div>
+            </div>
+          </div>
+        </div>
+        <div class="p-5">
+          <table class="w-full border-collapse">
+            <thead>
+              <tr class="border-b-2 border-slate-800">
+                <th class="pb-1.5 text-left text-[10px] font-black uppercase tracking-wider text-slate-400">Breakdown</th>
+                <th class="pb-1.5 text-right text-[10px] font-black uppercase tracking-wider text-sky-300">You</th>
+                <th class="pb-1.5 text-right text-[10px] font-black uppercase tracking-wider text-rose-300">AI</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${J(t,r)}
+            </tbody>
+          </table>
+          <div class="mt-5 flex justify-center gap-3">
+            <button
+              type="button"
+              id="btn-play-again"
+              data-action="new-game"
+              class="comic-btn px-6 py-2.5 rounded-2xl bg-emerald-400 text-sm font-black text-slate-950"
+            >
+              🎲 Play Again!
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  `}function v(e,t){const r=oe.find(o=>o.specialKey===e)??q.find(o=>o.specialKey===e);if(!r)throw new Error(`Unknown tutorial card key: ${e}`);return{id:`tut-${r.templateId}-${t}`,templateId:r.templateId,name:r.name,market:r.market,baseValue:r.baseValue,currentModifier:0,accrueBonus:0,synergyModifier:0,description:r.description,synergyText:r.synergyText,specialKey:r.specialKey,burnCounter:r.burnInterval,burnInterval:r.burnInterval,isBusted:!1,protectedFromDiscard:!1}}function Ve(){const e=[v("INDEX_FUND","p1"),v("TREASURY_BILL","p2"),v("CARBON_CREDITS","p3"),v("SERIES_A_STARTUP","p4"),v("SHORT_SQUEEZE","p5")],t=[v("ANGEL_INVESTMENT","ai1"),v("CORPORATE_BOND","ai2"),v("INDEX_FUND","ai3"),v("GOLD_RESERVE","ai4")],r=[v("CORPORATE_BOND","d1"),v("LAND_GRAB","d2"),v("INDEX_FUND","d3"),v("UNICORN_EXIT","d4"),v("TREASURY_BILL","d5"),v("THE_BAILOUT","d6"),v("CARBON_CREDITS","d7"),v("SOLAR_FARM","d8"),v("ANGEL_INVESTMENT","d9"),v("PUT_OPTION","d10")],s=M(["INDEX_FUND","INDEX_FUND","THE_BAILOUT","THE_BAILOUT","TREASURY_BILL","ANGEL_INVESTMENT","SERIES_A_STARTUP","SERIES_A_STARTUP","UNICORN_EXIT","UNICORN_EXIT","CRYPTO_MOONSHOT","CRYPTO_MOONSHOT","CARBON_CREDITS","LAND_GRAB","LAND_GRAB","GOLD_RESERVE","GOLD_RESERVE","SOLAR_FARM","SHORT_SQUEEZE","SHORT_SQUEEZE","SHORT_SQUEEZE","MARKET_CRASH","MARKET_CRASH","MARKET_CRASH","PUT_OPTION","PUT_OPTION"].map((d,f)=>v(d,`r${f+1}`)),2026),a=v("ELECTION_YEAR","ev1"),l=[v("CULTURAL_RENAISSANCE","ev2"),v("TRADE_WAR","ev3"),v("HYPERINFLATION","ev4"),v("ELECTION_YEAR","ev5"),v("CULTURAL_RENAISSANCE","ev6"),v("TRADE_WAR","ev7"),v("HYPERINFLATION","ev8")],n={seed:2026,round:1,activeTurn:"PLAYER",phase:"ACTION",deck:[...r,...s],discardPile:[],eventDeck:l,eventDiscard:[],activeEvent:a,culturalRenaissanceTurns:0,playsRemaining:1,finalRoundTriggered:!1,winner:null,players:{PLAYER:{owner:"PLAYER",hand:e,portfolio:[],realizedCash:0,electionUsedForEventId:a.id},AI:{owner:"AI",hand:t,portfolio:[],realizedCash:0,electionUsedForEventId:a.id}},activeValueSwaps:[],pendingChoice:null,actionLog:[],nextLogId:1};return x(n,"SYSTEM","SYSTEM","Interactive Tutorial started — follow the Coach Banner to master all 5 markets!"),n}function Ge(e){const t=e.players.AI.hand,o={1:"tut-angel-investment-ai1",2:"tut-corporate-bond-ai2",3:"tut-index-fund-ai3",4:"tut-gold-reserve-ai4",5:"tut-corporate-bond-d1"}[e.round];if(o){const s=t.find(a=>a.id===o);if(s)return s}return t[0]??null}function Me(e){switch(e){case"WELCOME":return{id:"WELCOME",lessonNumber:1,totalLessons:6,badge:"Lesson 1 of 6 · The Goal",title:"Welcome to Market Volatility!",body:"Your goal is simple: finish with a higher Portfolio Value than the AI when the Fiscal Year Deck hits 0. Each turn you draw 1 card and play 1 card across 4 color-coded markets while reacting to the Colorless Macro Event in the center.",tip:"Keep an eye on Live Score Breakdown on the right — it shows exact Base, Accrue, Synergy, Hedge, and Cash math in real time.",allowPrimaryContinue:!0,primaryButtonLabel:"Start Hands-On Lesson →"};case"PLAY_BLUE_1":return{id:"PLAY_BLUE_1",lessonNumber:2,totalLessons:6,badge:"Lesson 2 of 6 · Blue Chip (Accrue)",title:"Open a Blue Chip Position",body:"Blue cards look small at first (+2 to +4), but they snowball! At the start of your turn, every Blue card gains +1 Value for each OTHER Blue card in your Portfolio (called Accrue). Click the highlighted Index Fund (+2) to play it.",highlightCardId:"tut-index-fund-p1"};case"END_TURN_1":return{id:"END_TURN_1",lessonNumber:2,totalLessons:6,badge:"Lesson 2 of 6 · Turn Flow",title:"Pass the Turn to the AI",body:"Nice! Index Fund (+2) is now in Your Portfolio. Normally you play 1 card per turn (unless Land Grab gives you a bonus play). Click End Turn → to watch the AI Opponent take its turn.",highlightAction:"end-turn"};case"PLAY_BLUE_2":return{id:"PLAY_BLUE_2",lessonNumber:3,totalLessons:6,badge:"Lesson 3 of 6 · Stacking Accrue & Synergies",title:"Trigger Your First Synergy & Accrue Engine",body:"The AI dropped a big Yellow Angel Investment (+12) — don’t panic! Click the highlighted Treasury Bill (+4) in your hand. Because you have NO Red cards, it immediately gets +2 Synergy (total +6) — and next turn BOTH Blue cards will start accruing!",highlightCardId:"tut-treasury-bill-p2"};case"END_TURN_2":return{id:"END_TURN_2",lessonNumber:3,totalLessons:6,badge:"Lesson 3 of 6 · Watch Blue Compound",title:"End Turn to Trigger Accrue",body:"Look at Treasury Bill: +4 Base + 2 Synergy = +6! Click End Turn → — at the start of Round 3, watch both Blue cards automatically tick up in the Action Log and Score Breakdown.",highlightAction:"end-turn"};case"PLAY_GREEN":return{id:"PLAY_GREEN",lessonNumber:4,totalLessons:6,badge:"Lesson 4 of 6 · Green (Hedge & Shields)",title:"Play Green BEFORE Yellow or Red!",body:"See Blue Accrue +2 in the Score Breakdown? Now here is the #1 winning secret: Yellow cards like Series A Startup (+15) have Burn Rate (discard a card every 2 turns or bust to 0). Play Carbon Credits (+4, Green) FIRST — it gives Hedge 5 AND permanently disables Series A Startup’s Burn Rate!",highlightCardId:"tut-carbon-credits-p3"};case"END_TURN_3":return{id:"END_TURN_3",lessonNumber:4,totalLessons:6,badge:"Lesson 4 of 6 · Shield Ready",title:"Green Foundation Set — End Turn",body:"Carbon Credits (+4) is live with Hedge 5. Notice your Yellow cards in hand now show ★ Synergy Ready! Click End Turn → to set up your big Venture drop.",highlightAction:"end-turn"};case"PLAY_YELLOW":return{id:"PLAY_YELLOW",lessonNumber:5,totalLessons:6,badge:"Lesson 5 of 6 · Yellow (Venture & Burn Shield)",title:"Deploy a Burn-Free Startup (+15)",body:"Click Series A Startup (+15, Yellow)! Because Carbon Credits (Green) is already in your Portfolio, Series A gains a Burn Shield — you get a massive +15 asset with ZERO discard cost every turn!",tip:"Unicorn Exit in your hand also pairs with Green: instead of discarding for +24 Cash, Green keeps it on the board at +24!",highlightCardId:"tut-series-a-startup-p4"};case"END_TURN_4":return{id:"END_TURN_4",lessonNumber:5,totalLessons:6,badge:"Lesson 5 of 6 · Taking the Lead",title:"End Turn — New Macro Event Incoming!",body:"Boom — +15 with a green Burn Shield badge, and you just surged ahead! Every 4 rounds a new Colorless Macro Event rotates into the center. Click End Turn → to watch Round 5 flip a new Event.",highlightAction:"end-turn"};case"PLAY_RED":return{id:"PLAY_RED",lessonNumber:6,totalLessons:6,badge:"Lesson 6 of 6 · Red (Arbitrage) + Hedge Combo",title:"Steal the AI’s Best Card with Short Squeeze (-5)",body:"Round 5 flipped Cultural Renaissance (all Yellow Burn Rates paused for 3 turns!). Now let’s learn why Red cards are deadly: click Short Squeeze (-5). It swaps itself for the AI’s highest asset (Angel Investment +12) for 1 full round!",tip:"Next round when Short Squeeze (-5) returns to you, your Carbon Credits (Hedge 5) will absorb all -5 of its penalty for free!",highlightCardId:"tut-short-squeeze-p5"};case"END_TURN_5":return{id:"END_TURN_5",lessonNumber:6,totalLessons:6,badge:"Lesson 6 of 6 · Massive Swing!",title:"Watch Arbitrage Swap Back & Hedge Absorb",body:"You just borrowed the AI’s +12 Angel Investment and saddled them with -5! Click End Turn → — next round both cards swap back cleanly, and you’ll see your Green Hedge absorb the entire -5 penalty!",highlightAction:"end-turn"};case"GRADUATE":return{id:"GRADUATE",lessonNumber:6,totalLessons:6,badge:"Tutorial Complete · Desk Certified",title:"You’ve Mastered Market Volatility!",body:"Look at Live Score Breakdown on the right: Hedge Absorbed is 5 / 5 and Unhedged Red is 0 — Carbon Credits completely erased Short Squeeze’s -5 cost while your Blue cards kept accruing (+8)!",tip:"Cheat Sheet: (1) Stack Blue early unless Hyperinflation hits. (2) Play Green before Yellow/Red for Burn Shields & Hedge. (3) Save Red Arbitrage to swing the opponent’s biggest lead. (4) Watch the Fiscal Year deck for late-game bursts!",isFinal:!0}}}function Z(e,t,r){if(t==="continue"&&e==="WELCOME")return"PLAY_BLUE_1";if(t==="play-card"){if(e==="PLAY_BLUE_1"&&r==="tut-index-fund-p1")return"END_TURN_1";if(e==="PLAY_BLUE_2"&&r==="tut-treasury-bill-p2")return"END_TURN_2";if(e==="PLAY_GREEN"&&r==="tut-carbon-credits-p3")return"END_TURN_3";if(e==="PLAY_YELLOW"&&r==="tut-series-a-startup-p4")return"END_TURN_4";if(e==="PLAY_RED"&&r==="tut-short-squeeze-p5")return"END_TURN_5"}if(t==="end-turn"){if(e==="END_TURN_1")return"PLAY_BLUE_2";if(e==="END_TURN_2")return"PLAY_GREEN";if(e==="END_TURN_3")return"PLAY_YELLOW";if(e==="END_TURN_4")return"PLAY_RED";if(e==="END_TURN_5")return"GRADUATE"}return e}const i={game:ie(),breakdownExpanded:!0,activeModal:null,aiStatusText:null,aiRunToken:0,tutorial:{active:!1,step:"WELCOME"}};function V(e){return new Promise(t=>window.setTimeout(t,e))}function he(){let e=document.getElementById("mv-tooltip-layer");return e||(e=document.createElement("div"),e.id="mv-tooltip-layer",e.className="fixed z-[70] pointer-events-none hidden",document.body.appendChild(e)),e}function G(){const e=he();e.classList.add("hidden"),e.innerHTML=""}function Ue(e){const t=e.dataset.tooltipKind,r=e.dataset.tooltipOwner,o=e.dataset.tooltipCardId;if(!t||!r||!o)return;const a=(t==="portfolio"?i.game.players[r].portfolio:i.game.players[r].hand).find(p=>p.id===o);if(!a)return;const l=t==="portfolio"?F(i.game,r).cardDetails[a.id]:void 0,n=he();n.innerHTML=Le(i.game,t,r,a,l),n.classList.remove("hidden");const d=e.getBoundingClientRect(),f=n.getBoundingClientRect(),m=12;let u=d.top-f.height-10;u<m&&(u=d.bottom+10),u+f.height>window.innerHeight-m&&(u=Math.max(m,window.innerHeight-f.height-m));let c=d.left+d.width/2-f.width/2;c=Math.max(m,Math.min(c,window.innerWidth-f.width-m)),n.style.top=`${Math.round(u)}px`,n.style.left=`${Math.round(c)}px`}async function He(){const e=++i.aiRunToken,t=()=>e!==i.aiRunToken||i.game.phase==="GAME_OVER",r=i.tutorial.active?.72:1;if(i.aiStatusText="Evaluating market…",R(),await V(Math.round(650*r)),t())return;if(!i.tutorial.active){const s=Te(i.game);if(s&&(i.aiStatusText="Executing Election Year swap…",i.game=j(i.game,"AI",s),R(),await V(700),t()))return}let o=0;for(;i.game.playsRemaining>0&&o<5;){o+=1;const s=i.tutorial.active?Ge(i.game):Fe(i.game);if(!s)break;if(i.aiStatusText=`Playing ${s.name}…`,R(),await V(Math.round(650*r)),t()||(i.game=ue(i.game,"AI",s.id),R(),await V(Math.round(750*r)),t()))return}i.aiStatusText="Settling turn…",R(),await V(Math.round(550*r)),!t()&&(i.aiStatusText=null,i.game=fe(i.game),i.tutorial.active&&(i.tutorial.step=Z(i.tutorial.step,"end-turn")),R())}function Ke(e,t){switch(G(),e){case"start-tutorial":{i.aiRunToken+=1,i.aiStatusText=null,i.activeModal=null,i.breakdownExpanded=!0,i.tutorial={active:!0,step:"WELCOME"},i.game=Ve(),R();break}case"tutorial-continue":{i.tutorial.active&&(i.tutorial.step=Z(i.tutorial.step,"continue"),R());break}case"exit-tutorial":{i.tutorial={active:!1,step:"WELCOME"},R();break}case"new-game":{i.aiRunToken+=1,i.aiStatusText=null,i.activeModal=null,i.tutorial={active:!1,step:"WELCOME"},i.game=ie(Date.now()),R();break}case"play-card":{const r=t.dataset.cardId;if(!r)return;i.game=ue(i.game,"PLAYER",r),i.tutorial.active&&(i.tutorial.step=Z(i.tutorial.step,"play-card",r)),R();break}case"end-turn":{if(i.game.activeTurn!=="PLAYER"||i.game.phase!=="ACTION")return;i.game=fe(i.game),R(),i.game.activeTurn==="AI"&&i.game.phase==="AI_TURN"&&He();break}case"resolve-burn-fund":{const r=t.dataset.cardId??null;i.game=ee(i.game,r),R();break}case"resolve-burn-bust":{i.game=ee(i.game,null),R();break}case"resolve-election-swap":{const r=t.dataset.cardId??null;i.game=j(i.game,"PLAYER",r),R();break}case"resolve-election-skip":{i.game=j(i.game,"PLAYER",null),R();break}case"resolve-target":{const r=t.dataset.cardId;if(!r)return;i.game=Re(i.game,r),R();break}case"toggle-breakdown":{i.breakdownExpanded=!i.breakdownExpanded,R();break}case"open-modal":{const r=t.dataset.modal;r&&(i.activeModal=r,R());break}case"close-modal":{i.activeModal=null,R();break}}}function R(){const e=document.getElementById("app");if(!e)return;const t=F(i.game,"PLAYER"),r=F(i.game,"AI"),o=i.tutorial.active?Me(i.tutorial.step):null;e.innerHTML=`
+    <div class="min-h-screen text-slate-100 flex flex-col">
+      <!-- TOP HEADER BAR -->
+      <header class="sticky top-0 z-30 border-b-[3px] border-[#090E1C] bg-[#141E3A]/95 backdrop-blur-md shadow-lg">
+        <div class="max-w-[1440px] mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-yellow-300 to-amber-500 border-2 border-[#090E1C] shadow-[0_3px_0_#090E1C] flex items-center justify-center">
+              <svg class="w-6 h-6 text-slate-950" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                <polyline points="16 7 22 7 22 13"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h1 class="text-lg font-black tracking-tight text-yellow-300 leading-tight drop-shadow-[0_2px_0_#090E1C]">Market Volatility!</h1>
+              <p class="text-[11px] font-bold text-slate-300 leading-tight">Cartoony Wall St. Card Battler · You vs. Robo-Broker</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              id="btn-start-tutorial"
+              data-action="start-tutorial"
+              class="comic-btn px-3.5 py-1.5 rounded-xl ${i.tutorial.active?"bg-emerald-400 text-slate-950":"bg-yellow-300 hover:bg-yellow-200 text-slate-950"} text-xs font-black"
+            >
+              ${i.tutorial.active?"🎓 Restart Tutorial":"🎓 Interactive Tutorial"}
+            </button>
+            <button
+              type="button"
+              id="btn-open-breakdown"
+              data-action="open-modal"
+              data-modal="breakdown"
+              class="comic-btn px-3 py-1.5 rounded-xl bg-sky-400 text-slate-950 text-xs font-black"
+            >
+              📊 Score Math
+            </button>
+            <button
+              type="button"
+              id="btn-open-rules"
+              data-action="open-modal"
+              data-modal="rules"
+              class="comic-btn px-3 py-1.5 rounded-xl bg-slate-200 text-slate-950 text-xs font-black"
+            >
+              📖 Quick Rules
+            </button>
+            <button
+              type="button"
+              id="btn-new-game"
+              data-action="new-game"
+              class="comic-btn px-3 py-1.5 rounded-xl bg-rose-500 text-white text-xs font-black"
+            >
+              🎲 New Game
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN TABLE GRID -->
+      <main class="max-w-[1440px] w-full mx-auto px-3 sm:px-4 py-4 flex-1 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_350px] gap-4 items-start">
+        ${Ne(i.game,t,r,i.aiStatusText,o)}
+        ${_e(i.game,t,r,i.breakdownExpanded)}
+      </main>
+    </div>
+
+    ${De(i.game)}
+    ${Ye(i.activeModal,t,r)}
+    ${Oe(i.game,t,r)}
+  `}function We(){document.addEventListener("click",e=>{const t=e.target;if(!t)return;if(t.dataset.action==="close-modal-backdrop"){i.activeModal=null,R();return}const r=t.closest("[data-action]");r&&r.dataset.action!=="close-modal-backdrop"&&Ke(r.dataset.action,r)}),document.addEventListener("pointerover",e=>{const t=e.target,r=t==null?void 0:t.closest("[data-tooltip-kind]");r&&Ue(r)}),document.addEventListener("pointerout",e=>{const t=e.target,r=t==null?void 0:t.closest("[data-tooltip-kind]");if(!r)return;const o=e.relatedTarget;(!o||!r.contains(o))&&G()}),window.addEventListener("scroll",G,!0),window.addEventListener("resize",G)}We();R();
+
+</script>
+</body>
+</html>
